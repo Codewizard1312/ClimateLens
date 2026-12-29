@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens ETL - Fact Tables (Part B):
   - FactDisasters (EM-DAT via OWID, separating Climate-Related vs Geological)

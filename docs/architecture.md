@@ -1,4 +1,4 @@
-﻿# ClimateLens — Architecture Documentation
+# ClimateLens — Architecture Documentation
 
 ## 1. Platform Overview
 

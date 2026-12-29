@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Enterprise DAX Measures Table Generator (_Measures.tmdl).
 Generates 120+ meaningful, non-redundant DAX measures organized into display

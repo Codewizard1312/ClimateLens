@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens ETL - Fact Tables (Part A):
   - FactTemperature (NASA GISTEMP v4 monthly GLB/NH/SH + ERA5 annual country anomalies + HadCRUT5)

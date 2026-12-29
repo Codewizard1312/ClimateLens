@@ -1,4 +1,4 @@
-﻿# ClimateLens — Interactive World Map Documentation
+# ClimateLens — Interactive World Map Documentation
 
 ## 1. Inventory of Interactive Maps (13 Total Instances)
 

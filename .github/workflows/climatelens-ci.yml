@@ -1,4 +1,4 @@
-﻿name: ClimateLens QA & Validation
+name: ClimateLens QA & Validation
 
 on:
   push:

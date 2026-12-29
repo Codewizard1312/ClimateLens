@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """ClimateLens PBIR Page Definitions (Pages 07 - 12 + Drill-Through + Tooltip)."""
 from __future__ import annotations
 

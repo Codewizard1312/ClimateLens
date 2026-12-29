@@ -1,4 +1,4 @@
-﻿![ClimateLens Banner](assets/branding/ClimateLens_Banner.png)
+![ClimateLens Banner](assets/branding/ClimateLens_Banner.png)
 
 # ClimateLens — Enterprise Climate & Environmental Intelligence Platform
 

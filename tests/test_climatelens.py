@@ -1,4 +1,4 @@
-﻿"""ClimateLens automated pytest suite (CI-ready)."""
+"""ClimateLens automated pytest suite (CI-ready)."""
 from __future__ import annotations
 
 import json

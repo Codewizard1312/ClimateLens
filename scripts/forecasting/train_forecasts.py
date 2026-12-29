@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens ML Forecasting Pipeline.
 Trains and evaluates chronological, leakage-free time-series & ML models for:

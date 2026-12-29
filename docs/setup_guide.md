@@ -1,4 +1,4 @@
-﻿# ClimateLens — Installation, Opening & Refresh Guide
+# ClimateLens — Installation, Opening & Refresh Guide
 
 ## 1. Prerequisites
 

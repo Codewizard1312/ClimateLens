@@ -1,4 +1,4 @@
-﻿-- ClimateLens Analytical Views & SQL Verification (DuckDB)
+-- ClimateLens Analytical Views & SQL Verification (DuckDB)
 -- Creates reusable analytical views on top of the loaded Star Schema tables.
 
 CREATE OR REPLACE VIEW vw_global_climate_snapshot AS

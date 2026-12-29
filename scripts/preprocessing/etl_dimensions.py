@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens ETL - Dimension Table Builder.
 Creates all 11 standardized Star Schema dimension CSVs under data/processed/.

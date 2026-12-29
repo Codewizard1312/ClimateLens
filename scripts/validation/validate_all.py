@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Comprehensive Automated QA & Validation Suite.
 Validates:
@@ -101,6 +101,13 @@ def main() -> int:
     temp_aliases = {"PM", "Pop"}
     bad_mrefs = sorted(set(unqual_refs) - temp_aliases)
     record("TMDL", "DAX Measure Cross-References", len(bad_mrefs) == 0, f"Unresolved measure refs: {bad_mrefs}")
+
+    # 2b. Zero UTF-8 BOM across PBIP/PBIR/TMDL/Theme
+    bom_files = []
+    for cand in [ROOT / "ClimateLens.pbip", *list((ROOT / "ClimateLens.Report").rglob("*")), *list((ROOT / "ClimateLens.SemanticModel").rglob("*")), ROOT / "themes" / "ClimateLens.theme.json"]:
+        if cand.is_file() and cand.read_bytes().startswith(b"\xef\xbb\xbf"):
+            bom_files.append(str(cand.relative_to(ROOT)))
+    record("PBIP/TMDL", "Zero UTF-8 BOM Encoding", len(bom_files) == 0, f"BOM files: {bom_files}")
 
     # 3. Enhanced PBIR Report Validation
     pbip = json.loads((ROOT / "ClimateLens.pbip").read_text(encoding="utf-8"))

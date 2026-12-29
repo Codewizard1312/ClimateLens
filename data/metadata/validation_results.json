@@ -1,7 +1,7 @@
 {
-  "passed": 17,
+  "passed": 18,
   "failed": 0,
-  "total": 17,
+  "total": 18,
   "maps": [
     "p01_overview:filledMap",
     "p02_temperature:filledMap",
@@ -59,6 +59,12 @@
       "check": "DAX Measure Cross-References",
       "status": "PASS",
       "detail": "Unresolved measure refs: []"
+    },
+    {
+      "category": "PBIP/TMDL",
+      "check": "Zero UTF-8 BOM Encoding",
+      "status": "PASS",
+      "detail": "BOM files: []"
     },
     {
       "category": "PBIP",

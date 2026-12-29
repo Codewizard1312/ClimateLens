@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Enhanced PBIR Visual Container JSON Builders.
 Targets Microsoft Fabric PBIR schemas:

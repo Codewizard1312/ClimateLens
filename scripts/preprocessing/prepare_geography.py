@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Geographic TopoJSON Enrichment & Validation.
 Converts World Atlas numeric ISO-3166 IDs to ISO alpha-3 (ISO3) matching

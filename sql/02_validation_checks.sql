@@ -1,4 +1,4 @@
-﻿-- ClimateLens Referential Integrity & Data Quality Checks (DuckDB)
+-- ClimateLens Referential Integrity & Data Quality Checks (DuckDB)
 SELECT 'Orphan CountryKey in FactTemperature' AS check_name, COUNT(*) AS issue_count
 FROM FactTemperature f LEFT JOIN DimCountry d ON f.CountryKey = d.CountryKey WHERE d.CountryKey IS NULL
 UNION ALL

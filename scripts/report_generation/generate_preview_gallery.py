@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Generate 4 high-resolution 1600x900 real-data analytical preview images for the
 ClimateLens README & portfolio gallery (explicitly tagged as Real-Data Python

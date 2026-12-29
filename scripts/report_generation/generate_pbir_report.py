@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Master PBIP & Enhanced PBIR Report Generator.
 Builds ClimateLens.pbip and ClimateLens.Report/ with 12 main 1600x900

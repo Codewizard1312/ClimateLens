@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Automated Public Environmental Data Acquisition Pipeline.
 Downloads authentic datasets from NASA, NOAA, OWID, World Bank API v2, and

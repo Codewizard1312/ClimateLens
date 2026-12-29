@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - TMDL Semantic Model Generator.
 Generates ClimateLens.SemanticModel/ (definition.pbism, database.tmdl,

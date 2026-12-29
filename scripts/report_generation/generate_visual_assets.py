@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ClimateLens - Visual Assets Generator (LinkedIn Thumbnail, Banner, & Real-Data Charts).
 All charts and maps render 100% authentic ClimateLens processed data using the

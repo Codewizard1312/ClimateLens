@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Loads processed ClimateLens CSVs into DuckDB, creates views, runs SQL QA checks."""
 from __future__ import annotations
 
