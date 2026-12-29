@@ -102,6 +102,18 @@ def main() -> int:
     bad_mrefs = sorted(set(unqual_refs) - temp_aliases)
     record("TMDL", "DAX Measure Cross-References", len(bad_mrefs) == 0, f"Unresolved measure refs: {bad_mrefs}")
 
+    # 2a. TMDL identifier quoting (spaces/special chars must be single-quoted)
+    unquoted_tmdl = []
+    for tf in (ROOT / "ClimateLens.SemanticModel" / "definition").rglob("*.tmdl"):
+        for i, line in enumerate(tf.read_text(encoding="utf-8").splitlines(), 1):
+            m = re.match(r"^(\t*)(table|column|measure|partition)\s+(.+)$", line)
+            if m:
+                kw, rest = m.group(2), m.group(3)
+                nm = rest.split("=")[0].strip() if kw in ("measure", "partition") else rest.strip()
+                if not (nm.startswith("'") and nm.endswith("'")) and any(ch in nm for ch in " .%-/()&+:,"):
+                    unquoted_tmdl.append(f"{tf.name}:{i} {nm}")
+    record("TMDL", "TMDL Identifier Quoting", len(unquoted_tmdl) == 0, f"Unquoted: {unquoted_tmdl}")
+
     # 2b. Zero UTF-8 BOM across PBIP/PBIR/TMDL/Theme
     bom_files = []
     for cand in [ROOT / "ClimateLens.pbip", *list((ROOT / "ClimateLens.Report").rglob("*")), *list((ROOT / "ClimateLens.SemanticModel").rglob("*")), ROOT / "themes" / "ClimateLens.theme.json"]:

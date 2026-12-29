@@ -1,6 +1,6 @@
 # ClimateLens — Automated Testing & Validation Report
 
-- **Summary**: **18 / 18 PASSED**, **0 FAILED**
+- **Summary**: **19 / 19 PASSED**, **0 FAILED**
 - **Pytest Suite**: **8 / 8 PASSED** (`tests/test_climatelens.py`)
 - **Interactive Maps Verified in PBIR**: **13**
 
@@ -13,6 +13,7 @@
 | TMDL | DAX Measures Count (>=100) | **PASS** | 164 measures defined |
 | TMDL | Relationship Column Targets | **PASS** | 34 relationships checked, bad=[] |
 | TMDL | DAX Measure Cross-References | **PASS** | Unresolved measure refs: [] |
+| TMDL | TMDL Identifier Quoting | **PASS** | Unquoted: [] |
 | PBIP/TMDL | Zero UTF-8 BOM Encoding | **PASS** | BOM files: [] |
 | PBIP | Root Project Manifest | **PASS** | ClimateLens.pbip -> ClimateLens.Report |
 | PBIR | Exact 12 Main Dashboard Pages | **PASS** | 12 main + 2 hidden pages |

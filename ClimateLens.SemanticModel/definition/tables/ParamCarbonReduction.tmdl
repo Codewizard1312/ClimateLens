@@ -1,7 +1,7 @@
 table ParamCarbonReduction
 	lineageTag: af4e9cd7-a3db-5811-957f-10a664601c89
 
-	column Carbon Reduction Pct
+	column 'Carbon Reduction Pct'
 		dataType: double
 		formatString: 0"%"
 		lineageTag: 61e28f15-aeda-5cf1-be5b-68a5e9a7db9a

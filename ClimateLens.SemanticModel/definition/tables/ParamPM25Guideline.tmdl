@@ -1,7 +1,7 @@
 table ParamPM25Guideline
 	lineageTag: 97dd1e85-dc13-53bc-97c5-ebf6952f25de
 
-	column PM25 Guideline
+	column 'PM25 Guideline'
 		dataType: double
 		formatString: 0" ug/m3"
 		lineageTag: 715d6814-29a0-5a8a-a290-827f2579c95d

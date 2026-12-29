@@ -144,7 +144,7 @@ def page_12_forecast_lab(pid: str) -> list[dict]:
     ]
     pw = (1370 - 40) / 5
     for i, (pk, ptbl, pcol, plbl) in enumerate(params):
-        v.append(make_slicer(pid, pk, 218 + i * (pw + 10), 224, pw, 54, 41 + i, ptbl, pcol, plbl, mode="Single"))
+        v.append(make_slicer(pid, pk, 218 + i * (pw + 10), 224, pw, 54, 41 + i, ptbl, pcol, plbl, mode="Dropdown"))
 
     # Forecast Charts Row
     v.append(make_chart(pid, "c_ftmp", 218, 288, 450, 290, 46, "lineChart", "Temperature Anomaly Forecast (with 95% Interval*)", ("DimDate", "Year"), ["Forecast Historical Actual", "Forecast Temp Anomaly C", "Forecast Temp Lower 95", "Forecast Temp Upper 95"]))

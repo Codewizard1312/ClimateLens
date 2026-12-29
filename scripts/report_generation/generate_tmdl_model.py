@@ -143,14 +143,14 @@ def write_param_table_tmdl(name: str, col_name: str, min_v: int, max_v: int, ste
         f"table {name}",
         f"\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, f'climatelens.param.{name}')}",
         "",
-        f"\tcolumn {col_name}",
+        f"\tcolumn {q(col_name)}",
         "\t\tdataType: double",
         f"\t\tformatString: {fmt}",
         f"\t\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, f'climatelens.paramcol.{name}')}",
         "\t\tsummarizeBy: none",
         "\t\tsourceColumn: [Value]",
         "",
-        f"\tmeasure '{col_name} Value' = SELECTEDVALUE({name}[{col_name}], {default_v})",
+        f"\tmeasure {q(col_name + ' Value')} = SELECTEDVALUE({name}[{col_name}], {default_v})",
         f"\t\tformatString: {fmt}",
         f"\t\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, f'climatelens.parammeas.{name}')}",
         "",
@@ -168,7 +168,7 @@ def write_selector_table_tmdl(name: str, col_name: str, options: list[tuple[int,
         f"table {name}",
         f"\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, f'climatelens.sel.{name}')}",
         "",
-        f"\tcolumn {col_name}",
+        f"\tcolumn {q(col_name)}",
         "\t\tdataType: string",
         "\t\tsortByColumn: SortOrder",
         f"\t\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, f'climatelens.selcol.{name}')}",
@@ -202,7 +202,7 @@ def main() -> int:
     (DEF_DIR / "database.tmdl").write_text("database\n\tcompatibilityLevel: 1600\n", encoding="utf-8")
 
     # 3. expressions.tmdl (parameterized local path -> portable!)
-    data_dir_str = str(PROC).replace("\\", "\\\\")
+    data_dir_str = str(PROC)
     (DEF_DIR / "expressions.tmdl").write_text(
         f'expression DataFolder = "{data_dir_str}" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]\n'
         f"\tlineageTag: {uuid.uuid5(uuid.NAMESPACE_DNS, 'climatelens.expr.DataFolder')}\n",

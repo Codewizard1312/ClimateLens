@@ -1,7 +1,7 @@
 table ParamForestLossReduction
 	lineageTag: 185ef45d-976a-5aec-9408-6b8d1a8bf89f
 
-	column Forest Loss Reduction Pct
+	column 'Forest Loss Reduction Pct'
 		dataType: double
 		formatString: 0"%"
 		lineageTag: 6d5780e4-18b1-5152-a330-500fcdbe27c5

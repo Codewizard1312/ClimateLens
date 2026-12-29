@@ -1,7 +1,7 @@
 table ParamWaterReduction
 	lineageTag: 43fb1fcd-8709-54f4-aa1d-ae823cb8e5ff
 
-	column Water Reduction Pct
+	column 'Water Reduction Pct'
 		dataType: double
 		formatString: 0"%"
 		lineageTag: bf872e3b-f326-50ba-bc12-d6afdbd28128

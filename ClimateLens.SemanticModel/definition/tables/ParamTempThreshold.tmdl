@@ -1,7 +1,7 @@
 table ParamTempThreshold
 	lineageTag: 554fbee7-2da8-563b-ad9b-2e15b5f83717
 
-	column Temp Threshold C
+	column 'Temp Threshold C'
 		dataType: double
 		formatString: 0
 		lineageTag: 91765bfa-7c02-5b02-84ad-88b82bf435f2

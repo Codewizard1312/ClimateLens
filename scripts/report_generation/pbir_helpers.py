@@ -206,7 +206,7 @@ def make_slicer(page_id: str, key: str, x: float, y: float, w: float, h: float, 
                 table: str, col: str, title: str, mode: str = "Dropdown") -> dict:
     qs = {"Values": {"projections": [col_field(table, col)]}}
     objs = {
-        "data": [{"properties": {"mode": lit(mode)}}],
+        "data": [{"properties": {"mode": lit("Dropdown" if mode == "Single" else mode)}}],
         "header": [{"properties": {"show": lit(True), "text": lit(title), "fontColor": solid(TXT_MUTED),
                                    "textSize": lit(8.0), "fontFamily": lit("Segoe UI Semibold")}}],
         "items": [{"properties": {"fontColor": solid(TXT_PRIMARY), "background": solid(BG_CARD), "textSize": lit(8.5)}}],
@@ -264,16 +264,8 @@ def make_filled_map(page_id: str, key: str, x: float, y: float, w: float, h: flo
     objs = {
         "dataPoint": [{
             "properties": {
-                "defaultColor": solid("#1E3A52"),
-                "fillRule": {
-                    "linearGradient2": {
-                        "min": {"color": lit(min_col)},
-                        "max": {"color": lit(max_col)},
-                        "nullColoringStrategy": {"strategy": lit("asZero")},
-                    }
-                },
+                "fill": solid(mid_col),
             },
-            "selector": {"data": [{"dataViewWildcard": {"matchingOption": 1}}]},
         }],
         "mapStyles": [{"properties": {"mapTheme": lit("dark")}}],
         "mapControls": [{"properties": {"showZoomButtons": lit(True), "autoZoom": lit(False)}}],

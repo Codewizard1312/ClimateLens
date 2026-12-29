@@ -1,7 +1,7 @@
 table ParamRenewableIncrease
 	lineageTag: bc47bad9-5152-5c75-9fc4-b807e6348d45
 
-	column Renewable Increase Pts
+	column 'Renewable Increase Pts'
 		dataType: double
 		formatString: +0" pp";-0" pp";0" pp"
 		lineageTag: 9c4cbe21-0040-5362-99f3-19c27192f49c

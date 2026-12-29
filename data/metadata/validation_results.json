@@ -1,7 +1,7 @@
 {
-  "passed": 18,
+  "passed": 19,
   "failed": 0,
-  "total": 18,
+  "total": 19,
   "maps": [
     "p01_overview:filledMap",
     "p02_temperature:filledMap",
@@ -59,6 +59,12 @@
       "check": "DAX Measure Cross-References",
       "status": "PASS",
       "detail": "Unresolved measure refs: []"
+    },
+    {
+      "category": "TMDL",
+      "check": "TMDL Identifier Quoting",
+      "status": "PASS",
+      "detail": "Unquoted: []"
     },
     {
       "category": "PBIP/TMDL",
