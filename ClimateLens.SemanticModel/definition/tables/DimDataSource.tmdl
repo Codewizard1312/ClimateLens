@@ -1,0 +1,73 @@
+table DimDataSource
+	lineageTag: ef3715d1-66cc-512f-8138-9ff68a55c145
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 22a49fae-63e6-51f9-b358-088567ca9e4d
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	column SourceId
+		dataType: string
+		lineageTag: 68bd6997-3a53-524c-b8cc-334270ecf616
+		summarizeBy: none
+		sourceColumn: SourceId
+
+	column DatasetName
+		dataType: string
+		lineageTag: 5ae0a3bf-63fe-5f99-a4ef-e2aa0d13aba3
+		summarizeBy: none
+		sourceColumn: DatasetName
+
+	column Organization
+		dataType: string
+		lineageTag: 4e631c3c-0b1a-520e-941e-efbc2a95d413
+		summarizeBy: none
+		sourceColumn: Organization
+
+	column License
+		dataType: string
+		lineageTag: b8c84515-687e-5b78-8570-ff49a87dbbda
+		summarizeBy: none
+		sourceColumn: License
+
+	column CoveragePeriod
+		dataType: string
+		lineageTag: a38bb34b-fe81-52fc-ab7f-645d3ff5e3c7
+		summarizeBy: none
+		sourceColumn: CoveragePeriod
+
+	column Units
+		dataType: string
+		lineageTag: 5092c91c-4070-5448-a865-3958cb029a33
+		summarizeBy: none
+		sourceColumn: Units
+
+	column RefreshFrequency
+		dataType: string
+		lineageTag: f44e014d-e49e-5c83-8bdb-4ff00e5aa5c0
+		summarizeBy: none
+		sourceColumn: RefreshFrequency
+
+	column DataType
+		dataType: string
+		lineageTag: 4cb1eb57-cd84-5cff-840e-7de92dc19ba8
+		summarizeBy: none
+		sourceColumn: DataType
+
+	column Limitations
+		dataType: string
+		lineageTag: 15da2cd5-c9cd-5d49-be8a-c54a05b2235e
+		summarizeBy: none
+		sourceColumn: Limitations
+
+	partition DimDataSource = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimDataSource.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"DataSourceKey", Int64.Type}, {"SourceId", type text}, {"DatasetName", type text}, {"Organization", type text}, {"License", type text}, {"CoveragePeriod", type text}, {"Units", type text}, {"RefreshFrequency", type text}, {"DataType", type text}, {"Limitations", type text}})
+				in
+					#"Changed Type"

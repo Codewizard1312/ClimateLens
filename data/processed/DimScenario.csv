@@ -1,0 +1,5 @@
+ScenarioKey,ScenarioCode,ScenarioName,CO2ReductionPct,RenewableIncreasePts,ForestLossReductionPct,WaterReductionPct,AirPollutionReductionPct,Description,SortOrder
+1,BASELINE,Baseline (Current Trajectory),0,0,0,0,0,No additional policy intervention beyond current baseline.,1
+2,MODERATE,Moderate Transition,15,10,15,10,15,Modest NDC-aligned efficiency & clean power expansion.,2
+3,ACCELERATED,Accelerated Transition,30,25,30,20,30,"Rapid decarbonization, electrification & conservation.",3
+4,AGGRESSIVE,Aggressive Sustainability,50,40,50,30,50,Deep net-zero aligned transformation across all sectors.,4

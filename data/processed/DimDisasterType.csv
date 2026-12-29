@@ -1,0 +1,12 @@
+DisasterTypeKey,DisasterTypeName,HazardGroup,IsClimateRelated,ColorHex
+1,Flood,Climate-Related,True,#38BDF8
+2,Storm,Climate-Related,True,#06B6D4
+3,Drought,Climate-Related,True,#F59E0B
+4,Extreme temperature,Climate-Related,True,#EF4444
+5,Wildfire,Climate-Related,True,#F97316
+6,Landslide,Climate-Related,True,#A855F7
+7,Earthquake,Geological,False,#94A3B8
+8,Volcanic activity,Geological,False,#64748B
+9,Wet mass movement,Climate-Related,True,#8B5CF6
+10,Dry mass movement,Geological,False,#475569
+11,All disasters,Combined Total,False,#CBD5E1

@@ -1,0 +1,46 @@
+DataSourceKey,SourceId,DatasetName,Organization,License,CoveragePeriod,Units,RefreshFrequency,DataType,Limitations
+1,nasa_gistemp_glb,NASA GISTEMP v4 Global Monthly Temp Anomaly,NASA GISS,Public Domain (NASA),1880-Present,degC anomaly (ref 1951-1980),Monthly,Observed,Baseline 1951-1980 differs from pre-industrial (1850-1900).
+2,nasa_gistemp_nh,NASA GISTEMP v4 Northern Hemisphere Anomaly,NASA GISS,Public Domain (NASA),1880-Present,degC anomaly (ref 1951-1980),Monthly,Observed,Hemispheric aggregate.
+3,nasa_gistemp_sh,NASA GISTEMP v4 Southern Hemisphere Anomaly,NASA GISS,Public Domain (NASA),1880-Present,degC anomaly (ref 1951-1980),Monthly,Observed,Hemispheric aggregate.
+4,nasa_gistemp_zon,NASA GISTEMP v4 Zonal Annual Mean Anomaly,NASA GISS,Public Domain (NASA),1880-Present,degC anomaly (ref 1951-1980),Monthly,Observed,Latitude bands only.
+5,noaa_co2_mm_mlo,NOAA Mauna Loa Monthly Mean CO2,NOAA GML,Public Domain (NOAA),1958-Present,ppm,Monthly,Inventory Estimate,Single well-mixed background station.
+6,noaa_co2_ann_mlo,NOAA Mauna Loa Annual Mean CO2,NOAA GML,Public Domain (NOAA),1959-Present,ppm,Annual,Inventory Estimate,Tropospheric background CO2.
+7,owid_co2,OWID CO2 and Greenhouse Gas Emissions,OWID / GCP / Climate Watch,CC BY 4.0,1750-Present,MtCO2 / MtCO2e / t per capita / kg per $,Annual,Inventory Estimate,Territorial CO2 differs from consumption CO2; GHG includes CH4/N2O in CO2e.
+8,owid_co2_codebook,OWID CO2 Codebook,OWID,CC BY 4.0,Current,N/A,With dataset,Inventory Estimate,Reference metadata.
+9,owid_energy,OWID Energy Dataset,OWID / Ember / Energy Institute,CC BY 4.0,1900-Present,TWh / % share,Annual,Observed,Generation (TWh) differs from installed capacity (GW) and primary energy.
+10,owid_temp_anomaly_country,Annual Surface Temperature Anomaly by Country (ERA5/OWID),OWID / Copernicus ERA5,CC BY 4.0 / Copernicus,1940-Present,degC anomaly (ref 1991-2020),Annual,Reanalysis,Ref 1991-2020 differs from NASA GISTEMP 1951-1980.
+11,owid_monthly_surface_temp,Monthly Surface Temperature by Country (ERA5/OWID),OWID / Copernicus ERA5,CC BY 4.0 / Copernicus,1940-Present,degC,Monthly,Observed,Reanalysis 2m air temperature spatial mean.
+12,owid_precipitation_country,Average Annual Precipitation by Country (OWID),OWID / World Bank / FAO,CC BY 4.0,1961-Present,mm/year,Periodic,Observed,Sparse multi-year reporting.
+13,owid_monthly_precip,Monthly Precipitation by Country (ERA5/OWID),OWID / Copernicus ERA5,CC BY 4.0,1940-Present,mm,Monthly,Observed,Reanalysis-based monthly totals.
+14,owid_natural_disasters_count,Natural Disaster Events by Type (EM-DAT/OWID),OWID / EM-DAT (CRED),CC BY 4.0,1900-Present,count,Annual,Observed,Improved reporting post-1970; separates climate vs geological hazards.
+15,owid_emdat_country_disasters,EM-DAT Natural Disasters by Country & Type (OWID),OWID / EM-DAT (CRED),CC BY 4.0,1900-2019,"count, deaths, affected, USD damages",Archive,Observed,Historical archive through 2019.
+18,owid_disaster_deaths,Deaths from Natural Disasters (EM-DAT/OWID),OWID / EM-DAT,CC BY 4.0,1900-Present,deaths,Annual,Observed,Underreporting possible in remote areas.
+19,owid_deforestation,Annual Deforestation (FAO FRA/OWID),OWID / FAO FRA,CC BY 4.0,1990-2020,hectares/year,5-year,Observed,FAO forest-area deforestation distinct from satellite tree-cover loss.
+20,owid_forest_change,Annual Net Forest Area Change (FAO FRA/OWID),OWID / FAO FRA,CC BY 4.0,1990-2020,hectares/year,5-year,Observed,Net change offsets loss with afforestation.
+21,owid_pm25,PM2.5 Air Pollution Exposure (OWID/WB/GBD),OWID / World Bank / GBD,CC BY 4.0,1990-Present,ug/m3,Annual/Periodic,Observed,"Population-weighted annual mean exposure, NOT live station AQI."
+22,owid_so2,SO2 Emissions (CEDS/OWID),OWID / CEDS,CC BY 4.0,1750-2022,tonnes SO2,Annual,Inventory Estimate,Emission inventory estimate.
+25,world_atlas_110m,World Atlas 110m TopoJSON (Natural Earth),Natural Earth / world-atlas,Public Domain / ISC,Current,TopoJSON WGS84,Static,Observed,De facto boundaries; microstates omitted at 110m.
+26,world_atlas_50m,World Atlas 50m TopoJSON (Natural Earth),Natural Earth / world-atlas,Public Domain / ISC,Current,TopoJSON WGS84,Static,Observed,De facto boundaries.
+27,iso_3166_all,ISO-3166 Countries with Regional Codes,lukes/ISO-3166 (UN M49),CC BY-SA 4.0,Current,ISO codes & UN regions,Periodic,Observed,Reference lookup table.
+28,country_centroids,Country Geographic Centroids,Google DSPL / gavinr,Apache 2.0 / Public,Current,WGS84 decimal degrees,Static,Observed,"Geometric centroid, not population center."
+29,wb_countries,World Bank Country Metadata,World Bank Open Data,CC BY 4.0,Current,"ISO, region, income, lat/lon",Annual,Observed,Includes regional aggregates (filtered in ETL).
+30,wb_en_atm_pm25_mc_m3,World Bank: PM2.5 mean annual exposure (EN.ATM.PM25.MC.M3),World Bank Open Data,CC BY 4.0,1990:2024,ug/m3,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+31,wb_ag_lnd_frst_zs,World Bank: Forest area (% land) (AG.LND.FRST.ZS),World Bank Open Data,CC BY 4.0,1990:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+32,wb_ag_lnd_frst_k2,World Bank: Forest area (sq km) (AG.LND.FRST.K2),World Bank Open Data,CC BY 4.0,1990:2024,km2,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+33,wb_ag_lnd_agri_zs,World Bank: Agricultural land (% land) (AG.LND.AGRI.ZS),World Bank Open Data,CC BY 4.0,1990:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+34,wb_ag_lnd_prcp_mm,World Bank: Average precipitation depth (AG.LND.PRCP.MM),World Bank Open Data,CC BY 4.0,1961:2024,mm/yr,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+35,wb_er_h2o_intr_pc,World Bank: Freshwater resources per capita (ER.H2O.INTR.PC),World Bank Open Data,CC BY 4.0,1962:2024,m3,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+36,wb_er_h2o_fwtl_k3,World Bank: Annual freshwater withdrawals (ER.H2O.FWTL.K3),World Bank Open Data,CC BY 4.0,1970:2024,billion m3,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+37,wb_er_h2o_fwst_zs,World Bank: Water stress (% available) (ER.H2O.FWST.ZS),World Bank Open Data,CC BY 4.0,1970:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+38,wb_er_h2o_fwag_zs,World Bank: Agricultural water withdrawal share (ER.H2O.FWAG.ZS),World Bank Open Data,CC BY 4.0,1970:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+39,wb_er_h2o_fwin_zs,World Bank: Industrial water withdrawal share (ER.H2O.FWIN.ZS),World Bank Open Data,CC BY 4.0,1970:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+40,wb_er_h2o_fwdm_zs,World Bank: Domestic water withdrawal share (ER.H2O.FWDM.ZS),World Bank Open Data,CC BY 4.0,1970:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+41,wb_eg_fec_rnew_zs,World Bank: Renewable energy consumption share (EG.FEC.RNEW.ZS),World Bank Open Data,CC BY 4.0,1990:2024,%,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+42,wb_sp_pop_totl,World Bank: Population total (SP.POP.TOTL),World Bank Open Data,CC BY 4.0,1960:2024,persons,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+43,wb_ny_gdp_mktp_cd,World Bank: GDP current US$ (NY.GDP.MKTP.CD),World Bank Open Data,CC BY 4.0,1960:2024,USD,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+44,wb_en_mam_thrd_no,World Bank: Mammal species threatened (EN.MAM.THRD.NO),World Bank Open Data,CC BY 4.0,2010:2024,species,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+45,wb_en_bir_thrd_no,World Bank: Bird species threatened (EN.BIR.THRD.NO),World Bank Open Data,CC BY 4.0,2010:2024,species,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+46,wb_en_fsh_thrd_no,World Bank: Fish species threatened (EN.FSH.THRD.NO),World Bank Open Data,CC BY 4.0,2010:2024,species,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+47,wb_en_hpt_thrd_no,World Bank: Plant species threatened (EN.HPT.THRD.NO),World Bank Open Data,CC BY 4.0,2010:2024,species,Annual,Observed,"Missing values preserved as NULL, never zero-filled."
+53,climatelens_ml_forecast,ClimateLens Time-Series & ML Forecasts,ClimateLens Analytics Engine,MIT,2025-2050,Domain native units,On pipeline run,Forecast (Illustrative),Statistical extrapolations; NOT authoritative physical climate-model (CMIP6) predictions.
+54,climatelens_composite,ClimateLens Risk & Sustainability Indices,ClimateLens Analytics Engine,MIT,2000-2024,0-100 index,On pipeline run,Derived Composite,Project-defined analytical scores; NOT official UN or IPCC rankings.

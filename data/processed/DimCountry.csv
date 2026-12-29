@@ -1,0 +1,254 @@
+CountryKey,ISO3,ISO2,ISONumeric,CountryName,OfficialName,EntityType,RegionKey,RegionName,SubRegionName,ContinentKey,ContinentName,IncomeGroup,Latitude,Longitude,IsSovereign,HasTopo110m,HasTopo50m
+1,ABW,AW,533,Aruba,Aruba,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,12.5167,-70.0167,True,False,True
+2,AFG,AF,004,Afghanistan,Afghanistan,Country,8,Asia,Southern Asia,3,Asia,Low income,34.5228,69.1761,True,True,True
+3,AGO,AO,024,Angola,Angola,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-8.8116,13.242,True,True,True
+4,AIA,AI,660,Anguilla,Anguilla,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,18.2206,-63.0686,False,False,True
+5,ALA,AX,248,Åland Islands,Åland Islands,Country,11,Europe,Northern Europe,4,Europe,Not Classified,,,False,False,True
+6,ALB,AL,008,Albania,Albania,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,41.3317,19.8172,True,True,True
+7,AND,AD,020,Andorra,Andorra,Country,12,Europe,Southern Europe,4,Europe,High income,42.5075,1.5218,True,False,True
+8,ARE,AE,784,United Arab Emirates,United Arab Emirates,Country,9,Asia,Western Asia,3,Asia,High income,24.4764,54.3705,True,True,True
+9,ARG,AR,032,Argentina,Argentina,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,-34.6118,-58.4173,True,True,True
+10,ARM,AM,051,Armenia,Armenia,Country,9,Asia,Western Asia,3,Asia,Upper middle income,40.1596,44.509,True,True,True
+11,ASM,AS,016,American Samoa,American Samoa,Country,18,Oceania,Polynesia,5,Oceania,High income,-14.2846,-170.691,True,False,True
+12,ATA,AQ,010,Antarctica,Antarctica,Country,14,Unclassified,Unclassified,6,Global / Unclassified,Not Classified,-75.251,-0.0714,False,False,False
+13,ATF,TF,260,French Southern Territories,French Southern Territories,Country,2,Africa,Sub-Saharan Africa,1,Africa,Not Classified,-49.2804,69.3486,False,True,True
+14,ATG,AG,028,Antigua and Barbuda,Antigua and Barbuda,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,17.1175,-61.8456,True,False,True
+15,AUS,AU,036,Australia,Australia,Country,15,Oceania,Australia and New Zealand,5,Oceania,High income,-35.282,149.129,True,True,True
+16,AUT,AT,040,Austria,Austria,Country,13,Europe,Western Europe,4,Europe,High income,48.2201,16.3798,True,True,True
+17,AZE,AZ,031,Azerbaijan,Azerbaijan,Country,9,Asia,Western Asia,3,Asia,Upper middle income,40.3834,49.8932,True,True,True
+18,BDI,BI,108,Burundi,Burundi,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-3.3784,29.3639,True,True,True
+19,BEL,BE,056,Belgium,Belgium,Country,13,Europe,Western Europe,4,Europe,High income,50.8371,4.3676,True,True,True
+20,BEN,BJ,204,Benin,Benin,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,6.4779,2.6323,True,True,True
+21,BES,BQ,535,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,,,False,False,False
+22,BFA,BF,854,Burkina Faso,Burkina Faso,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,12.3605,-1.5339,True,True,True
+23,BGD,BD,050,Bangladesh,Bangladesh,Country,8,Asia,Southern Asia,3,Asia,Lower middle income,23.7055,90.4113,True,True,True
+24,BGR,BG,100,Bulgaria,Bulgaria,Country,10,Europe,Eastern Europe,4,Europe,High income,42.7105,23.3238,True,True,True
+25,BHR,BH,048,Bahrain,Bahrain,Country,9,Asia,Western Asia,3,Asia,High income,26.1921,50.5354,True,False,True
+26,BHS,BS,044,Bahamas,Bahamas,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,25.0661,-77.339,True,True,True
+27,BIH,BA,070,Bosnia and Herzegovina,Bosnia and Herzegovina,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,43.8607,18.4214,True,True,True
+28,BLM,BL,652,Saint Barthélemy,Saint Barthélemy,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,,,False,False,True
+29,BLR,BY,112,Belarus,Belarus,Country,10,Europe,Eastern Europe,4,Europe,Upper middle income,53.9678,27.5766,True,True,True
+30,BLZ,BZ,084,Belize,Belize,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,17.2534,-88.7713,True,True,True
+31,BMU,BM,060,Bermuda,Bermuda,Country,4,Americas,Northern America,2,Americas,High income,32.3293,-64.706,True,False,True
+32,BOL,BO,068,Bolivia,"Bolivia, Plurinational State of",Country,3,Americas,Latin America and the Caribbean,2,Americas,Lower middle income,-13.9908,-66.1936,True,True,True
+33,BRA,BR,076,Brazil,Brazil,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,-15.7801,-47.9292,True,True,True
+34,BRB,BB,052,Barbados,Barbados,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,13.0935,-59.6105,True,False,True
+35,BRN,BN,096,Brunei,Brunei Darussalam,Country,7,Asia,South-eastern Asia,3,Asia,High income,4.942,114.946,True,True,True
+36,BTN,BT,064,Bhutan,Bhutan,Country,8,Asia,Southern Asia,3,Asia,Lower middle income,27.5768,89.6177,True,True,True
+37,BVT,BV,074,Bouvet Island,Bouvet Island,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,-54.4232,3.4132,False,False,False
+38,BWA,BW,072,Botswana,Botswana,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,-24.6544,25.9201,True,True,True
+39,CAF,CF,140,Central African Republic,Central African Republic,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,5.6306,21.6407,True,True,True
+40,CAN,CA,124,Canada,Canada,Country,4,Americas,Northern America,2,Americas,High income,45.4215,-75.6919,True,True,True
+41,CCK,CC,166,Cocos (Keeling) Islands,Cocos (Keeling) Islands,Country,15,Oceania,Australia and New Zealand,5,Oceania,Not Classified,-12.1642,96.871,False,False,False
+42,CHE,CH,756,Switzerland,Switzerland,Country,13,Europe,Western Europe,4,Europe,High income,46.948,7.4482,True,True,True
+43,CHL,CL,152,Chile,Chile,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,-33.475,-70.6475,True,True,True
+44,CHN,CN,156,China,China,Country,6,Asia,Eastern Asia,3,Asia,Upper middle income,40.0495,116.286,True,True,True
+45,CIV,CI,384,Cote d'Ivoire,Côte d'Ivoire,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,5.332,-4.0305,True,True,True
+46,CMR,CM,120,Cameroon,Cameroon,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,3.8721,11.5174,True,True,True
+47,COD,CD,180,DR Congo,"Congo, Democratic Republic of the",Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-4.325,15.3222,True,True,True
+48,COG,CG,178,Congo,Congo,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-4.2767,15.2662,True,True,True
+49,COK,CK,184,Cook Islands,Cook Islands,Country,18,Oceania,Polynesia,5,Oceania,Not Classified,-21.2367,-159.7777,False,False,True
+50,COL,CO,170,Colombia,Colombia,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,4.6099,-74.082,True,True,True
+51,COM,KM,174,Comoros,Comoros,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-11.6986,43.2418,True,False,True
+52,CPV,CV,132,Cabo Verde,Cabo Verde,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,14.9218,-23.5087,True,False,True
+53,CRI,CR,188,Costa Rica,Costa Rica,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,9.637,-84.0089,True,True,True
+54,CUB,CU,192,Cuba,Cuba,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,23.1333,-82.3667,True,True,True
+55,CUW,CW,531,Curaçao,Curaçao,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,,,True,False,True
+56,CXR,CX,162,Christmas Island,Christmas Island,Country,15,Oceania,Australia and New Zealand,5,Oceania,Not Classified,-10.4475,105.6904,False,False,False
+57,CYM,KY,136,Cayman Islands,Cayman Islands,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,19.3022,-81.3857,True,False,True
+58,CYP,CY,196,Cyprus,Cyprus,Country,9,Asia,Western Asia,3,Asia,High income,35.1676,33.3736,True,True,True
+59,CZE,CZ,203,Czechia,Czechia,Country,10,Europe,Eastern Europe,4,Europe,High income,50.0878,14.4205,True,True,True
+60,DEU,DE,276,Germany,Germany,Country,13,Europe,Western Europe,4,Europe,High income,52.5235,13.4115,True,True,True
+61,DJI,DJ,262,Djibouti,Djibouti,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,11.5806,43.1425,True,True,True
+62,DMA,DM,212,Dominica,Dominica,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,15.2976,-61.39,True,False,True
+63,DNK,DK,208,Denmark,Denmark,Country,11,Europe,Northern Europe,4,Europe,High income,55.6763,12.5681,True,True,True
+64,DOM,DO,214,Dominican Republic,Dominican Republic,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,18.479,-69.8908,True,True,True
+65,DZA,DZ,012,Algeria,Algeria,Country,1,Africa,Northern Africa,1,Africa,Upper middle income,36.7397,3.051,True,True,True
+66,ECU,EC,218,Ecuador,Ecuador,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,-0.2295,-78.5243,True,True,True
+67,EGY,EG,818,Egypt,Egypt,Country,1,Africa,Northern Africa,1,Africa,Lower middle income,30.0982,31.2461,True,True,True
+68,ERI,ER,232,Eritrea,Eritrea,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,15.3315,38.9183,True,True,True
+69,ESH,EH,732,Western Sahara,Western Sahara,Country,1,Africa,Northern Africa,1,Africa,Not Classified,24.2155,-12.8858,False,True,True
+70,ESP,ES,724,Spain,Spain,Country,12,Europe,Southern Europe,4,Europe,High income,40.4167,-3.7033,True,True,True
+71,EST,EE,233,Estonia,Estonia,Country,11,Europe,Northern Europe,4,Europe,High income,59.4392,24.7586,True,True,True
+72,ETH,ET,231,Ethiopia,Ethiopia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,9.0227,38.7468,True,True,True
+73,FIN,FI,246,Finland,Finland,Country,11,Europe,Northern Europe,4,Europe,High income,60.1608,24.9525,True,True,True
+74,FJI,FJ,242,Fiji,Fiji,Country,16,Oceania,Melanesia,5,Oceania,Upper middle income,-18.1149,178.399,True,True,True
+75,FLK,FK,238,Falkland Islands (Malvinas),Falkland Islands (Malvinas),Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,-51.7963,-59.5236,False,True,True
+76,FRA,FR,250,France,France,Country,13,Europe,Western Europe,4,Europe,High income,48.8566,2.351,True,True,True
+77,FRO,FO,234,Faroe Islands,Faroe Islands,Country,11,Europe,Northern Europe,4,Europe,High income,61.8926,-6.9118,True,False,True
+78,FSM,FM,583,Micronesia,"Micronesia, Federated States of",Country,17,Oceania,Micronesia,5,Oceania,Upper middle income,6.9177,158.185,True,False,True
+79,GAB,GA,266,Gabon,Gabon,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,0.3883,9.4516,True,True,True
+80,GBR,GB,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,Country,11,Europe,Northern Europe,4,Europe,High income,51.5002,-0.1262,True,True,True
+81,GEO,GE,268,Georgia,Georgia,Country,9,Asia,Western Asia,3,Asia,Upper middle income,41.71,44.793,True,True,True
+82,GGY,GG,831,Guernsey,Guernsey,Country,11,Europe,Northern Europe,4,Europe,Not Classified,49.4657,-2.5853,False,False,True
+83,GHA,GH,288,Ghana,Ghana,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,5.5705,-0.2079,True,True,True
+84,GIB,GI,292,Gibraltar,Gibraltar,Country,12,Europe,Southern Europe,4,Europe,High income,36.1377,-5.3454,True,False,False
+85,GIN,GN,324,Guinea,Guinea,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,9.5167,-13.7,True,True,True
+86,GLP,GP,312,Guadeloupe,Guadeloupe,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,16.996,-62.0676,False,False,False
+87,GMB,GM,270,Gambia,Gambia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,13.4495,-16.5885,True,True,True
+88,GNB,GW,624,Guinea-Bissau,Guinea-Bissau,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,11.8037,-15.1804,True,True,True
+89,GNQ,GQ,226,Equatorial Guinea,Equatorial Guinea,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,3.7523,8.7741,True,True,True
+90,GRC,GR,300,Greece,Greece,Country,12,Europe,Southern Europe,4,Europe,High income,37.9792,23.7166,True,True,True
+91,GRD,GD,308,Grenada,Grenada,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,12.0653,-61.7449,True,False,True
+92,GRL,GL,304,Greenland,Greenland,Country,4,Americas,Northern America,2,Americas,High income,64.1836,-51.7214,True,True,True
+93,GTM,GT,320,Guatemala,Guatemala,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,14.6248,-90.5328,True,True,True
+94,GUF,GF,254,French Guiana,French Guiana,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,3.9339,-53.1258,False,False,False
+95,GUM,GU,316,Guam,Guam,Country,17,Oceania,Micronesia,5,Oceania,High income,13.4443,144.794,True,False,True
+96,GUY,GY,328,Guyana,Guyana,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,6.8046,-58.1548,True,True,True
+97,HKG,HK,344,Hong Kong,Hong Kong,Country,6,Asia,Eastern Asia,3,Asia,High income,22.3964,114.109,True,False,True
+98,HMD,HM,334,Heard Island and McDonald Islands,Heard Island and McDonald Islands,Country,15,Oceania,Australia and New Zealand,5,Oceania,Not Classified,-53.0818,73.5042,False,False,True
+99,HND,HN,340,Honduras,Honduras,Country,3,Americas,Latin America and the Caribbean,2,Americas,Lower middle income,15.1333,-87.4667,True,True,True
+100,HRV,HR,191,Croatia,Croatia,Country,12,Europe,Southern Europe,4,Europe,High income,45.8069,15.9614,True,True,True
+101,HTI,HT,332,Haiti,Haiti,Country,3,Americas,Latin America and the Caribbean,2,Americas,Lower middle income,18.5392,-72.3288,True,True,True
+102,HUN,HU,348,Hungary,Hungary,Country,10,Europe,Eastern Europe,4,Europe,High income,47.4984,19.0408,True,True,True
+103,IDN,ID,360,Indonesia,Indonesia,Country,7,Asia,South-eastern Asia,3,Asia,Upper middle income,-6.1975,106.83,True,True,True
+104,IMN,IM,833,Isle of Man,Isle of Man,Country,11,Europe,Northern Europe,4,Europe,High income,54.1509,-4.4793,True,False,True
+105,IND,IN,356,India,India,Country,8,Asia,Southern Asia,3,Asia,Lower middle income,28.6353,77.225,True,True,True
+106,IOT,IO,086,British Indian Ocean Territory,British Indian Ocean Territory,Country,2,Africa,Sub-Saharan Africa,1,Africa,Not Classified,-6.3432,71.8765,False,False,True
+107,IRL,IE,372,Ireland,Ireland,Country,11,Europe,Northern Europe,4,Europe,High income,53.3441,-6.2675,True,True,True
+108,IRN,IR,364,Iran,"Iran, Islamic Republic of",Country,8,Asia,Southern Asia,3,Asia,Upper middle income,35.6878,51.4447,True,True,True
+109,IRQ,IQ,368,Iraq,Iraq,Country,9,Asia,Western Asia,3,Asia,Upper middle income,33.3302,44.394,True,True,True
+110,ISL,IS,352,Iceland,Iceland,Country,11,Europe,Northern Europe,4,Europe,High income,64.1353,-21.8952,True,True,True
+111,ISR,IL,376,Israel,Israel,Country,9,Asia,Western Asia,3,Asia,High income,31.7717,35.2035,True,True,True
+112,ITA,IT,380,Italy,Italy,Country,12,Europe,Southern Europe,4,Europe,High income,41.8955,12.4823,True,True,True
+113,JAM,JM,388,Jamaica,Jamaica,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,17.9927,-76.792,True,True,True
+114,JEY,JE,832,Jersey,Jersey,Country,11,Europe,Northern Europe,4,Europe,Not Classified,49.2144,-2.1313,False,False,True
+115,JOR,JO,400,Jordan,Jordan,Country,9,Asia,Western Asia,3,Asia,Upper middle income,31.9497,35.9263,True,True,True
+116,JPN,JP,392,Japan,Japan,Country,6,Asia,Eastern Asia,3,Asia,High income,35.67,139.77,True,True,True
+117,KAZ,KZ,398,Kazakhstan,Kazakhstan,Country,5,Asia,Central Asia,3,Asia,Upper middle income,51.1879,71.4382,True,True,True
+118,KEN,KE,404,Kenya,Kenya,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-1.2797,36.8126,True,True,True
+119,KGZ,KG,417,Kyrgyzstan,Kyrgyzstan,Country,5,Asia,Central Asia,3,Asia,Lower middle income,42.8851,74.6057,True,True,True
+120,KHM,KH,116,Cambodia,Cambodia,Country,7,Asia,South-eastern Asia,3,Asia,Lower middle income,11.5556,104.874,True,True,True
+121,KIR,KI,296,Kiribati,Kiribati,Country,17,Oceania,Micronesia,5,Oceania,Lower middle income,1.3291,172.979,True,False,True
+122,KNA,KN,659,Saint Kitts and Nevis,Saint Kitts and Nevis,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,17.3,-62.7309,True,False,True
+123,KOR,KR,410,South Korea,"Korea, Republic of",Country,6,Asia,Eastern Asia,3,Asia,High income,37.5323,126.957,True,True,True
+124,KWT,KW,414,Kuwait,Kuwait,Country,9,Asia,Western Asia,3,Asia,High income,29.3721,47.9824,True,True,True
+125,LAO,LA,418,Laos,Lao People's Democratic Republic,Country,7,Asia,South-eastern Asia,3,Asia,Lower middle income,18.5826,102.177,True,True,True
+126,LBN,LB,422,Lebanon,Lebanon,Country,9,Asia,Western Asia,3,Asia,Lower middle income,33.8872,35.5134,True,True,True
+127,LBR,LR,430,Liberia,Liberia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,6.3004,-10.7957,True,True,True
+128,LBY,LY,434,Libya,Libya,Country,1,Africa,Northern Africa,1,Africa,Upper middle income,32.8578,13.1072,True,True,True
+129,LCA,LC,662,Saint Lucia,Saint Lucia,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,14.0,-60.9832,True,False,True
+130,LIE,LI,438,Liechtenstein,Liechtenstein,Country,13,Europe,Western Europe,4,Europe,High income,47.1411,9.5215,True,False,True
+131,LKA,LK,144,Sri Lanka,Sri Lanka,Country,8,Asia,Southern Asia,3,Asia,Upper middle income,6.9215,79.8528,True,True,True
+132,LSO,LS,426,Lesotho,Lesotho,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-29.5208,27.7167,True,True,True
+133,LTU,LT,440,Lithuania,Lithuania,Country,11,Europe,Northern Europe,4,Europe,High income,54.6896,25.2799,True,True,True
+134,LUX,LU,442,Luxembourg,Luxembourg,Country,13,Europe,Western Europe,4,Europe,High income,49.61,6.1296,True,True,True
+135,LVA,LV,428,Latvia,Latvia,Country,11,Europe,Northern Europe,4,Europe,High income,56.9465,24.1048,True,True,True
+136,MAC,MO,446,Macao,Macao,Country,6,Asia,Eastern Asia,3,Asia,High income,22.1667,113.55,True,False,True
+137,MAF,MF,663,Saint Martin (French part),Saint Martin (French part),Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,,,True,False,True
+138,MAR,MA,504,Morocco,Morocco,Country,1,Africa,Northern Africa,1,Africa,Lower middle income,33.9905,-6.8704,True,True,True
+139,MCO,MC,492,Monaco,Monaco,Country,13,Europe,Western Europe,4,Europe,High income,43.7325,7.4189,True,False,True
+140,MDA,MD,498,Moldova,"Moldova, Republic of",Country,10,Europe,Eastern Europe,4,Europe,Upper middle income,47.0167,28.8497,True,True,True
+141,MDG,MG,450,Madagascar,Madagascar,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-20.4667,45.7167,True,True,True
+142,MDV,MV,462,Maldives,Maldives,Country,8,Asia,Southern Asia,3,Asia,Upper middle income,4.1742,73.5109,True,False,True
+143,MEX,MX,484,Mexico,Mexico,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,19.427,-99.1276,True,True,True
+144,MHL,MH,584,Marshall Islands,Marshall Islands,Country,17,Oceania,Micronesia,5,Oceania,Upper middle income,7.1105,171.135,True,False,True
+145,MKD,MK,807,North Macedonia,North Macedonia,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,42.0024,21.4361,True,True,True
+146,MLI,ML,466,Mali,Mali,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,13.5667,-7.5003,True,True,True
+147,MLT,MT,470,Malta,Malta,Country,12,Europe,Southern Europe,4,Europe,High income,35.9042,14.5189,True,False,True
+148,MMR,MM,104,Myanmar,Myanmar,Country,7,Asia,South-eastern Asia,3,Asia,Lower middle income,21.914,95.9562,True,True,True
+149,MNE,ME,499,Montenegro,Montenegro,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,42.4602,19.2595,True,True,True
+150,MNG,MN,496,Mongolia,Mongolia,Country,6,Asia,Eastern Asia,3,Asia,Upper middle income,47.9129,106.937,True,True,True
+151,MNP,MP,580,Northern Mariana Islands,Northern Mariana Islands,Country,17,Oceania,Micronesia,5,Oceania,High income,15.1935,145.765,True,False,True
+152,MOZ,MZ,508,Mozambique,Mozambique,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-25.9664,32.5713,True,True,True
+153,MRT,MR,478,Mauritania,Mauritania,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,18.2367,-15.9824,True,True,True
+154,MSR,MS,500,Montserrat,Montserrat,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,16.7425,-62.1874,False,False,True
+155,MTQ,MQ,474,Martinique,Martinique,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,14.6415,-61.0242,False,False,False
+156,MUS,MU,480,Mauritius,Mauritius,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,-20.1605,57.4977,True,False,True
+157,MWI,MW,454,Malawi,Malawi,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-13.9899,33.7703,True,True,True
+158,MYS,MY,458,Malaysia,Malaysia,Country,7,Asia,South-eastern Asia,3,Asia,Upper middle income,3.1243,101.684,True,True,True
+159,MYT,YT,175,Mayotte,Mayotte,Country,2,Africa,Sub-Saharan Africa,1,Africa,Not Classified,-12.8275,45.1662,False,False,False
+160,NAM,,516,Namibia,Namibia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-22.5648,17.0931,True,True,True
+161,NCL,NC,540,New Caledonia,New Caledonia,Country,16,Oceania,Melanesia,5,Oceania,High income,-22.2677,166.464,True,True,True
+162,NER,NE,562,Niger,Niger,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,13.514,2.1073,True,True,True
+163,NFK,NF,574,Norfolk Island,Norfolk Island,Country,15,Oceania,Australia and New Zealand,5,Oceania,Not Classified,-29.0408,167.9547,False,False,True
+164,NGA,NG,566,Nigeria,Nigeria,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,9.058,7.4891,True,True,True
+165,NIC,NI,558,Nicaragua,Nicaragua,Country,3,Americas,Latin America and the Caribbean,2,Americas,Lower middle income,12.1475,-86.2734,True,True,True
+166,NIU,NU,570,Niue,Niue,Country,18,Oceania,Polynesia,5,Oceania,Not Classified,-19.0544,-169.8672,False,False,True
+167,NLD,NL,528,"Netherlands, Kingdom of the","Netherlands, Kingdom of the",Country,13,Europe,Western Europe,4,Europe,High income,52.3738,4.891,True,True,True
+168,NOR,NO,578,Norway,Norway,Country,11,Europe,Northern Europe,4,Europe,High income,59.9138,10.7387,True,True,True
+169,NPL,NP,524,Nepal,Nepal,Country,8,Asia,Southern Asia,3,Asia,Lower middle income,27.6939,85.3157,True,True,True
+170,NRU,NR,520,Nauru,Nauru,Country,17,Oceania,Micronesia,5,Oceania,High income,-0.5477,166.9209,True,False,True
+171,NZL,NZ,554,New Zealand,New Zealand,Country,15,Oceania,Australia and New Zealand,5,Oceania,High income,-41.2865,174.776,True,True,True
+172,OMN,OM,512,Oman,Oman,Country,9,Asia,Western Asia,3,Asia,High income,23.6105,58.5874,True,True,True
+173,PAK,PK,586,Pakistan,Pakistan,Country,8,Asia,Southern Asia,3,Asia,Lower middle income,30.5167,72.8,True,True,True
+174,PAN,PA,591,Panama,Panama,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,8.9943,-79.5188,True,True,True
+175,PCN,PN,612,Pitcairn,Pitcairn,Country,18,Oceania,Polynesia,5,Oceania,Not Classified,-24.7036,-127.4393,False,False,True
+176,PER,PE,604,Peru,Peru,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,-12.0931,-77.0465,True,True,True
+177,PHL,PH,608,Philippines,Philippines,Country,7,Asia,South-eastern Asia,3,Asia,Upper middle income,14.5515,121.035,True,True,True
+178,PLW,PW,585,Palau,Palau,Country,17,Oceania,Micronesia,5,Oceania,High income,7.3419,134.479,True,False,True
+179,PNG,PG,598,Papua New Guinea,Papua New Guinea,Country,16,Oceania,Melanesia,5,Oceania,Lower middle income,-9.4736,147.194,True,True,True
+180,POL,PL,616,Poland,Poland,Country,10,Europe,Eastern Europe,4,Europe,High income,52.26,21.02,True,True,True
+181,PRI,PR,630,Puerto Rico,Puerto Rico,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,18.23,-66.0,True,True,True
+182,PRK,KP,408,North Korea,"Korea, Democratic People's Republic of",Country,6,Asia,Eastern Asia,3,Asia,Low income,39.0319,125.754,True,True,True
+183,PRT,PT,620,Portugal,Portugal,Country,12,Europe,Southern Europe,4,Europe,High income,38.7072,-9.1355,True,True,True
+184,PRY,PY,600,Paraguay,Paraguay,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,-25.3005,-57.6362,True,True,True
+185,PSE,PS,275,Palestine,"Palestine, State of",Country,9,Asia,Western Asia,3,Asia,Lower middle income,31.9522,35.2332,True,True,True
+186,PYF,PF,258,French Polynesia,French Polynesia,Country,18,Oceania,Polynesia,5,Oceania,High income,-17.535,-149.57,True,False,True
+187,QAT,QA,634,Qatar,Qatar,Country,9,Asia,Western Asia,3,Asia,High income,25.2948,51.5082,True,True,True
+188,REU,RE,638,Réunion,Réunion,Country,2,Africa,Sub-Saharan Africa,1,Africa,Not Classified,-21.1151,55.5364,False,False,False
+189,ROU,RO,642,Romania,Romania,Country,10,Europe,Eastern Europe,4,Europe,High income,44.4479,26.0979,True,True,True
+190,RUS,RU,643,Russia,Russian Federation,Country,10,Europe,Eastern Europe,4,Europe,High income,55.7558,37.6176,True,True,True
+191,RWA,RW,646,Rwanda,Rwanda,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,-1.9532,30.0587,True,True,True
+192,SAU,SA,682,Saudi Arabia,Saudi Arabia,Country,9,Asia,Western Asia,3,Asia,High income,24.6748,46.6977,True,True,True
+193,SDN,SD,729,Sudan,Sudan,Country,1,Africa,Northern Africa,1,Africa,Low income,15.5932,32.5363,True,True,True
+194,SEN,SN,686,Senegal,Senegal,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,14.7247,-17.4734,True,True,True
+195,SGP,SG,702,Singapore,Singapore,Country,7,Asia,South-eastern Asia,3,Asia,High income,1.2894,103.85,True,False,True
+196,SGS,GS,239,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,Country,3,Americas,Latin America and the Caribbean,2,Americas,Not Classified,-54.4296,-36.5879,False,False,True
+197,SHN,SH,654,"Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",Country,2,Africa,Sub-Saharan Africa,1,Africa,Not Classified,-24.1435,-10.0307,False,False,True
+198,SJM,SJ,744,Svalbard and Jan Mayen,Svalbard and Jan Mayen,Country,11,Europe,Northern Europe,4,Europe,Not Classified,77.5536,23.6703,False,False,False
+199,SLB,SB,090,Solomon Islands,Solomon Islands,Country,16,Oceania,Melanesia,5,Oceania,Lower middle income,-9.4268,159.949,True,True,True
+200,SLE,SL,694,Sierra Leone,Sierra Leone,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,8.4821,-13.2134,True,True,True
+201,SLV,SV,222,El Salvador,El Salvador,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,13.7034,-89.2073,True,True,True
+202,SMR,SM,674,San Marino,San Marino,Country,12,Europe,Southern Europe,4,Europe,High income,43.9322,12.4486,True,False,True
+203,SOM,SO,706,Somalia,Somalia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,2.0751,45.3254,True,True,True
+204,SPM,PM,666,Saint Pierre and Miquelon,Saint Pierre and Miquelon,Country,4,Americas,Northern America,2,Americas,Not Classified,46.9419,-56.2711,False,False,True
+205,SRB,RS,688,Serbia,Serbia,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,44.8024,20.4656,True,True,True
+206,SSD,SS,728,South Sudan,South Sudan,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,4.85,31.6,True,True,True
+207,STP,ST,678,Sao Tome and Principe,Sao Tome and Principe,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,0.2062,6.6071,True,False,True
+208,SUR,SR,740,Suriname,Suriname,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,5.8232,-55.1679,True,True,True
+209,SVK,SK,703,Slovakia,Slovakia,Country,10,Europe,Eastern Europe,4,Europe,High income,48.1484,17.1073,True,True,True
+210,SVN,SI,705,Slovenia,Slovenia,Country,12,Europe,Southern Europe,4,Europe,High income,46.0546,14.5044,True,True,True
+211,SWE,SE,752,Sweden,Sweden,Country,11,Europe,Northern Europe,4,Europe,High income,59.3327,18.0645,True,True,True
+212,SWZ,SZ,748,Eswatini,Eswatini,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-26.5225,31.4659,True,True,True
+213,SXM,SX,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,,,True,False,True
+214,SYC,SC,690,Seychelles,Seychelles,Country,2,Africa,Sub-Saharan Africa,1,Africa,High income,-4.6309,55.4466,True,False,True
+215,SYR,SY,760,Syria,Syrian Arab Republic,Country,9,Asia,Western Asia,3,Asia,Low income,33.5146,36.3119,True,True,True
+216,TCA,TC,796,Turks and Caicos Islands,Turks and Caicos Islands,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,21.4603,-71.1414,True,False,True
+217,TCD,TD,148,Chad,Chad,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,12.1048,15.0445,True,True,True
+218,TGO,TG,768,Togo,Togo,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,6.1228,1.2255,True,True,True
+219,THA,TH,764,Thailand,Thailand,Country,7,Asia,South-eastern Asia,3,Asia,Upper middle income,13.7308,100.521,True,True,True
+220,TJK,TJ,762,Tajikistan,Tajikistan,Country,5,Asia,Central Asia,3,Asia,Lower middle income,38.5878,68.7864,True,True,True
+221,TKL,TK,772,Tokelau,Tokelau,Country,18,Oceania,Polynesia,5,Oceania,Not Classified,-8.9674,-171.8559,False,False,False
+222,TKM,TM,795,Turkmenistan,Turkmenistan,Country,5,Asia,Central Asia,3,Asia,Upper middle income,37.9509,58.3794,True,True,True
+223,TLS,TL,626,Timor-Leste,Timor-Leste,Country,7,Asia,South-eastern Asia,3,Asia,Lower middle income,-8.5667,125.567,True,True,True
+224,TON,TO,776,Tonga,Tonga,Country,18,Oceania,Polynesia,5,Oceania,Upper middle income,-21.136,-175.216,True,False,True
+225,TTO,TT,780,Trinidad and Tobago,Trinidad and Tobago,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,10.6596,-61.4789,True,True,True
+226,TUN,TN,788,Tunisia,Tunisia,Country,1,Africa,Northern Africa,1,Africa,Lower middle income,36.7899,10.21,True,True,True
+227,TUR,TR,792,Turkey,Türkiye,Country,9,Asia,Western Asia,3,Asia,Upper middle income,39.7153,32.3606,True,True,True
+228,TUV,TV,798,Tuvalu,Tuvalu,Country,18,Oceania,Polynesia,5,Oceania,Upper middle income,-8.6315,179.0896,True,False,False
+229,TWN,TW,158,Taiwan,"Taiwan, Province of China",Country,14,Unclassified,Unclassified,6,Global / Unclassified,Not Classified,23.6978,120.9605,False,True,True
+230,TZA,TZ,834,Tanzania,"Tanzania, United Republic of",Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-6.1749,35.7382,True,True,True
+231,UGA,UG,800,Uganda,Uganda,Country,2,Africa,Sub-Saharan Africa,1,Africa,Low income,0.3143,32.5729,True,True,True
+232,UKR,UA,804,Ukraine,Ukraine,Country,10,Europe,Eastern Europe,4,Europe,Upper middle income,50.4536,30.5038,True,True,True
+233,UMI,UM,581,United States Minor Outlying Islands,United States Minor Outlying Islands,Country,17,Oceania,Micronesia,5,Oceania,Not Classified,,,False,False,False
+234,URY,UY,858,Uruguay,Uruguay,Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,-34.8941,-56.0675,True,True,True
+235,USA,US,840,United States,United States of America,Country,4,Americas,Northern America,2,Americas,High income,38.8895,-77.032,True,True,True
+236,UZB,UZ,860,Uzbekistan,Uzbekistan,Country,5,Asia,Central Asia,3,Asia,Lower middle income,41.3052,69.269,True,True,True
+237,VAT,VA,336,Holy See,Holy See,Country,12,Europe,Southern Europe,4,Europe,Not Classified,41.9029,12.4534,False,False,True
+238,VCT,VC,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Country,3,Americas,Latin America and the Caribbean,2,Americas,Upper middle income,13.2035,-61.2653,True,False,True
+239,VEN,VE,862,Venezuela,"Venezuela, Bolivarian Republic of",Country,3,Americas,Latin America and the Caribbean,2,Americas,Lower middle income,9.0816,-69.8371,True,True,True
+240,VGB,VG,092,Virgin Islands (British),Virgin Islands (British),Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,18.4314,-64.6231,True,False,True
+241,VIR,VI,850,Virgin Islands (U.S.),Virgin Islands (U.S.),Country,3,Americas,Latin America and the Caribbean,2,Americas,High income,18.3358,-64.8963,True,False,True
+242,VNM,VN,704,Vietnam,Viet Nam,Country,7,Asia,South-eastern Asia,3,Asia,Upper middle income,21.0069,105.825,True,True,True
+243,VUT,VU,548,Vanuatu,Vanuatu,Country,16,Oceania,Melanesia,5,Oceania,Lower middle income,-17.7404,168.321,True,True,True
+244,WLF,WF,876,Wallis and Futuna,Wallis and Futuna,Country,18,Oceania,Polynesia,5,Oceania,Not Classified,-13.7688,-177.1561,False,False,True
+245,WSM,WS,882,Samoa,Samoa,Country,18,Oceania,Polynesia,5,Oceania,Upper middle income,-13.8314,-171.752,True,False,True
+246,YEM,YE,887,Yemen,Yemen,Country,9,Asia,Western Asia,3,Asia,Low income,15.352,44.2075,True,True,True
+247,ZAF,ZA,710,South Africa,South Africa,Country,2,Africa,Sub-Saharan Africa,1,Africa,Upper middle income,-25.746,28.1871,True,True,True
+248,ZMB,ZM,894,Zambia,Zambia,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-15.3982,28.2937,True,True,True
+249,ZWE,ZW,716,Zimbabwe,Zimbabwe,Country,2,Africa,Sub-Saharan Africa,1,Africa,Lower middle income,-17.8312,31.0672,True,True,True
+250,GLB,GL,000,World (Global),Global Aggregate,Global,19,Global / Aggregate,Global / Aggregate,6,Global / Unclassified,Aggregate,0.0,0.0,False,False,False
+251,OWID_NHM,NH,001,Northern Hemisphere,Northern Hemisphere Aggregate,Hemisphere,19,Global / Aggregate,Global / Aggregate,6,Global / Unclassified,Aggregate,45.0,0.0,False,False,False
+252,OWID_SHM,SH,002,Southern Hemisphere,Southern Hemisphere Aggregate,Hemisphere,19,Global / Aggregate,Global / Aggregate,6,Global / Unclassified,Aggregate,-45.0,0.0,False,False,False
+253,XKX,XK,999,Kosovo,Kosovo,Country,12,Europe,Southern Europe,4,Europe,Upper middle income,42.6026,20.903,True,True,True

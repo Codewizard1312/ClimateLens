@@ -1,0 +1,20 @@
+table SelEmissionsMetric
+	lineageTag: 814b29f9-551b-5bca-850d-21798fbd6f60
+
+	column Metric
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: 3d591a82-8b72-52d2-a68b-fbda6fab8ec0
+		summarizeBy: none
+		sourceColumn: [OptionLabel]
+
+	column SortOrder
+		dataType: int64
+		isHidden
+		lineageTag: 0abfbd7c-5b3d-5a6e-84cb-ec35af0414e6
+		summarizeBy: none
+		sourceColumn: [SortOrder]
+
+	partition SelEmissionsMetric = calculated
+		mode: import
+		source = DATATABLE("SortOrder", INTEGER, "OptionLabel", STRING, {(1, "Total CO2 (Mt)"), (2, "CO2 per Capita (t)"), (3, "CO2 Intensity (kg/$)")})

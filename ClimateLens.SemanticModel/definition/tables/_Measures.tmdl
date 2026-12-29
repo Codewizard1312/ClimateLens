@@ -1,0 +1,942 @@
+table _Measures
+	lineageTag: 637a9467-1698-5168-8f56-eacfeff00dbd
+
+	/// Currently selected reporting year (defaults to 2024).
+	measure 'Selected Year' = SELECTEDVALUE(DimDate[Year], 2024)
+		formatString: 0
+		displayFolder: 01. Context & Controls
+		lineageTag: 3a297110-9261-575a-8369-69e2831efeca
+
+	/// Latest year with CO2 emissions data.
+	measure 'Latest Data Year Emissions' = CALCULATE(MAX(FactEmissions[Year]), REMOVEFILTERS(DimDate), NOT ISBLANK(FactEmissions[CO2_Mt]))
+		formatString: 0
+		displayFolder: 01. Context & Controls
+		lineageTag: ee040457-d64e-5f41-8310-edb629514cd9
+
+	/// Selected country or Global.
+	measure 'Selected Country Name' = IF(HASONEVALUE(DimCountry[CountryName]), VALUES(DimCountry[CountryName]), "All Countries")
+		displayFolder: 01. Context & Controls
+		lineageTag: f1a24e4e-d564-53e0-9d70-19e58f210977
+
+	/// Number of sovereign countries with CO2 records.
+	measure 'Countries Reporting Count' = CALCULATE(DISTINCTCOUNT(FactEmissions[CountryKey]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 01. Context & Controls
+		lineageTag: b194c20e-d7d9-50ab-bf92-b8e69af4c9c5
+
+	/// Header freshness indicator.
+	measure 'Data Freshness Label' = VAR MaxT = CALCULATE(MAX(FactTemperature[Year]), REMOVEFILTERS(DimDate), FactTemperature[Granularity] = "Monthly") VAR MaxE = CALCULATE(MAX(FactEmissions[Year]), REMOVEFILTERS(DimDate)) RETURN "Obs. thru " & MaxT & " (Temp) · " & MaxE & " (CO2)"
+		displayFolder: 01. Context & Controls
+		lineageTag: 14a73644-6998-54f3-a0e2-684633dcea1d
+
+	/// Active filter state summary.
+	measure 'Global Filter Reset Indicator' = VAR Cnt = IF(ISFILTERED(DimCountry[ContinentName]), CONCATENATEX(VALUES(DimCountry[ContinentName]), DimCountry[ContinentName], ", "), "Global") VAR Yr = SELECTEDVALUE(DimDate[Year], "All Years") RETURN "Scope: " & Cnt & " | Year: " & Yr
+		displayFolder: 01. Context & Controls
+		lineageTag: 5dc0769c-d192-520c-a80e-05b68da26efd
+
+	/// NASA GISTEMP v4 global anomaly (ref 1951-1980).
+	measure 'Global Temp Anomaly C' = CALCULATE(AVERAGE(FactTemperature[AnomalyC]), FactTemperature[Granularity] = "Monthly", DimCountry[ISO3] = "GLB")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 4c4837fb-5b72-5049-bbc9-a2619efe717c
+
+	/// ERA5 annual country surface temp anomaly (ref 1991-2020).
+	measure 'Country Temp Anomaly C' = CALCULATE(AVERAGE(FactTemperature[AnomalyC]), FactTemperature[Granularity] = "Annual", DimCountry[EntityType] = "Country")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 03a4089a-7a36-5a7a-843c-c3f420b95275
+
+	/// Prior year NASA GISTEMP global anomaly.
+	measure 'Temp Anomaly Prev Year C' = CALCULATE([Global Temp Anomaly C], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: ccad1a9e-1a3c-5622-9c8c-b36723101d8f
+
+	/// Year-over-year change in global anomaly.
+	measure 'Temp Anomaly YoY Delta C' = IF(NOT ISBLANK([Global Temp Anomaly C]) && NOT ISBLANK([Temp Anomaly Prev Year C]), [Global Temp Anomaly C] - [Temp Anomaly Prev Year C], BLANK())
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: c43835d6-cb86-5ffc-b333-e9ef09571e0b
+
+	/// 10-year rolling average NASA GISTEMP anomaly.
+	measure 'Global Temp 10Y Rolling Avg' = VAR EndD = MAX(DimDate[Date]) RETURN CALCULATE([Global Temp Anomaly C], DATESINPERIOD(DimDate[Date], EndD, -10, YEAR))
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 13af8d32-729f-5563-b349-9e4754dc2d70
+
+	/// 5-year rolling average NASA GISTEMP anomaly.
+	measure 'Global Temp 5Y Rolling Avg' = VAR EndD = MAX(DimDate[Date]) RETURN CALCULATE([Global Temp Anomaly C], DATESINPERIOD(DimDate[Date], EndD, -5, YEAR))
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 8425133f-4c44-57ea-af43-f5926393d971
+
+	/// Northern Hemisphere NASA GISTEMP anomaly.
+	measure 'NH Temp Anomaly C' = CALCULATE(AVERAGE(FactTemperature[AnomalyC]), FactTemperature[Granularity] = "Monthly", DimCountry[ISO3] = "OWID_NHM")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: e605eb5c-6b40-5c54-851d-85b84fe84f57
+
+	/// Southern Hemisphere NASA GISTEMP anomaly.
+	measure 'SH Temp Anomaly C' = CALCULATE(AVERAGE(FactTemperature[AnomalyC]), FactTemperature[Granularity] = "Monthly", DimCountry[ISO3] = "OWID_SHM")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 3cbb0c8d-6648-5403-b5b3-0691591193cf
+
+	/// Change in 10Y global mean vs prior 10Y (C/decade proxy).
+	measure 'Decadal Warming Rate C' = VAR EndD = MAX(DimDate[Date]) VAR Curr = CALCULATE([Global Temp Anomaly C], DATESINPERIOD(DimDate[Date], EndD, -10, YEAR)) VAR Prev = CALCULATE([Global Temp Anomaly C], DATESINPERIOD(DimDate[Date], EDATE(EndD, -120), -10, YEAR)) RETURN Curr - Prev
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 76355146-8b20-5188-aedf-6f7e28c086a3
+
+	/// Max observed ERA5 country anomaly in selection.
+	measure 'Highest Country Temp Anomaly C' = CALCULATE(MAX(FactTemperature[AnomalyC]), FactTemperature[Granularity] = "Annual", DimCountry[EntityType] = "Country")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 3140a847-09b9-56ec-a349-155e80a56ed4
+
+	/// ERA5 absolute monthly mean 2m surface temperature.
+	measure 'Avg Surface Temp C' = CALCULATE(AVERAGE(FactTemperature[MeanTempC]), FactTemperature[Granularity] = "MonthlyAbsolute", DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 02. Temperature
+		lineageTag: 4bf3083b-843a-5601-9f89-69f600f8c894
+
+	/// Countries exceeding selected anomaly threshold (C).
+	measure 'Countries Above Temp Threshold' = VAR Thr = [Temp Threshold C Value] / 10 RETURN CALCULATE(DISTINCTCOUNT(FactTemperature[CountryKey]), FILTER(VALUES(DimCountry[CountryKey]), [Country Temp Anomaly C] > Thr))
+		formatString: #,0
+		displayFolder: 02. Temperature
+		lineageTag: a8e9d175-3144-54a6-994a-2dadfcdf94e1
+
+	/// Rank of country by ERA5 anomaly (1 = warmest anomaly).
+	measure 'Country Temp Anomaly Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Country Temp Anomaly C], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 02. Temperature
+		lineageTag: 7988fb76-be83-5c9f-93fb-1d0f8d20f9b8
+
+	/// NOAA Mauna Loa monthly mean atmospheric CO2 (ppm).
+	measure 'Atmospheric CO2 ppm' = AVERAGE(FactAtmosphericCO2[CO2_ppm])
+		formatString: 0.00
+		displayFolder: 02. Temperature
+		lineageTag: 41353ca8-4eff-545c-adf0-844e20ea23fd
+
+	/// YoY rise in Mauna Loa CO2 concentration.
+	measure 'Atmospheric CO2 YoY ppm' = VAR Cur = [Atmospheric CO2 ppm] VAR Prv = CALCULATE([Atmospheric CO2 ppm], SAMEPERIODLASTYEAR(DimDate[Date])) RETURN IF(NOT ISBLANK(Cur) && NOT ISBLANK(Prv), Cur - Prv, BLANK())
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02. Temperature
+		lineageTag: 4f8c78b0-56a9-55b8-b49b-7f94e209d018
+
+	/// Total territorial CO2 emissions (MtCO2) for countries.
+	measure 'Total CO2 Mt' = CALCULATE(SUM(FactEmissions[CO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 3f620b63-9333-51d9-be5d-bb396788f011
+
+	/// Authoritative OWID global CO2 total (MtCO2).
+	measure 'Global CO2 Mt' = CALCULATE(SUM(FactEmissions[CO2_Mt]), DimCountry[ISO3] = "GLB")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 6298e714-2dda-59c8-aefc-b19545c5f185
+
+	/// Prior year country total CO2 emissions.
+	measure 'CO2 Prev Year Mt' = CALCULATE([Total CO2 Mt], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 548c6f1a-afb5-5511-9821-d8ec88d93293
+
+	/// Year-over-year % change in CO2 emissions.
+	measure 'CO2 YoY Change Pct' = DIVIDE([Total CO2 Mt] - [CO2 Prev Year Mt], [CO2 Prev Year Mt], BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 42183bb1-20c9-57bc-b911-bf8ebbdd3b63
+
+	/// Population-weighted CO2 per capita (tonnes/person).
+	measure 'CO2 Per Capita t' = VAR CO2_t = [Total CO2 Mt] * 1000000 VAR Pop = CALCULATE(SUM(FactEmissions[Population]), DimCountry[EntityType] = "Country") RETURN DIVIDE(CO2_t, Pop, BLANK())
+		formatString: 0.00
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 0658ca44-e503-5918-9361-12b0ab7bf5e0
+
+	/// CO2 intensity per unit GDP (kg CO2 / USD).
+	measure 'CO2 Intensity kg per USD' = VAR CO2_kg = [Total CO2 Mt] * 1000000000 VAR GDP = CALCULATE(SUM(FactEmissions[GDP_USD]), DimCountry[EntityType] = "Country") RETURN DIVIDE(CO2_kg, GDP, BLANK())
+		formatString: 0.000
+		displayFolder: 03. Carbon Emissions
+		lineageTag: d1d17656-ff0a-5805-89f9-eac645007dff
+
+	/// Cumulative historical CO2 emissions (MtCO2).
+	measure 'Cumulative CO2 Mt' = CALCULATE(SUM(FactEmissions[CumulativeCO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 0aa9bdc6-8d6d-5229-90b2-589f12f46b7c
+
+	/// Total greenhouse gas emissions incl. CH4/N2O (MtCO2e).
+	measure 'Total GHG MtCO2e' = CALCULATE(SUM(FactEmissions[TotalGHG_MtCO2e]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 0142ff6f-7dc4-5bf1-81a3-b7ddb56d1e5c
+
+	/// Methane emissions (MtCO2e).
+	measure 'Methane MtCO2e' = CALCULATE(SUM(FactEmissions[Methane_MtCO2e]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 5050759d-e9da-5814-8b7c-f05ca3fe2003
+
+	/// Nitrous oxide emissions (MtCO2e).
+	measure 'Nitrous Oxide MtCO2e' = CALCULATE(SUM(FactEmissions[NitrousOxide_MtCO2e]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 196e82b2-2f90-5a82-a266-489d1c2b4371
+
+	/// CO2 from coal combustion (MtCO2).
+	measure 'Coal CO2 Mt' = CALCULATE(SUM(FactEmissions[CoalCO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 68cb2a82-189e-54fb-ba90-ddc072cfc36e
+
+	/// CO2 from oil combustion (MtCO2).
+	measure 'Oil CO2 Mt' = CALCULATE(SUM(FactEmissions[OilCO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 7d075e9b-df4b-5e31-a367-6ed6485a9985
+
+	/// CO2 from natural gas combustion (MtCO2).
+	measure 'Gas CO2 Mt' = CALCULATE(SUM(FactEmissions[GasCO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 8e0cea53-ba40-5de3-8595-cfb925b557a7
+
+	/// CO2 from cement production (MtCO2).
+	measure 'Cement CO2 Mt' = CALCULATE(SUM(FactEmissions[CementCO2_Mt]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 964853a7-7f8e-5860-ba93-2e1f2d10e1ac
+
+	/// Country/region share of global territorial CO2.
+	measure 'Share of Global CO2 Pct' = DIVIDE([Total CO2 Mt], CALCULATE([Total CO2 Mt], REMOVEFILTERS(DimCountry), DimCountry[EntityType] = "Country"), BLANK())
+		formatString: 0.00%
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 984685d3-48bc-56d9-b588-2371091e0131
+
+	/// Sectoral GHG emissions (MtCO2e) from OWID Climate Watch.
+	measure 'Sector Emissions Mt' = CALCULATE(SUM(FactEmissionsSector[Emissions_Mt]), FactEmissionsSector[GasType] = "GHG (CO2e)", DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 54913480-8678-5c48-957a-348939311109
+
+	/// Sectoral CO2-only emissions (MtCO2).
+	measure 'Sector CO2 Only Mt' = CALCULATE(SUM(FactEmissionsSector[Emissions_Mt]), FactEmissionsSector[GasType] = "CO2 Only", DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 3fe8b790-36a2-544f-8048-8064ee0554bb
+
+	/// Rank by annual territorial CO2 (1 = highest).
+	measure 'CO2 Country Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Total CO2 Mt], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 8fde5d6a-5d55-50ba-b62e-ae73ac001082
+
+	/// 10-year compound annual growth rate of CO2.
+	measure 'CO2 CAGR 10Y Pct' = VAR CurYr = MAX(DimDate[Year]) VAR Curr = [Total CO2 Mt] VAR Base = CALCULATE([Total CO2 Mt], REMOVEFILTERS(DimDate), DimDate[Year] = CurYr - 10) RETURN IF(Curr > 0 && Base > 0, POWER(DIVIDE(Curr, Base), 0.1) - 1, BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 03. Carbon Emissions
+		lineageTag: a45ceb38-a5fc-59d9-90d7-53e0315ac395
+
+	/// Dynamic switcher: Total, Per Capita, or Intensity.
+	measure 'Selected Emissions Metric Value' = SWITCH(SELECTEDVALUE(SelEmissionsMetric[Metric], "Total CO2 (Mt)"), "CO2 per Capita (t)", [CO2 Per Capita t], "CO2 Intensity (kg/$)", [CO2 Intensity kg per USD], [Total CO2 Mt])
+		formatString: #,0.00
+		displayFolder: 03. Carbon Emissions
+		lineageTag: 77bfa8ee-324b-5f00-b126-9f65ccbff435
+
+	/// Dynamic chart title for emissions metric.
+	measure 'Selected Emissions Metric Title' = SELECTEDVALUE(SelEmissionsMetric[Metric], "Total CO2 (Mt)") & " by Country"
+		displayFolder: 03. Carbon Emissions
+		lineageTag: a6d7c921-3b48-5b00-b094-678be3511a05
+
+	/// Mean annual population-weighted PM2.5 exposure (ug/m3; NOT live AQI).
+	measure 'PM2.5 Exposure ug_m3' = CALCULATE(AVERAGE(FactAirQuality[Value]), DimPollutant[PollutantCode] = "PM2.5", DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 04. Air Quality
+		lineageTag: d9e33d52-e1ec-5c4f-ad2b-63a391ecc48e
+
+	/// Population-weighted PM2.5 average across countries.
+	measure 'PM2.5 Pop Weighted ug_m3' = VAR T = ADDCOLUMNS(VALUES(DimCountry[CountryKey]), "PM", CALCULATE(AVERAGE(FactAirQuality[Value]), DimPollutant[PollutantCode] = "PM2.5"), "Pop", CALCULATE(AVERAGE(FactWaterResources[Population]))) RETURN DIVIDE(SUMX(T, IF(NOT ISBLANK([PM]) && NOT ISBLANK([Pop]), [PM] * [Pop])), SUMX(T, IF(NOT ISBLANK([PM]) && NOT ISBLANK([Pop]), [Pop])), BLANK())
+		formatString: 0.0
+		displayFolder: 04. Air Quality
+		lineageTag: 8555feee-6bc7-5fd4-91d8-f5901ef792c7
+
+	/// Prior year PM2.5 exposure.
+	measure 'PM2.5 Prev Year ug_m3' = CALCULATE([PM2.5 Exposure ug_m3], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: 0.0
+		displayFolder: 04. Air Quality
+		lineageTag: c950436e-5b5a-5895-8103-629c10f8945e
+
+	/// YoY change in PM2.5 exposure.
+	measure 'PM2.5 YoY Change Pct' = DIVIDE([PM2.5 Exposure ug_m3] - [PM2.5 Prev Year ug_m3], [PM2.5 Prev Year ug_m3], BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 04. Air Quality
+		lineageTag: d61b52b5-7c40-59d9-965d-6ab1fafb5a04
+
+	/// Countries above selected PM2.5 guideline (default WHO 5 ug/m3).
+	measure 'Countries Exceeding PM2.5 Guideline' = VAR G = [PM25 Guideline Value] RETURN CALCULATE(DISTINCTCOUNT(FactAirQuality[CountryKey]), DimPollutant[PollutantCode] = "PM2.5", DimCountry[EntityType] = "Country", FactAirQuality[Value] > G)
+		formatString: #,0
+		displayFolder: 04. Air Quality
+		lineageTag: a43bd2eb-d286-5946-a3db-81d92ff0e9af
+
+	/// Highest PM2.5 region in active filter context.
+	measure 'Most Polluted Region PM2.5' = VAR TopR = TOPN(1, ALLSELECTED(DimCountry[SubRegionName]), [PM2.5 Exposure ug_m3], DESC) RETURN CONCATENATEX(TopR, DimCountry[SubRegionName], ", ")
+		displayFolder: 04. Air Quality
+		lineageTag: 61700873-9f1e-5cbf-b972-f53544a352ed
+
+	/// Annual NOx emission inventory (kilotonnes, CEDS).
+	measure 'NOx Emissions kt' = DIVIDE(CALCULATE(SUM(FactAirQuality[Value]), DimPollutant[PollutantCode] = "NOX", DimCountry[EntityType] = "Country"), 1000, BLANK())
+		formatString: #,0.0
+		displayFolder: 04. Air Quality
+		lineageTag: 9b8742aa-bf9a-5569-825a-ca9bbd92670f
+
+	/// Annual SO2 emission inventory (kilotonnes, CEDS).
+	measure 'SO2 Emissions kt' = DIVIDE(CALCULATE(SUM(FactAirQuality[Value]), DimPollutant[PollutantCode] = "SO2", DimCountry[EntityType] = "Country"), 1000, BLANK())
+		formatString: #,0.0
+		displayFolder: 04. Air Quality
+		lineageTag: 50e41dc3-4790-58aa-9690-fa451b7cb825
+
+	/// Annual CO emission inventory (kilotonnes, CEDS).
+	measure 'CO Emissions kt' = DIVIDE(CALCULATE(SUM(FactAirQuality[Value]), DimPollutant[PollutantCode] = "CO", DimCountry[EntityType] = "Country"), 1000, BLANK())
+		formatString: #,0.0
+		displayFolder: 04. Air Quality
+		lineageTag: afcf819b-2db6-58ec-aaa7-1430f995c5db
+
+	/// Annual Black Carbon inventory (kilotonnes, CEDS).
+	measure 'Black Carbon Emissions kt' = DIVIDE(CALCULATE(SUM(FactAirQuality[Value]), DimPollutant[PollutantCode] = "BC", DimCountry[EntityType] = "Country"), 1000, BLANK())
+		formatString: #,0.0
+		displayFolder: 04. Air Quality
+		lineageTag: e3fbf581-de5b-528d-be28-bd4fd755472e
+
+	/// Selected inventory pollutant emissions (tonnes).
+	measure 'Pollutant Inventory Tonnes' = CALCULATE(SUM(FactAirQuality[Value]), FactAirQuality[MeasurementType] = "Emission Inventory", DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 04. Air Quality
+		lineageTag: 2d9e1704-a6ef-5645-8d5d-f8e0212a8a0b
+
+	/// Country rank by PM2.5 exposure (1 = highest).
+	measure 'PM2.5 Country Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [PM2.5 Exposure ug_m3], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 04. Air Quality
+		lineageTag: 712044fc-9045-530c-b9b4-80af1b180690
+
+	/// Ratio of PM2.5 exposure vs WHO 2021 guideline (5 ug/m3).
+	measure 'PM2.5 WHO Ratio' = DIVIDE([PM2.5 Exposure ug_m3], 5.0, BLANK())
+		formatString: 0.0"x"
+		displayFolder: 04. Air Quality
+		lineageTag: b2eb3a16-c480-5284-bcd2-9c4c91ca6456
+
+	/// Mean annual precipitation depth (mm/year, World Bank).
+	measure 'Avg Precipitation mm' = CALCULATE(AVERAGE(FactPrecipitation[PrecipitationMm]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 05. Precipitation
+		lineageTag: 68de601e-70f1-534e-ad78-35e5ab88e9b5
+
+	/// Deviation vs 1961-1990 WMO baseline (mm).
+	measure 'Precipitation Anomaly mm' = CALCULATE(AVERAGE(FactPrecipitation[AnomalyMm]), DimCountry[EntityType] = "Country")
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 05. Precipitation
+		lineageTag: 43588959-8160-51c9-95a8-9d914a6d655f
+
+	/// Relative rainfall deviation vs 1961-1990 baseline.
+	measure 'Precipitation Anomaly Pct' = DIVIDE(CALCULATE(AVERAGE(FactPrecipitation[AnomalyPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 05. Precipitation
+		lineageTag: 4030da08-08fa-56ff-9d7e-bb8d9e2a635a
+
+	/// Countries receiving < 500 mm/year (Arid / Semi-Arid).
+	measure 'Arid Countries Count' = CALCULATE(DISTINCTCOUNT(FactPrecipitation[CountryKey]), DimCountry[EntityType] = "Country", FactPrecipitation[PrecipitationMm] < 500)
+		formatString: #,0
+		displayFolder: 05. Precipitation
+		lineageTag: d74f8cb4-11c8-5293-880f-e1606aa7663a
+
+	/// Countries receiving > 2000 mm/year (Very Humid).
+	measure 'Excess Rainfall Countries Count' = CALCULATE(DISTINCTCOUNT(FactPrecipitation[CountryKey]), DimCountry[EntityType] = "Country", FactPrecipitation[PrecipitationMm] > 2000)
+		formatString: #,0
+		displayFolder: 05. Precipitation
+		lineageTag: 3b8e6ccc-d87e-5cb8-a8b2-84b90aafd05e
+
+	/// Project precipitation-based aridity/drought proxy (0-100).
+	measure 'Drought Risk Proxy Score' = CALCULATE(AVERAGE(FactPrecipitation[DroughtRiskProxy]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 05. Precipitation
+		lineageTag: 1c11bd4f-afe5-5235-aa9e-9683ae829eb6
+
+	/// Lowest country annual precipitation in context.
+	measure 'Min Country Precipitation mm' = CALCULATE(MIN(FactPrecipitation[PrecipitationMm]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 05. Precipitation
+		lineageTag: a288c73e-b58f-5958-a7ba-2b8af8b9fd3c
+
+	/// Highest country annual precipitation in context.
+	measure 'Max Country Precipitation mm' = CALCULATE(MAX(FactPrecipitation[PrecipitationMm]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 05. Precipitation
+		lineageTag: 6daef33e-defb-5755-92c7-81ceb2d1882e
+
+	/// Global recorded EM-DAT natural disaster events.
+	measure 'Total Disaster Events' = CALCULATE(SUM(FactDisasters[EventCount]), DimCountry[ISO3] = "GLB", DimDisasterType[DisasterTypeName] <> "All disasters")
+		formatString: #,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: db5aa437-1764-51fa-b3d2-2d1eeebae53c
+
+	/// Climate-related hazards ONLY (excludes earthquakes/volcanoes).
+	measure 'Climate Disaster Events' = CALCULATE(SUM(FactDisasters[EventCount]), DimCountry[ISO3] = "GLB", DimDisasterType[HazardGroup] = "Climate-Related")
+		formatString: #,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: ba881bb6-8a01-557d-8465-bf3a563fa5e7
+
+	/// Geological hazards ONLY (earthquakes/volcanoes/dry mass).
+	measure 'Geological Disaster Events' = CALCULATE(SUM(FactDisasters[EventCount]), DimCountry[ISO3] = "GLB", DimDisasterType[HazardGroup] = "Geological")
+		formatString: #,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: cda3d586-04ca-5d27-b0da-2d49766d2f5a
+
+	/// Share of recorded events that are climate-related.
+	measure 'Climate Hazard Share Pct' = DIVIDE([Climate Disaster Events], [Total Disaster Events], BLANK())
+		formatString: 0.0%
+		displayFolder: 06. Natural Disasters
+		lineageTag: 5b982811-8d8b-5e19-8474-0300fa70e747
+
+	/// Recorded disaster deaths across selected countries.
+	measure 'Disaster Deaths Total' = CALCULATE(SUM(FactDisasters[Deaths]), DimCountry[EntityType] = "Country", DimDisasterType[DisasterTypeName] <> "All disasters")
+		formatString: #,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: de39635b-0e21-53a2-8fee-b537d69380b7
+
+	/// Recorded affected population across countries (EM-DAT).
+	measure 'Disaster Affected People' = CALCULATE(SUM(FactDisasters[AffectedPeople]), DimCountry[EntityType] = "Country", DimDisasterType[DisasterTypeName] <> "All disasters")
+		formatString: #,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: b9b71b47-f565-56ac-99ee-a13cb338a05b
+
+	/// Recorded global economic damages (EM-DAT archive thru 2019, thousands USD scaled if raw).
+	measure 'Disaster Economic Damage USD' = CALCULATE(SUM(FactDisasters[EconomicDamageUSD]), DimCountry[ISO3] = "GLB", DimDisasterType[DisasterTypeName] <> "All disasters")
+		formatString: $#,0
+		displayFolder: 06. Natural Disasters
+		lineageTag: 6534f9d0-aa13-535a-aa43-df0dccca5214
+
+	/// Top recorded disaster hazard by event count.
+	measure 'Most Frequent Disaster Type' = VAR TopD = TOPN(1, FILTER(ALLSELECTED(DimDisasterType[DisasterTypeName]), DimDisasterType[DisasterTypeName] <> "All disasters"), [Total Disaster Events], DESC) RETURN CONCATENATEX(TopD, DimDisasterType[DisasterTypeName], ", ")
+		displayFolder: 06. Natural Disasters
+		lineageTag: 08be0a26-8f5a-5d96-b218-dbfb726bac12
+
+	/// YoY change in recorded disaster deaths.
+	measure 'Disaster Deaths YoY Pct' = VAR Prv = CALCULATE([Disaster Deaths Total], DATEADD(DimDate[Date], -1, YEAR)) RETURN DIVIDE([Disaster Deaths Total] - Prv, Prv, BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 06. Natural Disasters
+		lineageTag: 5bf561d3-2b35-5df9-b3e2-43261fbc1045
+
+	/// Country rank by recorded affected population.
+	measure 'Disaster Affected Country Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Disaster Affected People], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 06. Natural Disasters
+		lineageTag: 5ced8dfb-1704-5265-967f-cf3cc13beb31
+
+	/// Total forest area (sq. km, World Bank / FAO).
+	measure 'Total Forest Area km2' = CALCULATE(SUM(FactForestCoverage[ForestAreaKm2]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 8926ed5c-85c2-5c90-aaa2-a434390c6341
+
+	/// Mean share of land covered by forest (%).
+	measure 'Forest Coverage Pct' = DIVIDE(CALCULATE(AVERAGE(FactForestCoverage[ForestShareLandPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 15bf3592-1fe9-5d70-8269-cdcc5dbb57ca
+
+	/// Mean share of land used for agriculture (%).
+	measure 'Agricultural Land Pct' = DIVIDE(CALCULATE(AVERAGE(FactForestCoverage[AgriShareLandPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 6addc649-786d-5214-8308-4b7b388298b6
+
+	/// FAO FRA gross annual deforestation (hectares/yr).
+	measure 'Annual Deforestation ha' = CALCULATE(SUM(FactForestCoverage[AnnualDeforestationHa]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: fefcce32-e0db-504c-86b2-6e93471ce2dc
+
+	/// FAO FRA net forest area change (gain minus loss, ha/yr).
+	measure 'Net Forest Change ha' = CALCULATE(SUM(FactForestCoverage[AnnualNetForestChangeHa]), DimCountry[EntityType] = "Country")
+		formatString: +#,0;-#,0;0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: f18388d2-d96a-5155-bdcd-a5dadea96996
+
+	/// Prior year forest area (km2).
+	measure 'Forest Area Prev Year km2' = CALCULATE([Total Forest Area km2], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 6eec5172-5e42-5a78-b1dd-628b13b64a14
+
+	/// YoY change in total forest area (km2).
+	measure 'Forest Area YoY Change km2' = IF(NOT ISBLANK([Total Forest Area km2]) && NOT ISBLANK([Forest Area Prev Year km2]), [Total Forest Area km2] - [Forest Area Prev Year km2], BLANK())
+		formatString: +#,0;-#,0;0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 30b6a7f3-f1ce-512e-bf53-ad3f1a291c56
+
+	/// Total threatened mammal, bird, fish & plant species (IUCN/WB).
+	measure 'Threatened Species Total' = CALCULATE(SUM(FactForestCoverage[ThreatenedTotal]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 52270c9a-6d8f-57f2-a01d-b3cab4d19850
+
+	/// Threatened mammal species count.
+	measure 'Threatened Mammals' = CALCULATE(SUM(FactForestCoverage[ThreatenedMammals]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 5c2533d0-89a4-50f7-b0bc-35a071b8995b
+
+	/// Threatened bird species count.
+	measure 'Threatened Birds' = CALCULATE(SUM(FactForestCoverage[ThreatenedBirds]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 0f856c1d-c6a9-58c4-8860-8ea6b8479762
+
+	/// Threatened fish species count.
+	measure 'Threatened Fish' = CALCULATE(SUM(FactForestCoverage[ThreatenedFish]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 3cf2b632-461b-5a62-9177-6d63fd7b8f59
+
+	/// Threatened higher plant species count.
+	measure 'Threatened Plants' = CALCULATE(SUM(FactForestCoverage[ThreatenedPlants]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 07. Forests & Biodiversity
+		lineageTag: 4039b31a-2acc-550c-a99f-4728bcbea821
+
+	/// Total electricity generation (TWh, OWID/Ember).
+	measure 'Total Electricity Gen TWh' = CALCULATE(SUM(FactEnergySummary[TotalGenerationTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 31d5a619-08e1-511f-aed6-3a971fb09809
+
+	/// Renewable electricity generation (TWh).
+	measure 'Renewable Gen TWh' = CALCULATE(SUM(FactEnergySummary[RenewablesGenTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: a1235878-16e2-5600-b0c3-ae180a3129d5
+
+	/// Fossil fuel electricity generation (TWh).
+	measure 'Fossil Gen TWh' = CALCULATE(SUM(FactEnergySummary[FossilGenTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 2f302d59-10c1-510c-b64c-1a0f5e463911
+
+	/// Solar electricity generation (TWh).
+	measure 'Solar Gen TWh' = CALCULATE(SUM(FactEnergySummary[SolarGenTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: ce4cf95d-3e0a-5341-97f9-3eb4ac3d88bd
+
+	/// Wind electricity generation (TWh).
+	measure 'Wind Gen TWh' = CALCULATE(SUM(FactEnergySummary[WindGenTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 4a6ccc7d-c22d-59cf-94e8-0f5c8640e551
+
+	/// Hydropower electricity generation (TWh).
+	measure 'Hydro Gen TWh' = CALCULATE(SUM(FactEnergySummary[HydroGenTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: ca02caad-0bc0-5264-99bf-b7eba6b32fc3
+
+	/// Ratio of renewable generation to total generation.
+	measure 'Renewable Elec Share Pct' = DIVIDE([Renewable Gen TWh], [Total Electricity Gen TWh], BLANK())
+		formatString: 0.0%
+		displayFolder: 08. Renewable Energy
+		lineageTag: fe163e20-88a1-5488-8bad-8b8f60c22d77
+
+	/// Ratio of fossil generation to total generation.
+	measure 'Fossil Elec Share Pct' = DIVIDE([Fossil Gen TWh], [Total Electricity Gen TWh], BLANK())
+		formatString: 0.0%
+		displayFolder: 08. Renewable Energy
+		lineageTag: cbe29e73-7b30-52fc-a2e1-af7dc3eaca6d
+
+	/// Authoritative OWID global renewable electricity share.
+	measure 'Global Renewable Elec Share Pct' = DIVIDE(CALCULATE(AVERAGE(FactEnergySummary[RenewableShareElecPct]), DimCountry[ISO3] = "GLB"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 08. Renewable Energy
+		lineageTag: 639134e4-545d-5159-bd3c-f81630022dd1
+
+	/// Prior year renewable generation (TWh).
+	measure 'Renewable Gen Prev Year TWh' = CALCULATE([Renewable Gen TWh], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: cfdee07e-ab3b-582b-a9c4-fd3613e97d49
+
+	/// Annual growth in renewable electricity generation.
+	measure 'Renewable Gen YoY Growth Pct' = DIVIDE([Renewable Gen TWh] - [Renewable Gen Prev Year TWh], [Renewable Gen Prev Year TWh], BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 08. Renewable Energy
+		lineageTag: a829e3b0-bb32-555d-a7d8-cdd5aa0fc2c9
+
+	/// Electricity generation (TWh) sliced by DimEnergySource.
+	measure 'Energy Source Gen TWh' = CALCULATE(SUM(FactEnergy[GenerationTWh]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 1e94e356-067e-5338-9a96-d6529a6d0af2
+
+	/// Mean electricity carbon intensity (gCO2/kWh).
+	measure 'Carbon Intensity Elec gCO2_kWh' = CALCULATE(AVERAGE(FactEnergySummary[CarbonIntensityElec]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 08. Renewable Energy
+		lineageTag: f33c20b6-2ee6-5f86-9618-62ddb7de1268
+
+	/// Gap to illustrative 60% renewable electricity target (pp).
+	measure 'Renewable Target 60% Gap pp' = ([Renewable Elec Share Pct] - 0.60) * 100
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 47829712-53f2-5f87-bb36-aa1f16039515
+
+	/// Dynamic energy focus switcher (All/Solar/Wind/Hydro).
+	measure 'Selected Energy Focus Gen TWh' = SWITCH(SELECTEDVALUE(SelEnergyFocus[Focus], "All Renewables"), "Solar", [Solar Gen TWh], "Wind", [Wind Gen TWh], "Hydro", [Hydro Gen TWh], [Renewable Gen TWh])
+		formatString: #,0.0
+		displayFolder: 08. Renewable Energy
+		lineageTag: 24179d8e-45c5-5ebe-a000-e94b0a2cd5ab
+
+	/// Mean renewable internal freshwater per capita (m3).
+	measure 'Freshwater Per Capita m3' = CALCULATE(AVERAGE(FactWaterResources[FreshwaterPerCapitaM3]), DimCountry[EntityType] = "Country")
+		formatString: #,0
+		displayFolder: 09. Water Resources
+		lineageTag: 24943c4b-d4f4-5342-b974-5dc026039f05
+
+	/// Annual freshwater withdrawals (billion m3).
+	measure 'Total Water Withdrawals bcm' = CALCULATE(SUM(FactWaterResources[TotalWithdrawalsBcm]), DimCountry[EntityType] = "Country")
+		formatString: #,0.0
+		displayFolder: 09. Water Resources
+		lineageTag: 99a24729-4b1f-5668-ae1c-371e0510812c
+
+	/// Mean freshwater withdrawals as % of available supply.
+	measure 'Water Stress Pct' = DIVIDE(CALCULATE(AVERAGE(FactWaterResources[WaterStressPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 09. Water Resources
+		lineageTag: f81e027e-e8da-5525-a065-0ff71f774186
+
+	/// Countries with water stress >= 40% (High/Critical).
+	measure 'High Water Stress Countries' = CALCULATE(DISTINCTCOUNT(FactWaterResources[CountryKey]), DimCountry[EntityType] = "Country", FactWaterResources[WaterStressPct] >= 40)
+		formatString: #,0
+		displayFolder: 09. Water Resources
+		lineageTag: cbc91ab2-1ada-5870-8bff-75e2e192f63b
+
+	/// Countries with water stress >= 80% (Critical).
+	measure 'Critical Water Stress Countries' = CALCULATE(DISTINCTCOUNT(FactWaterResources[CountryKey]), DimCountry[EntityType] = "Country", FactWaterResources[WaterStressPct] >= 80)
+		formatString: #,0
+		displayFolder: 09. Water Resources
+		lineageTag: dbc98304-3c47-58cd-88a2-555ce1f3548f
+
+	/// Mean agricultural share of water withdrawals.
+	measure 'Agri Water Share Pct' = DIVIDE(CALCULATE(AVERAGE(FactWaterResources[AgriWithdrawalPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 09. Water Resources
+		lineageTag: bc409f4b-c94b-5731-841f-a48bda757b23
+
+	/// Mean industrial share of water withdrawals.
+	measure 'Industry Water Share Pct' = DIVIDE(CALCULATE(AVERAGE(FactWaterResources[IndustryWithdrawalPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 09. Water Resources
+		lineageTag: 824f7629-c9c3-5c67-a0fc-e0ebb99abda2
+
+	/// Mean domestic share of water withdrawals.
+	measure 'Domestic Water Share Pct' = DIVIDE(CALCULATE(AVERAGE(FactWaterResources[DomesticWithdrawalPct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 09. Water Resources
+		lineageTag: aaace228-39a7-5bb3-a149-9d374384343b
+
+	/// Rank by water stress % (1 = most stressed).
+	measure 'Water Stress Country Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Water Stress Pct], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 09. Water Resources
+		lineageTag: 534b7288-4328-594a-bf18-6bfe59144b85
+
+	/// ClimateLens-derived SDG-aligned score (0-100; NOT official UN ranking).
+	measure 'Composite Sustainability Score' = CALCULATE(AVERAGE(FactSustainability[CompositeSustainabilityScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: e6e3cd68-e0f4-5711-8e9b-1b441460bd4e
+
+	/// Renewable electricity performance component (0-100).
+	measure 'SDG7 Renewable Score' = CALCULATE(AVERAGE(FactSustainability[SDG7_RenewableScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 0186cd3a-16c9-5b15-8b53-84f74523ef5c
+
+	/// Low-emissions intensity component (0-100).
+	measure 'SDG13 Emissions Score' = CALCULATE(AVERAGE(FactSustainability[SDG13_EmissionsScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 16713d7d-8935-5e2e-9c6f-a4f8a66dec35
+
+	/// Forest conservation component (0-100).
+	measure 'SDG15 Forest Score' = CALCULATE(AVERAGE(FactSustainability[SDG15_ForestScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 414d3ab4-0e4c-5ceb-9610-522128ade865
+
+	/// Sustainable water stress component (0-100).
+	measure 'SDG6 Water Score' = CALCULATE(AVERAGE(FactSustainability[SDG6_WaterScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 7fc6a924-dd64-54d1-b649-927a113d5905
+
+	/// Clean air PM2.5 component (0-100).
+	measure 'SDG11 Air Quality Score' = CALCULATE(AVERAGE(FactSustainability[SDG11_AirQualityScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 3ce42be0-975f-547f-b862-f864e5071418
+
+	/// Disaster resilience component (0-100).
+	measure 'SDG13 Resilience Score' = CALCULATE(AVERAGE(FactSustainability[SDG13_DisasterResilienceScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: 54561e6a-ce22-5df0-bdf4-3a2254a6ff06
+
+	/// Country rank by ClimateLens Sustainability Score (1 = best).
+	measure 'Sustainability Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Composite Sustainability Score], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: d820212b-75cd-507a-9a02-1e879c20a45f
+
+	/// Countries achieving score >= 75 (Leading tier).
+	measure 'Leading Sustainability Countries' = CALCULATE(DISTINCTCOUNT(FactSustainability[CountryKey]), DimCountry[EntityType] = "Country", FactSustainability[CompositeSustainabilityScore] >= 75)
+		formatString: #,0
+		displayFolder: 10. Sustainability (Derived)
+		lineageTag: b618d138-2070-5eab-a52e-8a6a9f2d88b6
+
+	/// ClimateLens 7-factor weighted analytical risk index (0-100).
+	measure 'Composite Risk Score' = CALCULATE(AVERAGE(FactEnvironmentalRisk[CompositeRiskScore]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: 2145f1a7-d1df-5822-8cb5-51d4a3a583c8
+
+	/// Temperature anomaly risk component (weight 20%).
+	measure 'Temp Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[TempRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: ed46c0b1-2547-5dbc-8ae1-9d1f89c926dc
+
+	/// PM2.5 exposure risk component (weight 15%).
+	measure 'Air Pollution Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[AirRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: bc4bc448-c53c-50b7-b675-29c65b54cbdc
+
+	/// Carbon intensity risk component (weight 15%).
+	measure 'Emissions Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[EmissionsRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: ce5f46c2-fc70-5cb3-990e-4e4687713a75
+
+	/// Disaster exposure risk component (weight 15%).
+	measure 'Disaster Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[DisasterRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: 23a24415-3f30-521f-b10f-fe80e4c26563
+
+	/// Water stress risk component (weight 15%).
+	measure 'Water Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[WaterRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: ef22c7ed-71ad-5a68-81cd-465b644caa9d
+
+	/// Forest degradation risk component (weight 10%).
+	measure 'Forest Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[ForestRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: 93d927e3-ef13-542f-8750-72d31ef34d09
+
+	/// Energy transition deficit component (weight 10%).
+	measure 'Energy Deficit Risk Component' = CALCULATE(AVERAGE(FactEnvironmentalRisk[EnergyDeficitRisk]), DimCountry[EntityType] = "Country")
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: 22e0d930-d886-5aed-8d4b-ce87887d9a6e
+
+	/// Weighted indicator availability across the 7 risk factors.
+	measure 'Risk Data Coverage Pct' = DIVIDE(CALCULATE(AVERAGE(FactEnvironmentalRisk[DataCoveragePct]), DimCountry[EntityType] = "Country"), 100, BLANK())
+		formatString: 0.0%
+		displayFolder: 11. Environmental Risk
+		lineageTag: 2b317f5a-2ffb-5c59-8093-f063cbe48b23
+
+	/// Countries with Composite Risk Score > 80.
+	measure 'Critical Risk Countries' = CALCULATE(DISTINCTCOUNT(FactEnvironmentalRisk[CountryKey]), DimCountry[EntityType] = "Country", FactEnvironmentalRisk[CompositeRiskScore] > 80)
+		formatString: #,0
+		displayFolder: 11. Environmental Risk
+		lineageTag: e9325280-f6ac-5565-943e-c667a6dd951c
+
+	/// Countries with Composite Risk Score > 60.
+	measure 'High or Critical Risk Countries' = CALCULATE(DISTINCTCOUNT(FactEnvironmentalRisk[CountryKey]), DimCountry[EntityType] = "Country", FactEnvironmentalRisk[CompositeRiskScore] > 60)
+		formatString: #,0
+		displayFolder: 11. Environmental Risk
+		lineageTag: 4e566e10-4066-5a3b-8232-3f39258a621e
+
+	/// Country risk rank (1 = highest environmental risk).
+	measure 'Risk Global Rank' = IF(HASONEVALUE(DimCountry[CountryName]), RANKX(ALLSELECTED(DimCountry[CountryName]), [Composite Risk Score], , DESC, Dense), BLANK())
+		formatString: 0
+		displayFolder: 11. Environmental Risk
+		lineageTag: fb4a913e-9a66-5c1e-962e-02a5c0b1beb1
+
+	/// Prior year Composite Risk Score.
+	measure 'Risk Score Prev Year' = CALCULATE([Composite Risk Score], DATEADD(DimDate[Date], -1, YEAR))
+		formatString: 0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: bac75b69-0e46-5410-b571-2b63abeb5167
+
+	/// YoY change in Composite Risk Score.
+	measure 'Risk Score YoY Delta' = IF(NOT ISBLANK([Composite Risk Score]) && NOT ISBLANK([Risk Score Prev Year]), [Composite Risk Score] - [Risk Score Prev Year], BLANK())
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: a29693c8-20fa-55f6-ba81-a44fd73671ea
+
+	/// Dynamic Map 3 layer switcher (PM2.5 / Disasters / Water Stress).
+	measure 'Risk Overlay Selected Value' = SWITCH(SELECTEDVALUE(SelRiskOverlay[Layer], "PM2.5 Exposure"), "Disaster Deaths", [Disaster Deaths Total], "Water Stress %", [Water Stress Pct] * 100, [PM2.5 Exposure ug_m3])
+		formatString: #,0.0
+		displayFolder: 11. Environmental Risk
+		lineageTag: c8b31fa0-5f6e-5092-ab5d-3e652235ca8e
+
+	/// Best-model statistical projection (illustrative, not CMIP6).
+	measure 'Forecast Temp Anomaly C' = CALCULATE(AVERAGE(FactClimateForecast[PredictedValue]), FactClimateForecast[Domain] = "Global Temperature Anomaly", FactClimateForecast[IsBestModel] = TRUE(), FactClimateForecast[ScenarioCode] = "BASELINE")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 12102b7c-db4e-50cc-8d49-3773a4b0125a
+
+	/// Lower 95% prediction interval for temperature.
+	measure 'Forecast Temp Lower 95' = CALCULATE(AVERAGE(FactClimateForecast[Lower95]), FactClimateForecast[Domain] = "Global Temperature Anomaly", FactClimateForecast[IsBestModel] = TRUE(), FactClimateForecast[ScenarioCode] = "BASELINE")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 2239ee9b-b20a-5e46-b252-bdcb070edfe0
+
+	/// Upper 95% prediction interval for temperature.
+	measure 'Forecast Temp Upper 95' = CALCULATE(AVERAGE(FactClimateForecast[Upper95]), FactClimateForecast[Domain] = "Global Temperature Anomaly", FactClimateForecast[IsBestModel] = TRUE(), FactClimateForecast[ScenarioCode] = "BASELINE")
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 2cbdac6b-d8ba-5e50-a017-48f5c789f114
+
+	/// Projected 2050 global anomaly (illustrative baseline).
+	measure 'Forecast Temp 2050 C' = CALCULATE([Forecast Temp Anomaly C], REMOVEFILTERS(DimDate), DimDate[Year] = 2050)
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 4bcaef61-22e0-54b3-9893-b7b39bdd9c2e
+
+	/// Projected global CO2 emissions (MtCO2, baseline).
+	measure 'Forecast CO2 Mt' = CALCULATE(AVERAGE(FactClimateForecast[PredictedValue]), FactClimateForecast[Domain] = "Global CO2 Emissions", FactClimateForecast[IsBestModel] = TRUE(), FactClimateForecast[ScenarioCode] = "BASELINE")
+		formatString: #,0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 6512f3ef-a0aa-55b9-86fa-95fb2119c155
+
+	/// Projected 2030 global CO2 emissions (MtCO2).
+	measure 'Forecast CO2 2030 Mt' = CALCULATE([Forecast CO2 Mt], REMOVEFILTERS(DimDate), DimDate[Year] = 2030)
+		formatString: #,0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: a82c577d-7df8-5fc9-bbcb-75fa21737a30
+
+	/// Projected global renewable electricity share (%).
+	measure 'Forecast Renewable Share Pct' = CALCULATE(AVERAGE(FactClimateForecast[PredictedValue]), FactClimateForecast[Domain] = "Renewable Electricity Share", FactClimateForecast[IsBestModel] = TRUE(), FactClimateForecast[ScenarioCode] = "BASELINE")
+		formatString: 0.0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 40eacf02-d7c7-599c-94f5-9def9519ebae
+
+	/// Projected 2030 global renewable electricity share (%).
+	measure 'Forecast Renewable 2030 Pct' = CALCULATE([Forecast Renewable Share Pct], REMOVEFILTERS(DimDate), DimDate[Year] = 2030)
+		formatString: 0.0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: cf5e3c72-303d-5627-b119-e51bf0031069
+
+	/// Observed historical values aligned with forecast table.
+	measure 'Forecast Historical Actual' = CALCULATE(AVERAGE(FactClimateForecast[ActualValue]), FactClimateForecast[RecordType] = "Historical")
+		formatString: #,0.00
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: c273df60-3970-5eb0-b96e-35c401a6f206
+
+	/// Simulated CO2 trajectory under what-if carbon reduction.
+	measure 'Forecast Scenario CO2 Mt' = [Forecast CO2 Mt] * (1 - DIVIDE([Carbon Reduction Pct Value], 100, 0))
+		formatString: #,0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 3d923906-037e-5245-bb78-9c5daca179c0
+
+	/// Illustrative MtCO2 avoided vs baseline parameter.
+	measure 'Simulated Emissions Reduction Mt' = [Total CO2 Mt] * DIVIDE([Carbon Reduction Pct Value], 100, 0)
+		formatString: #,0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: f1c75c40-6400-5d93-9bb4-a370d8352fb2
+
+	/// Baseline CO2 minus what-if reduction %.
+	measure 'Simulated Adjusted CO2 Mt' = [Total CO2 Mt] * (1 - DIVIDE([Carbon Reduction Pct Value], 100, 0))
+		formatString: #,0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 623e74ad-bef9-5a8a-8a8c-bf95acc87655
+
+	/// Baseline renewable share + what-if percentage points.
+	measure 'Simulated Renewable Share Pct' = MIN(1, [Renewable Elec Share Pct] + DIVIDE([Renewable Increase Pts Value], 100, 0))
+		formatString: 0.0%
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 7fc8919e-dd03-5e12-8f45-a92e0b41bd82
+
+	/// Illustrative adjusted composite risk score under what-if levers.
+	measure 'Simulated Risk Score' = VAR BaseR = [Composite Risk Score] VAR dCO2 = 0.15 * ([Carbon Reduction Pct Value] / 100) * [Emissions Risk Component] VAR dRen = 0.10 * ([Renewable Increase Pts Value] / 40) * [Energy Deficit Risk Component] VAR dFor = 0.10 * ([Forest Loss Reduction Pct Value] / 100) * [Forest Risk Component] VAR dWat = 0.15 * ([Water Reduction Pct Value] / 100) * [Water Risk Component] VAR dAir = 0.15 * ([Air Pollution Reduction Pct Value] / 100) * [Air Pollution Risk Component] RETURN IF(NOT ISBLANK(BaseR), MAX(0, BaseR - (dCO2 + dRen + dFor + dWat + dAir)), BLANK())
+		formatString: 0.0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 2e6678e0-3caa-5f40-ba10-480c0519f5dc
+
+	/// Composite risk points reduced by scenario levers.
+	measure 'Simulated Risk Improvement Pts' = [Composite Risk Score] - [Simulated Risk Score]
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 7f285e6e-ce59-5383-beb6-70b38287029c
+
+	/// Relative % improvement in environmental risk index.
+	measure 'Simulated Risk Improvement Pct' = DIVIDE([Simulated Risk Improvement Pts], [Composite Risk Score], BLANK())
+		formatString: 0.0%
+		displayFolder: 12. Forecasting & Scenarios
+		lineageTag: 33de3a45-14e5-50ca-ba5d-607fa5e898e5
+
+	/// Dynamic indicator switcher for Overview World Map.
+	measure 'Overview Map Value' = SWITCH(SELECTEDVALUE(SelOverviewIndicator[Indicator], "Temperature Anomaly"), "Annual CO2 Emissions", [Total CO2 Mt], "CO2 per Capita", [CO2 Per Capita t], "PM2.5 Exposure", [PM2.5 Exposure ug_m3], "Renewable Elec Share", [Renewable Elec Share Pct] * 100, "Forest Coverage", [Forest Coverage Pct] * 100, "Water Stress", [Water Stress Pct] * 100, "Environmental Risk Score", [Composite Risk Score], "Sustainability Score", [Composite Sustainability Score], [Country Temp Anomaly C])
+		formatString: #,0.00
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 58d63960-ecff-5e67-8afa-c0c11b8cdd1a
+
+	/// Dynamic title for Overview World Map.
+	measure 'Overview Map Title' = "Global " & SELECTEDVALUE(SelOverviewIndicator[Indicator], "Temperature Anomaly") & " (" & [Selected Year] & ")"
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: c8c5d72e-3f28-5714-9722-9215de6f161f
+
+	/// Conditional formatting hex for Risk Score.
+	measure 'Risk Score Color Hex' = VAR S = [Composite Risk Score] RETURN SWITCH(TRUE(), ISBLANK(S), "#334155", S <= 20, "#22C55E", S <= 40, "#14B8A6", S <= 60, "#F59E0B", S <= 80, "#F97316", "#EF4444")
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 7e104a1d-5786-5c68-913b-6d39512711ce
+
+	/// Conditional formatting hex for Sustainability Score.
+	measure 'Sustainability Color Hex' = VAR S = [Composite Sustainability Score] RETURN SWITCH(TRUE(), ISBLANK(S), "#334155", S >= 75, "#22C55E", S >= 60, "#14B8A6", S >= 45, "#F59E0B", "#EF4444")
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 65fe8187-e097-5027-998f-0cc7729e2ca9
+
+	/// Diverging blue-to-red hex for temperature anomalies.
+	measure 'Temp Anomaly Color Hex' = VAR T = [Country Temp Anomaly C] RETURN SWITCH(TRUE(), ISBLANK(T), "#334155", T < -0.5, "#0284C7", T < 0, "#38BDF8", T < 0.5, "#FCD34D", T < 1.0, "#F97316", "#EF4444")
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 2100c33c-ca49-5492-b9b4-80e993d7f291
+
+	/// Context-aware executive briefing text.
+	measure 'Executive Insight Summary' = VAR Yr = [Selected Year] VAR T = FORMAT([Global Temp Anomaly C], "+0.00;-0.00;0.00") VAR C = FORMAT([Global CO2 Mt], "#,0") VAR R = FORMAT([Global Renewable Elec Share Pct], "0.0%") RETURN "In " & Yr & ", global temp anomaly reached " & T & " C (ref 1951-80), global CO2 hit " & C & " Mt, and renewables supplied " & R & " of electricity."
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: acbcf79e-fec9-5e88-aac5-aa32a9ecd542
+
+	/// Dynamic country risk narrative for drill-through.
+	measure 'Country Profile Insight' = VAR C = [Selected Country Name] VAR R = FORMAT([Composite Risk Score], "0.0") VAR S = FORMAT([Composite Sustainability Score], "0.0") VAR PM = FORMAT([PM2.5 Exposure ug_m3], "0.0") RETURN C & " · Risk Index: " & R & "/100 · Sustainability: " & S & "/100 · PM2.5: " & PM & " ug/m3"
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 45e56879-e1c3-5029-a222-eac2c229bb11
+
+	/// Live commentary on what-if parameter choices.
+	measure 'Scenario Insight Summary' = VAR Red = [Carbon Reduction Pct Value] VAR Ren = [Renewable Increase Pts Value] VAR Imp = FORMAT([Simulated Risk Improvement Pts], "0.0") RETURN "Levers: -" & Red & "% CO2, +" & Ren & "pp Renewables -> Illustrative Risk Score change: -" & Imp & " pts (non-physical model)."
+		displayFolder: 13. Dynamic UI & Insights
+		lineageTag: 451a1a63-b629-54fd-a911-124ffa43bcb7
+
+	column _Placeholder
+		dataType: string
+		isHidden
+		lineageTag: eddc6dcb-915e-5785-a96f-604a62712ec9
+		summarizeBy: none
+		sourceColumn: [_Placeholder]
+
+	partition _Measures = calculated
+		mode: import
+		source = DATATABLE("_Placeholder", STRING, {{"ClimateLens Measures"}})

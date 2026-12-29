@@ -1,0 +1,96 @@
+table FactTemperature
+	lineageTag: 9a17523a-3245-512e-b1e4-83855f3c7f2e
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fe73e51b-2660-5523-9476-67dc690a9f40
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7e717797-493d-589b-a95b-f4ee0d487529
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f1d2731-222e-5d19-ac80-0c7d45e7c397
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c2c610f-7b0a-55b9-8f09-cba1484e4fb5
+		summarizeBy: none
+		sourceColumn: Month
+
+	column AnomalyC
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 96fb7891-04df-5c71-aefe-8a388fa12e58
+		summarizeBy: none
+		sourceColumn: AnomalyC
+
+	column MeanTempC
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5bcee2f8-b1ce-51f3-8b39-446b2be356b9
+		summarizeBy: none
+		sourceColumn: MeanTempC
+
+	column LowerCI
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: cae84bb0-29a9-507b-bf3e-7673b706239e
+		summarizeBy: none
+		sourceColumn: LowerCI
+
+	column UpperCI
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 184ccb73-ce21-58b9-819b-b991be3cbf11
+		summarizeBy: none
+		sourceColumn: UpperCI
+
+	column BaselinePeriod
+		dataType: string
+		lineageTag: 37fecdcb-96cb-5169-8599-0f76e297dbc5
+		summarizeBy: none
+		sourceColumn: BaselinePeriod
+
+	column Granularity
+		dataType: string
+		lineageTag: 725d0fba-9eac-5a08-a951-302f583e72ce
+		summarizeBy: none
+		sourceColumn: Granularity
+
+	column RecordType
+		dataType: string
+		lineageTag: 113cd368-6744-5cea-a977-f4f9557578ff
+		summarizeBy: none
+		sourceColumn: RecordType
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 5ce1f5e1-6a5c-5a58-8ac5-078100706ec9
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactTemperature = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactTemperature.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"Month", Int64.Type}, {"AnomalyC", type number}, {"MeanTempC", type number}, {"LowerCI", type number}, {"UpperCI", type number}, {"BaselinePeriod", type text}, {"Granularity", type text}, {"RecordType", type text}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

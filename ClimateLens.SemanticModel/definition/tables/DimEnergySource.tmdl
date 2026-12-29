@@ -1,0 +1,52 @@
+table DimEnergySource
+	lineageTag: 2610d5d4-652c-5700-9b8f-6842470d3964
+
+	column EnergySourceKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 91e1d32e-de02-5596-9512-8254f91526de
+		summarizeBy: none
+		sourceColumn: EnergySourceKey
+
+	column EnergySourceName
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: bd863daa-7114-579b-a3ae-b61fafeccc9b
+		summarizeBy: none
+		sourceColumn: EnergySourceName
+
+	column SourceCategory
+		dataType: string
+		lineageTag: 0ee2bda8-e07f-54ed-9589-fe24ff80e469
+		summarizeBy: none
+		sourceColumn: SourceCategory
+
+	column IsRenewable
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c1fec522-3623-5690-8b0c-5195bf599232
+		summarizeBy: none
+		sourceColumn: IsRenewable
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 08e9f914-9de5-5240-8756-2e641fe48173
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+	column ColorHex
+		dataType: string
+		lineageTag: 34681b81-19de-5e5e-873b-df9562dd7139
+		summarizeBy: none
+		sourceColumn: ColorHex
+
+	partition DimEnergySource = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimEnergySource.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"EnergySourceKey", Int64.Type}, {"EnergySourceName", type text}, {"SourceCategory", type text}, {"IsRenewable", type logical}, {"SortOrder", Int64.Type}, {"ColorHex", type text}})
+				in
+					#"Changed Type"

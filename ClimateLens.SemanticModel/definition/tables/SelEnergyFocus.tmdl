@@ -1,0 +1,20 @@
+table SelEnergyFocus
+	lineageTag: d75544d4-ea09-591b-b9fe-8e222affe225
+
+	column Focus
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: fab3d84d-9eb5-5240-bf1d-f8d689e60b0a
+		summarizeBy: none
+		sourceColumn: [OptionLabel]
+
+	column SortOrder
+		dataType: int64
+		isHidden
+		lineageTag: b93317a5-a649-52e3-beab-08050ae5c097
+		summarizeBy: none
+		sourceColumn: [SortOrder]
+
+	partition SelEnergyFocus = calculated
+		mode: import
+		source = DATATABLE("SortOrder", INTEGER, "OptionLabel", STRING, {(1, "All Renewables"), (2, "Solar"), (3, "Wind"), (4, "Hydro")})

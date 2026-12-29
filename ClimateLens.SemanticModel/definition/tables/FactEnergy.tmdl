@@ -1,0 +1,65 @@
+table FactEnergy
+	lineageTag: b8808150-2f49-5e86-a89b-539eb6c28f41
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 75403330-80c6-5ff7-9aa2-6ae197c442b1
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: afc2c25c-d797-57ce-9ca3-48ed7848d5ce
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 56516bd7-59c7-528e-a6da-5ad33175bb63
+		summarizeBy: none
+		sourceColumn: Year
+
+	column EnergySourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 30d14542-afbb-50c5-835f-cb655d36aa81
+		summarizeBy: none
+		sourceColumn: EnergySourceKey
+
+	column GenerationTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c33072f7-ab89-59a4-965b-92201e45abb7
+		summarizeBy: none
+		sourceColumn: GenerationTWh
+
+	column ShareElecPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 38f2e541-e3fc-5b4c-8ff4-65d8b856ab96
+		summarizeBy: none
+		sourceColumn: ShareElecPct
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 0eba59e5-cc13-5f53-9422-bf18982a2f37
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactEnergy = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactEnergy.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"EnergySourceKey", Int64.Type}, {"GenerationTWh", type number}, {"ShareElecPct", type number}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

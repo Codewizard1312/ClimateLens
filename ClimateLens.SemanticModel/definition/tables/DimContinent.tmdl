@@ -1,0 +1,33 @@
+table DimContinent
+	lineageTag: ea3e4c37-18cd-5a5f-b2af-f0432316e6ac
+
+	column ContinentKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 85cbd9ee-6543-5a7f-8d6b-a1e6383f3c9c
+		summarizeBy: none
+		sourceColumn: ContinentKey
+
+	column ContinentName
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: 4fa5da77-8b64-5983-959a-5ccb446e6fd8
+		summarizeBy: none
+		sourceColumn: ContinentName
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 87bad3db-0953-5233-9f2b-3ab6bff9cdb1
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+	partition DimContinent = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimContinent.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"ContinentKey", Int64.Type}, {"ContinentName", type text}, {"SortOrder", Int64.Type}})
+				in
+					#"Changed Type"

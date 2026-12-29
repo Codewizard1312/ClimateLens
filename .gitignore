@@ -1,0 +1,36 @@
+﻿# Power BI local caches & user-specific files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.tmp
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment & credentials
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Large raw/temp caches (keep registry & scripts reproducible)
+data/raw/*.tmp
+*.duckdb.wal
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Large raw upstream dumps (reproducible via scripts/acquisition/fetch_datasets.py)
+data/raw/
+

@@ -1,0 +1,8 @@
+PollutantKey,PollutantCode,PollutantName,Category,Units,WHOGuideline,Description
+1,PM2.5,Fine Particulate Matter (PM2.5),Ambient Exposure,ug/m3,5.0,"WHO 2021 annual mean guideline = 5 ug/m3 (pop-weighted exposure, not live station AQI)."
+2,NOX,Nitrogen Oxides (NOx),Emission Inventory,tonnes,,Annual anthropogenic NOx emissions (CEDS via OWID).
+3,SO2,Sulfur Dioxide (SO2),Emission Inventory,tonnes,,Annual anthropogenic SO2 emissions (CEDS via OWID).
+4,CO,Carbon Monoxide (CO),Emission Inventory,tonnes,,Annual anthropogenic CO emissions (CEDS via OWID).
+5,BC,Black Carbon (BC),Emission Inventory,tonnes,,Short-lived climate pollutant soot emissions (CEDS via OWID).
+6,NH3,Ammonia (NH3),Emission Inventory,tonnes,,Agricultural/industrial precursor to secondary PM2.5.
+7,NMVOC,Non-Methane VOCs (NMVOC),Emission Inventory,tonnes,,Ozone & secondary aerosol precursor inventory.

@@ -1,0 +1,17 @@
+table ParamAirPollutionReduction
+	lineageTag: 45b20a82-7cd7-5504-9f3a-e455fc2585c8
+
+	column Air Pollution Reduction Pct
+		dataType: double
+		formatString: 0"%"
+		lineageTag: ee534994-fe3a-5522-b29e-fb0bb25549fa
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Air Pollution Reduction Pct Value' = SELECTEDVALUE(ParamAirPollutionReduction[Air Pollution Reduction Pct], 15)
+		formatString: 0"%"
+		lineageTag: 9b276b66-3c5b-5ab2-be65-1e529a0a2266
+
+	partition ParamAirPollutionReduction = calculated
+		mode: import
+		source = GENERATESERIES(0, 50, 5)

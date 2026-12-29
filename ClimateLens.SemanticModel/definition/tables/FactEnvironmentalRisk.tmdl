@@ -1,0 +1,126 @@
+table FactEnvironmentalRisk
+	lineageTag: 1c11a0dc-c1cc-570a-8585-a9338e7b2eef
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 93c61b83-7b3c-595c-8c4e-c20b0a789e21
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 10dc5a68-7f37-5412-a6ea-fcc8ea2b1915
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 03a8dfd0-7e55-5d48-89dd-2b75c3e801ec
+		summarizeBy: none
+		sourceColumn: Year
+
+	column TempRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3c7b288d-06f6-5f61-b5d0-7cd1d0e7d4ce
+		summarizeBy: none
+		sourceColumn: TempRisk
+
+	column AirRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9eff7678-f187-5959-b075-48e5cb69b1e1
+		summarizeBy: none
+		sourceColumn: AirRisk
+
+	column EmissionsRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: de3b4e6e-c49b-5bcd-9e8c-5d78325a0c9d
+		summarizeBy: none
+		sourceColumn: EmissionsRisk
+
+	column DisasterRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 89105105-60cf-5b35-92bc-29021521ee1c
+		summarizeBy: none
+		sourceColumn: DisasterRisk
+
+	column WaterRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 788d74ac-0d04-54a7-9271-ea2d0245dd85
+		summarizeBy: none
+		sourceColumn: WaterRisk
+
+	column ForestRisk
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4dc88b21-99eb-58f6-a9ff-e7e457cf43ca
+		summarizeBy: none
+		sourceColumn: ForestRisk
+
+	column EnergyDeficitRisk
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 95a5bd24-99ca-5bf4-ace6-ceeaf6be68d2
+		summarizeBy: none
+		sourceColumn: EnergyDeficitRisk
+
+	column CompositeRiskScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2d803a1d-b639-51bb-9bd9-af18d909e2aa
+		summarizeBy: none
+		sourceColumn: CompositeRiskScore
+
+	column RiskCategory
+		dataType: string
+		lineageTag: 143328c0-74df-5452-88df-e60f9a555bc0
+		summarizeBy: none
+		sourceColumn: RiskCategory
+
+	column IndicatorsAvailable
+		dataType: int64
+		formatString: 0
+		lineageTag: afdf82c5-fc4b-51ce-acf4-d9a2d2da270b
+		summarizeBy: none
+		sourceColumn: IndicatorsAvailable
+
+	column DataCoveragePct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 03cafc79-dee3-5200-93d7-6262a9eb5d3b
+		summarizeBy: none
+		sourceColumn: DataCoveragePct
+
+	column RankGlobal
+		dataType: int64
+		formatString: 0
+		lineageTag: 3da8ebd7-8af8-5b6d-a1a8-df3c9b71cf45
+		summarizeBy: none
+		sourceColumn: RankGlobal
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: e162f033-c9fd-5872-a5b0-a4427ecd08d5
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactEnvironmentalRisk = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactEnvironmentalRisk.csv"), [Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"TempRisk", type number}, {"AirRisk", type number}, {"EmissionsRisk", type number}, {"DisasterRisk", type number}, {"WaterRisk", type number}, {"ForestRisk", type number}, {"EnergyDeficitRisk", type number}, {"CompositeRiskScore", type number}, {"RiskCategory", type text}, {"IndicatorsAvailable", Int64.Type}, {"DataCoveragePct", type number}, {"RankGlobal", Int64.Type}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

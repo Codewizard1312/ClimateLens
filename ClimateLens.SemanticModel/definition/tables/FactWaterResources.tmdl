@@ -1,0 +1,98 @@
+table FactWaterResources
+	lineageTag: 443b9475-dd3a-5efb-bab2-ad79e9ac4ad9
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2a8e6436-2311-5a3d-8755-0eef22420ff1
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: e78be6a2-bc2b-541a-8f47-b4a29097f8a7
+		summarizeBy: none
+		sourceColumn: Year
+
+	column FreshwaterPerCapitaM3
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 52e01a4b-2260-5004-95a8-c95dbb48fa19
+		summarizeBy: none
+		sourceColumn: FreshwaterPerCapitaM3
+
+	column TotalWithdrawalsBcm
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ab5beaa8-82e4-5611-9cbf-6952adc2afcc
+		summarizeBy: none
+		sourceColumn: TotalWithdrawalsBcm
+
+	column WaterStressPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: b9280a36-aab3-5797-a9b3-4fd98b9288ca
+		summarizeBy: none
+		sourceColumn: WaterStressPct
+
+	column AgriWithdrawalPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: b9a32e56-8c7a-577e-8ff6-b7933c598686
+		summarizeBy: none
+		sourceColumn: AgriWithdrawalPct
+
+	column IndustryWithdrawalPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: b08ec881-5c83-5df2-9eb7-e46fe22151b8
+		summarizeBy: none
+		sourceColumn: IndustryWithdrawalPct
+
+	column DomesticWithdrawalPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 353b4e15-7768-5ac5-a9cb-6bf34e74bafb
+		summarizeBy: none
+		sourceColumn: DomesticWithdrawalPct
+
+	column Population
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 150f37a6-fdf4-5904-8fef-94e193c1dc43
+		summarizeBy: none
+		sourceColumn: Population
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 436d25b2-1152-5459-b78e-630f41182829
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6b13bbc6-1611-5080-88a9-1f1032d89d59
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	column WaterStressBand
+		dataType: string
+		lineageTag: 0b5f6e3d-4ae3-52e1-b9d6-f1ca8f5103f7
+		summarizeBy: none
+		sourceColumn: WaterStressBand
+
+	partition FactWaterResources = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactWaterResources.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"Year", Int64.Type}, {"FreshwaterPerCapitaM3", type number}, {"TotalWithdrawalsBcm", type number}, {"WaterStressPct", type number}, {"AgriWithdrawalPct", type number}, {"IndustryWithdrawalPct", type number}, {"DomesticWithdrawalPct", type number}, {"Population", type number}, {"DateKey", Int64.Type}, {"DataSourceKey", Int64.Type}, {"WaterStressBand", type text}})
+				in
+					#"Changed Type"

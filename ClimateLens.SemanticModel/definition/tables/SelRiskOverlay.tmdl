@@ -1,0 +1,20 @@
+table SelRiskOverlay
+	lineageTag: a04c77c8-5db0-5002-a976-1558a73cac17
+
+	column Layer
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: cd5ce06b-1938-556a-9162-26ad3c31c909
+		summarizeBy: none
+		sourceColumn: [OptionLabel]
+
+	column SortOrder
+		dataType: int64
+		isHidden
+		lineageTag: 2abc655c-4431-59f6-af0a-3b037a1bc406
+		summarizeBy: none
+		sourceColumn: [SortOrder]
+
+	partition SelRiskOverlay = calculated
+		mode: import
+		source = DATATABLE("SortOrder", INTEGER, "OptionLabel", STRING, {(1, "PM2.5 Exposure"), (2, "Disaster Deaths"), (3, "Water Stress %")})

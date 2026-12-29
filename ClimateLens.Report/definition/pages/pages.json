@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_overview",
+    "p02_temperature",
+    "p03_emissions",
+    "p04_air_quality",
+    "p05_precipitation",
+    "p06_disasters",
+    "p07_forests",
+    "p08_energy",
+    "p09_water",
+    "p10_sustainability",
+    "p11_geo_risk",
+    "p12_forecast",
+    "p13_country_dt",
+    "p14_tooltip"
+  ],
+  "activePageName": "p01_overview"
+}

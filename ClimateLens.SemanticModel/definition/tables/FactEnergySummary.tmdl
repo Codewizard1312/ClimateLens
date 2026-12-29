@@ -1,0 +1,134 @@
+table FactEnergySummary
+	lineageTag: 53ced518-96ee-554a-90b4-e56cc85d339a
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: e77736da-3eed-52e2-ac12-047ba73f09d4
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 75388d97-6a60-5c2f-b537-7582538813db
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: df474466-b6f1-5dde-82f1-f08c3893b321
+		summarizeBy: none
+		sourceColumn: Year
+
+	column TotalGenerationTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1587b791-ad4b-5727-b014-1686c4fe438f
+		summarizeBy: none
+		sourceColumn: TotalGenerationTWh
+
+	column RenewablesGenTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0bbbcdcd-7c09-5d8d-b123-10eb6b05822b
+		summarizeBy: none
+		sourceColumn: RenewablesGenTWh
+
+	column FossilGenTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4245f001-2eab-5cd7-b3ff-0febd0a59c5c
+		summarizeBy: none
+		sourceColumn: FossilGenTWh
+
+	column SolarGenTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: aa47ee0e-c199-53c5-8aa2-1eec95343a15
+		summarizeBy: none
+		sourceColumn: SolarGenTWh
+
+	column WindGenTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d9ac0ef9-9225-5f29-a061-cd750465174c
+		summarizeBy: none
+		sourceColumn: WindGenTWh
+
+	column HydroGenTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 70076b67-0440-5433-b13e-74e80fb54445
+		summarizeBy: none
+		sourceColumn: HydroGenTWh
+
+	column RenewableShareElecPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 1590fe88-bdaf-5c31-a71e-c144364b8592
+		summarizeBy: none
+		sourceColumn: RenewableShareElecPct
+
+	column FossilShareElecPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 9c25dcc2-fd8a-5c29-ba27-3bee8eadc07b
+		summarizeBy: none
+		sourceColumn: FossilShareElecPct
+
+	column PrimaryEnergyTWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3a16e348-a509-511e-bbca-8b1139f73acd
+		summarizeBy: none
+		sourceColumn: PrimaryEnergyTWh
+
+	column CarbonIntensityElec
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ae9aeab5-945e-5e43-a512-8a331dc3f619
+		summarizeBy: none
+		sourceColumn: CarbonIntensityElec
+
+	column EnergyPerCapita_kWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dc9b3ecc-e3e8-5d20-9804-293ee0b0e4e6
+		summarizeBy: none
+		sourceColumn: EnergyPerCapita_kWh
+
+	column Population
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c349f631-8957-5de0-870d-72b555ea987d
+		summarizeBy: none
+		sourceColumn: Population
+
+	column WB_RenewableConsSharePct
+		dataType: double
+		formatString: 0.00
+		lineageTag: a8602782-ae9b-5d0d-b226-03ae33d20630
+		summarizeBy: none
+		sourceColumn: WB_RenewableConsSharePct
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 832aff0a-6f8f-5072-bd76-ac8dc6460e34
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactEnergySummary = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactEnergySummary.csv"), [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"TotalGenerationTWh", type number}, {"RenewablesGenTWh", type number}, {"FossilGenTWh", type number}, {"SolarGenTWh", type number}, {"WindGenTWh", type number}, {"HydroGenTWh", type number}, {"RenewableShareElecPct", type number}, {"FossilShareElecPct", type number}, {"PrimaryEnergyTWh", type number}, {"CarbonIntensityElec", type number}, {"EnergyPerCapita_kWh", type number}, {"Population", type number}, {"WB_RenewableConsSharePct", type number}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

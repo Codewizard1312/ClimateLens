@@ -1,0 +1,20 @@
+RegionKey,RegionName,SubRegionName,ContinentKey,ContinentName
+1,Africa,Northern Africa,1,Africa
+2,Africa,Sub-Saharan Africa,1,Africa
+3,Americas,Latin America and the Caribbean,2,Americas
+4,Americas,Northern America,2,Americas
+5,Asia,Central Asia,3,Asia
+6,Asia,Eastern Asia,3,Asia
+7,Asia,South-eastern Asia,3,Asia
+8,Asia,Southern Asia,3,Asia
+9,Asia,Western Asia,3,Asia
+10,Europe,Eastern Europe,4,Europe
+11,Europe,Northern Europe,4,Europe
+12,Europe,Southern Europe,4,Europe
+13,Europe,Western Europe,4,Europe
+14,Unclassified,Unclassified,6,Global / Unclassified
+15,Oceania,Australia and New Zealand,5,Oceania
+16,Oceania,Melanesia,5,Oceania
+17,Oceania,Micronesia,5,Oceania
+18,Oceania,Polynesia,5,Oceania
+19,Global / Aggregate,Global / Aggregate,6,Global / Unclassified

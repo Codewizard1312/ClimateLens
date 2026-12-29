@@ -1,0 +1,105 @@
+table FactSustainability
+	lineageTag: d4843687-0a74-5440-83f3-e0a8ea62bb54
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fde8920f-a15b-5bf2-a9f6-1f793eb65aa4
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1e3edf3a-70a6-578a-958a-2b9ba65439bf
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: b7bb49fe-088c-5071-b2a2-ba9210f26799
+		summarizeBy: none
+		sourceColumn: Year
+
+	column SDG7_RenewableScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 30d47cd8-513e-5eba-ab9e-750676027d6a
+		summarizeBy: none
+		sourceColumn: SDG7_RenewableScore
+
+	column SDG13_EmissionsScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a6b3e897-c3b4-54a3-a7a3-4286c6fcb4a6
+		summarizeBy: none
+		sourceColumn: SDG13_EmissionsScore
+
+	column SDG15_ForestScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2b5e1ccf-df0e-5474-9f33-3f669720fa46
+		summarizeBy: none
+		sourceColumn: SDG15_ForestScore
+
+	column SDG6_WaterScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5383f700-01a2-54a7-9fa4-3727e32b7090
+		summarizeBy: none
+		sourceColumn: SDG6_WaterScore
+
+	column SDG11_AirQualityScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 76cf4f24-dda6-5f82-a79c-4ad92867353d
+		summarizeBy: none
+		sourceColumn: SDG11_AirQualityScore
+
+	column SDG13_DisasterResilienceScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cddba53c-98ef-58f4-a789-3b8b47bf0c77
+		summarizeBy: none
+		sourceColumn: SDG13_DisasterResilienceScore
+
+	column DataCoverageCount
+		dataType: int64
+		formatString: 0
+		lineageTag: 90f8ef95-755b-5ff4-83fa-e4311bc029f0
+		summarizeBy: none
+		sourceColumn: DataCoverageCount
+
+	column CompositeSustainabilityScore
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cfb8f5a4-6f95-52f3-a956-579c98581879
+		summarizeBy: none
+		sourceColumn: CompositeSustainabilityScore
+
+	column ScoreTier
+		dataType: string
+		lineageTag: c5fe89e2-f9d6-5bd0-96f0-6dff82c87a5a
+		summarizeBy: none
+		sourceColumn: ScoreTier
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 26492c33-8892-5257-b9a8-d93502e4086c
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactSustainability = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactSustainability.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"SDG7_RenewableScore", type number}, {"SDG13_EmissionsScore", type number}, {"SDG15_ForestScore", type number}, {"SDG6_WaterScore", type number}, {"SDG11_AirQualityScore", type number}, {"SDG13_DisasterResilienceScore", type number}, {"DataCoverageCount", Int64.Type}, {"CompositeSustainabilityScore", type number}, {"ScoreTier", type text}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

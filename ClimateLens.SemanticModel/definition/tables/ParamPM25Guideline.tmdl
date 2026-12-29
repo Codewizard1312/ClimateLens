@@ -1,0 +1,17 @@
+table ParamPM25Guideline
+	lineageTag: 97dd1e85-dc13-53bc-97c5-ebf6952f25de
+
+	column PM25 Guideline
+		dataType: double
+		formatString: 0" ug/m3"
+		lineageTag: 715d6814-29a0-5a8a-a290-827f2579c95d
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'PM25 Guideline Value' = SELECTEDVALUE(ParamPM25Guideline[PM25 Guideline], 5)
+		formatString: 0" ug/m3"
+		lineageTag: f38356b4-dfab-5340-8c2a-d5f4d881589d
+
+	partition ParamPM25Guideline = calculated
+		mode: import
+		source = GENERATESERIES(5, 50, 5)

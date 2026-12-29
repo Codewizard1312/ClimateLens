@@ -1,0 +1,12 @@
+IndicatorKey,IndicatorCode,IndicatorName,Domain,Units,Direction,ReferenceBaseline,Description
+1,TEMP_ANOM,Temperature Anomaly,Climate,degC (ref 1991-2020),Higher is Worse,1991-2020,Country annual 2m temperature anomaly (ERA5/OWID).
+2,CO2_TOTAL,Annual CO2 Emissions,Emissions,MtCO2,Higher is Worse,Annual,Territorial fossil & cement CO2 emissions.
+3,CO2_PC,CO2 Emissions per Capita,Emissions,tCO2/person,Higher is Worse,Annual,Territorial CO2 per resident.
+4,CO2_INT,CO2 Intensity of GDP,Emissions,kgCO2/$,Higher is Worse,Annual,Territorial CO2 per unit GDP.
+5,PM25,PM2.5 Exposure,Air Quality,ug/m3,Higher is Worse,Annual mean,Population-weighted annual mean PM2.5.
+6,PRECIP,Annual Precipitation,Precipitation,mm/yr,Context Dependent,1961-1990,Annual rainfall depth.
+7,FOREST_PCT,Forest Coverage,Forests,% of land,Higher is Better,Annual,Share of land area covered by forest.
+8,RENEW_PCT,Renewable Electricity Share,Energy,% of elec,Higher is Better,Annual,Renewables share of electricity generation.
+9,WATER_STRESS,Water Stress,Water,% available,Higher is Worse,Annual,Freshwater withdrawals vs available renewable supply.
+10,RISK_SCORE,Environmental Risk Score,Composite,0-100 index,Higher is Worse,Project-defined,ClimateLens weighted 7-factor analytical score.
+11,SUST_SCORE,Sustainability Score,Composite,0-100 index,Higher is Better,Project-defined,ClimateLens SDG-aligned analytical score.

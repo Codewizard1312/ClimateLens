@@ -1,0 +1,20 @@
+table SelOverviewIndicator
+	lineageTag: d3129d07-6b9e-5e91-84b9-d87da3d60d83
+
+	column Indicator
+		dataType: string
+		sortByColumn: SortOrder
+		lineageTag: c6a29f7b-00ca-5a76-93fc-1a638db046b4
+		summarizeBy: none
+		sourceColumn: [OptionLabel]
+
+	column SortOrder
+		dataType: int64
+		isHidden
+		lineageTag: ccdbe9b1-0ce4-56ee-ba27-e2a86131b53b
+		summarizeBy: none
+		sourceColumn: [SortOrder]
+
+	partition SelOverviewIndicator = calculated
+		mode: import
+		source = DATATABLE("SortOrder", INTEGER, "OptionLabel", STRING, {(1, "Temperature Anomaly"), (2, "Annual CO2 Emissions"), (3, "CO2 per Capita"), (4, "PM2.5 Exposure"), (5, "Renewable Elec Share"), (6, "Forest Coverage"), (7, "Water Stress"), (8, "Environmental Risk Score"), (9, "Sustainability Score")})

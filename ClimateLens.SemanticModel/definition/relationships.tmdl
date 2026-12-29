@@ -1,0 +1,135 @@
+relationship a2a3324d-f3cf-594f-9372-f0ad21429bf6
+	fromColumn: DimRegion.ContinentKey
+	toColumn: DimContinent.ContinentKey
+
+relationship a05b22d9-2a65-53fe-951a-4e90063827ab
+	fromColumn: DimCountry.RegionKey
+	toColumn: DimRegion.RegionKey
+
+relationship 1564abf4-9d0d-55f8-bcae-227769bb5d5d
+	fromColumn: FactTemperature.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 6c74874f-2c8c-59c8-bdf0-a4da167c19bf
+	fromColumn: FactEmissions.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship aad21e83-a516-5092-bccb-d2a859dd04c6
+	fromColumn: FactEmissionsSector.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 6fbf98f7-11d2-50e0-84d2-e11a69ad273d
+	fromColumn: FactAirQuality.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 3bad3000-b187-5c21-b2df-ad021f581f55
+	fromColumn: FactPrecipitation.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship e9049747-efa4-58bd-bec2-6af668749036
+	fromColumn: FactDisasters.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 951c9f52-06f9-58a5-8adf-6f1c4def4fdf
+	fromColumn: FactForestCoverage.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 14ecea09-c861-51c5-a952-9936ae718ecc
+	fromColumn: FactEnergy.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship f1ba1480-fdcf-5971-a720-2960b70a0ad2
+	fromColumn: FactEnergySummary.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship f5822a3d-e709-56a8-9ba8-f618d9669e07
+	fromColumn: FactWaterResources.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 26eda12e-d1dd-5dfc-ba6c-40c2c97b8869
+	fromColumn: FactSustainability.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship 665dc7df-7f55-507b-9ecd-1856860eccd7
+	fromColumn: FactEnvironmentalRisk.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship a82dacb8-5165-5afc-96b4-f1fd00a3904e
+	fromColumn: FactClimateForecast.CountryKey
+	toColumn: DimCountry.CountryKey
+
+relationship ce46d2c9-781d-5bf3-8cc6-6c7879b157c9
+	fromColumn: FactTemperature.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 37234950-f8c3-54bf-9c6b-857b70d19b2e
+	fromColumn: FactAtmosphericCO2.DateKey
+	toColumn: DimDate.DateKey
+
+relationship c2aaba7e-a594-53b6-b219-5287282f8c2e
+	fromColumn: FactEmissions.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 9ad3b2c6-ce02-58f7-a076-26e3c6e80c8c
+	fromColumn: FactEmissionsSector.DateKey
+	toColumn: DimDate.DateKey
+
+relationship be22e786-5d63-5a25-8541-5cabee1e9d50
+	fromColumn: FactAirQuality.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 469b6861-889c-5e92-b4b8-b953bb96d8c5
+	fromColumn: FactPrecipitation.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 2b9cf6fd-9cf2-5756-9ba3-007078ef7473
+	fromColumn: FactDisasters.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 87529054-3629-547f-b5b3-872e2eeb7ba9
+	fromColumn: FactForestCoverage.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 989bf475-5909-586e-9d3b-2725f58ba8f5
+	fromColumn: FactEnergy.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 0a062003-601a-5602-b2f3-5df1decc69ba
+	fromColumn: FactEnergySummary.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 1f17f66f-7743-5be0-8a32-0cd33dea0d9f
+	fromColumn: FactWaterResources.DateKey
+	toColumn: DimDate.DateKey
+
+relationship a01c00ca-4624-56f6-bd3b-366b8c9576c6
+	fromColumn: FactSustainability.DateKey
+	toColumn: DimDate.DateKey
+
+relationship 5d810b9a-9638-5529-a9ef-2813c53b4376
+	fromColumn: FactEnvironmentalRisk.DateKey
+	toColumn: DimDate.DateKey
+
+relationship cdd70568-f364-5773-bd00-6de6ba3d6cdc
+	fromColumn: FactClimateForecast.DateKey
+	toColumn: DimDate.DateKey
+
+relationship eff7318e-35e1-5d4d-b626-ce6d0c4f8954
+	fromColumn: FactEmissionsSector.SectorKey
+	toColumn: DimEmissionSector.SectorKey
+
+relationship ac3b30fd-ffbb-593e-b3f3-131d52258030
+	fromColumn: FactEnergy.EnergySourceKey
+	toColumn: DimEnergySource.EnergySourceKey
+
+relationship 84e404e3-e397-53bd-b583-f2ccaf90adf8
+	fromColumn: FactAirQuality.PollutantKey
+	toColumn: DimPollutant.PollutantKey
+
+relationship 80572d45-a539-5c53-9e48-d84e67243453
+	fromColumn: FactDisasters.DisasterTypeKey
+	toColumn: DimDisasterType.DisasterTypeKey
+
+relationship 3de47573-4c01-5f19-8681-f1dd1c07639c
+	fromColumn: FactEmissions.DataSourceKey
+	toColumn: DimDataSource.DataSourceKey

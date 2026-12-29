@@ -1,0 +1,12 @@
+SectorKey,SectorName,SectorGroup,Description
+1,Electricity and heat,Energy & Power,Power generation & district heating
+2,Transport,Energy & Mobility,"Road, rail, domestic aviation & shipping"
+3,Manufacturing and construction,Industry,Fuel combustion in manufacturing & construction
+4,Buildings,Energy & Buildings,Residential & commercial heating/cooking
+5,Industry,Industry,"Industrial processes (cement, chemicals, metals)"
+6,Agriculture,Land & Food,"Enteric fermentation, soils, rice, manure"
+7,Land-use change and forestry,Land & Food,"Deforestation, peat drainage, reforestation sinks"
+8,Waste,Waste & Other,Landfills & wastewater methane/N2O
+9,Fugitive emissions,Energy & Fuel Supply,"Oil, gas & coal extraction leaks/flaring"
+10,Aviation and shipping,International Transport,International bunker fuels
+11,Other fuel combustion,Energy & Other,Agriculture/fisheries & unallocated fuel use

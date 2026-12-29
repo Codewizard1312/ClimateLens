@@ -1,0 +1,48 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "DimClimateIndicator", "DimContinent", "DimCountry", "DimDataSource", "DimDate", "DimDisasterType", "DimEmissionSector", "DimEnergySource", "DimPollutant", "DimRegion", "DimScenario", "FactAirQuality", "FactAtmosphericCO2", "FactClimateForecast", "FactDisasters", "FactEmissions", "FactEmissionsSector", "FactEnergy", "FactEnergySummary", "FactEnvironmentalRisk", "FactForestCoverage", "FactPrecipitation", "FactSustainability", "FactTemperature", "FactWaterResources"]
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table DimClimateIndicator
+ref table DimContinent
+ref table DimCountry
+ref table DimDataSource
+ref table DimDate
+ref table DimDisasterType
+ref table DimEmissionSector
+ref table DimEnergySource
+ref table DimPollutant
+ref table DimRegion
+ref table DimScenario
+ref table FactAirQuality
+ref table FactAtmosphericCO2
+ref table FactClimateForecast
+ref table FactDisasters
+ref table FactEmissions
+ref table FactEmissionsSector
+ref table FactEnergy
+ref table FactEnergySummary
+ref table FactEnvironmentalRisk
+ref table FactForestCoverage
+ref table FactPrecipitation
+ref table FactSustainability
+ref table FactTemperature
+ref table FactWaterResources
+ref table ParamAirPollutionReduction
+ref table ParamCarbonReduction
+ref table ParamForestLossReduction
+ref table ParamPM25Guideline
+ref table ParamRenewableIncrease
+ref table ParamTempThreshold
+ref table ParamWaterReduction
+ref table SelEmissionsMetric
+ref table SelEnergyFocus
+ref table SelOverviewIndicator
+ref table SelRiskOverlay
+ref table _Measures

@@ -1,0 +1,778 @@
+Domain,CountryKey,DateKey,Year,ModelName,ScenarioCode,RecordType,HorizonLabel,ActualValue,PredictedValue,Lower95,Upper95,Units,IsBestModel,DataSourceKey
+Global Temperature Anomaly,250,19800101,1980,Observed Actual,HISTORICAL,Historical,Historical,0.2558,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19810101,1981,Observed Actual,HISTORICAL,Historical,Historical,0.3217,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19820101,1982,Observed Actual,HISTORICAL,Historical,Historical,0.1392,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19830101,1983,Observed Actual,HISTORICAL,Historical,Historical,0.3142,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19840101,1984,Observed Actual,HISTORICAL,Historical,Historical,0.155,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19850101,1985,Observed Actual,HISTORICAL,Historical,Historical,0.1175,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19860101,1986,Observed Actual,HISTORICAL,Historical,Historical,0.1792,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19870101,1987,Observed Actual,HISTORICAL,Historical,Historical,0.32,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19880101,1988,Observed Actual,HISTORICAL,Historical,Historical,0.3875,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19890101,1989,Observed Actual,HISTORICAL,Historical,Historical,0.2717,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19900101,1990,Observed Actual,HISTORICAL,Historical,Historical,0.4467,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19910101,1991,Observed Actual,HISTORICAL,Historical,Historical,0.405,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19920101,1992,Observed Actual,HISTORICAL,Historical,Historical,0.2225,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19930101,1993,Observed Actual,HISTORICAL,Historical,Historical,0.23,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19940101,1994,Observed Actual,HISTORICAL,Historical,Historical,0.3125,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19950101,1995,Observed Actual,HISTORICAL,Historical,Historical,0.4442,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19960101,1996,Observed Actual,HISTORICAL,Historical,Historical,0.3308,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19970101,1997,Observed Actual,HISTORICAL,Historical,Historical,0.465,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19980101,1998,Observed Actual,HISTORICAL,Historical,Historical,0.6083,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,19990101,1999,Observed Actual,HISTORICAL,Historical,Historical,0.3825,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20000101,2000,Observed Actual,HISTORICAL,Historical,Historical,0.3933,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20010101,2001,Observed Actual,HISTORICAL,Historical,Historical,0.535,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20020101,2002,Observed Actual,HISTORICAL,Historical,Historical,0.63,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20030101,2003,Observed Actual,HISTORICAL,Historical,Historical,0.6158,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20040101,2004,Observed Actual,HISTORICAL,Historical,Historical,0.5342,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20050101,2005,Observed Actual,HISTORICAL,Historical,Historical,0.6808,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20060101,2006,Observed Actual,HISTORICAL,Historical,Historical,0.6425,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20070101,2007,Observed Actual,HISTORICAL,Historical,Historical,0.6658,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20080101,2008,Observed Actual,HISTORICAL,Historical,Historical,0.5442,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20090101,2009,Observed Actual,HISTORICAL,Historical,Historical,0.6583,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20100101,2010,Observed Actual,HISTORICAL,Historical,Historical,0.7267,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20110101,2011,Observed Actual,HISTORICAL,Historical,Historical,0.61,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20120101,2012,Observed Actual,HISTORICAL,Historical,Historical,0.6475,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20130101,2013,Observed Actual,HISTORICAL,Historical,Historical,0.6767,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20140101,2014,Observed Actual,HISTORICAL,Historical,Historical,0.7475,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20150101,2015,Observed Actual,HISTORICAL,Historical,Historical,0.8958,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20160101,2016,Observed Actual,HISTORICAL,Historical,Historical,1.0108,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20170101,2017,Observed Actual,HISTORICAL,Historical,Historical,0.9125,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20180101,2018,Observed Actual,HISTORICAL,Historical,Historical,0.8483,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20190101,2019,Observed Actual,HISTORICAL,Historical,Historical,0.9775,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20200101,2020,Observed Actual,HISTORICAL,Historical,Historical,1.005,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20210101,2021,Observed Actual,HISTORICAL,Historical,Historical,0.8475,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20220101,2022,Observed Actual,HISTORICAL,Historical,Historical,0.8908,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20230101,2023,Observed Actual,HISTORICAL,Historical,Historical,1.1675,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20240101,2024,Observed Actual,HISTORICAL,Historical,Historical,1.2817,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20250101,2025,Observed Actual,HISTORICAL,Historical,Historical,1.1833,,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20110101,2011,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.61,0.42,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20120101,2012,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.6475,0.4265,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20130101,2013,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.6767,0.4331,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20140101,2014,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.7475,0.4396,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20150101,2015,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.8958,0.4462,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20160101,2016,Linear Trend (Baseline),VALIDATION,Validation,Test Split,1.0108,0.4527,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20170101,2017,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.9125,0.4593,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20180101,2018,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.8483,0.4658,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20190101,2019,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.9775,0.4723,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20200101,2020,Linear Trend (Baseline),VALIDATION,Validation,Test Split,1.005,0.4789,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20210101,2021,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.8475,0.4854,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20220101,2022,Linear Trend (Baseline),VALIDATION,Validation,Test Split,0.8908,0.492,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20230101,2023,Linear Trend (Baseline),VALIDATION,Validation,Test Split,1.1675,0.4985,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20240101,2024,Linear Trend (Baseline),VALIDATION,Validation,Test Split,1.2817,0.5051,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20250101,2025,Linear Trend (Baseline),VALIDATION,Validation,Test Split,1.1833,0.5116,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20110101,2011,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.61,0.6826,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20120101,2012,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.6475,0.6861,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20130101,2013,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.6767,0.6895,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20140101,2014,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.7475,0.6929,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20150101,2015,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.8958,0.6963,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20160101,2016,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,1.0108,0.6997,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20170101,2017,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.9125,0.7031,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20180101,2018,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.8483,0.7064,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20190101,2019,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.9775,0.7097,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20200101,2020,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,1.005,0.713,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20210101,2021,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.8475,0.7163,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20220101,2022,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,0.8908,0.7196,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20230101,2023,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,1.1675,0.7229,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20240101,2024,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,1.2817,0.7261,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20250101,2025,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,1.1833,0.7294,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20110101,2011,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.61,0.682,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20120101,2012,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.6475,0.6677,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20130101,2013,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.6767,0.6631,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20140101,2014,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.7475,0.6617,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20150101,2015,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.8958,0.6612,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20160101,2016,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,1.0108,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20170101,2017,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.9125,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20180101,2018,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.8483,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20190101,2019,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.9775,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20200101,2020,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,1.005,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20210101,2021,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.8475,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20220101,2022,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,0.8908,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20230101,2023,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,1.1675,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20240101,2024,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,1.2817,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20250101,2025,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,1.1833,0.661,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20110101,2011,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.61,0.6477,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20120101,2012,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.6475,0.6211,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20130101,2013,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.6767,0.6264,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20140101,2014,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.7475,0.6363,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20150101,2015,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.8958,0.6301,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20160101,2016,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,1.0108,0.6237,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20170101,2017,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.9125,0.6238,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20180101,2018,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.8483,0.6265,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20190101,2019,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.9775,0.6285,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20200101,2020,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,1.005,0.6302,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20210101,2021,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.8475,0.6332,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20220101,2022,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,0.8908,0.6371,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20230101,2023,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,1.1675,0.6415,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20240101,2024,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,1.2817,0.6462,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20250101,2025,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,1.1833,0.6513,,,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20260101,2026,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.6914,0.3435,1.0393,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20270101,2027,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.6997,0.3336,1.0657,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20280101,2028,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7079,0.3246,1.0913,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20290101,2029,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7162,0.3163,1.1161,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20300101,2030,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2030,,0.7245,0.3087,1.1403,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20310101,2031,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7328,0.3017,1.1639,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20320101,2032,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7411,0.2952,1.1869,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20330101,2033,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7493,0.2891,1.2095,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20340101,2034,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7576,0.2835,1.2317,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20350101,2035,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7659,0.2783,1.2535,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20360101,2036,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7742,0.2735,1.2749,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20370101,2037,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7824,0.269,1.2959,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20380101,2038,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.7907,0.2648,1.3167,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20390101,2039,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.799,0.2609,1.3371,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20400101,2040,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2040,,0.8073,0.2572,1.3573,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20410101,2041,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8156,0.2538,1.3773,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20420101,2042,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8238,0.2507,1.397,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20430101,2043,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8321,0.2478,1.4165,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20440101,2044,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8404,0.2451,1.4357,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20450101,2045,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8487,0.2425,1.4548,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20460101,2046,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.857,0.2402,1.4737,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20470101,2047,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8652,0.2381,1.4924,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20480101,2048,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8735,0.2361,1.5109,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20490101,2049,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,0.8818,0.2343,1.5293,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20500101,2050,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2050,,0.8901,0.2326,1.5475,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20260101,2026,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.203,0.8213,1.5846,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20270101,2027,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.2215,0.8117,1.6312,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20280101,2028,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.2399,0.8039,1.6759,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20290101,2029,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.2582,0.7974,1.7191,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20300101,2030,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2030,,1.2765,0.7922,1.7608,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20310101,2031,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.2946,0.7879,1.8014,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20320101,2032,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.3127,0.7845,1.8409,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20330101,2033,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.3307,0.7818,1.8795,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20340101,2034,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.3486,0.7798,1.9173,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20350101,2035,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.3664,0.7784,1.9543,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20360101,2036,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.3841,0.7775,1.9906,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20370101,2037,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.4017,0.7771,2.0263,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20380101,2038,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.4192,0.7771,2.0614,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20390101,2039,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.4367,0.7774,2.0959,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20400101,2040,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2040,,1.454,0.7782,2.1299,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20410101,2041,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.4713,0.7792,2.1634,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20420101,2042,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.4885,0.7805,2.1964,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20430101,2043,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5056,0.7821,2.2291,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20440101,2044,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5226,0.7839,2.2613,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20450101,2045,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5395,0.7859,2.2931,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20460101,2046,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5563,0.7881,2.3245,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20470101,2047,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5731,0.7906,2.3556,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20480101,2048,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.5898,0.7932,2.3864,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20490101,2049,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,1.6064,0.7959,2.4168,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20500101,2050,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2050,,1.6229,0.7988,2.4469,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20260101,2026,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1484,0.941,1.3559,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20270101,2027,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1364,0.8875,1.3853,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20280101,2028,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1323,0.8587,1.4059,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20290101,2029,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1308,0.8377,1.424,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20300101,2030,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2030,,1.1303,0.8198,1.4409,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20310101,2031,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1302,0.8035,1.4569,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20320101,2032,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.7881,1.4721,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20330101,2033,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.7735,1.4867,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20340101,2034,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.7595,1.5007,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20350101,2035,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.746,1.5142,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20360101,2036,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.733,1.5272,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20370101,2037,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.7203,1.5398,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20380101,2038,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.7081,1.5521,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20390101,2039,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6962,1.564,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20400101,2040,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2040,,1.1301,0.6846,1.5756,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20410101,2041,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6733,1.5869,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20420101,2042,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6623,1.5979,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20430101,2043,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6515,1.6086,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20440101,2044,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.641,1.6192,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20450101,2045,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6307,1.6295,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20460101,2046,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6206,1.6396,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20470101,2047,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.6107,1.6495,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20480101,2048,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.601,1.6592,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20490101,2049,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,1.1301,0.5914,1.6687,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20500101,2050,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2050,,1.1301,0.5821,1.6781,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20260101,2026,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1137,0.7098,1.5176,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20270101,2027,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1472,0.711,1.5834,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20280101,2028,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1844,0.7181,1.6508,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20290101,2029,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1846,0.69,1.6792,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20300101,2030,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2030,,1.1738,0.6524,1.6952,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20310101,2031,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1772,0.6304,1.7241,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20320101,2032,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1886,0.6174,1.7597,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20330101,2033,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.1963,0.6018,1.7907,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20340101,2034,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2003,0.5834,1.8173,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20350101,2035,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2056,0.567,1.8441,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20360101,2036,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.213,0.5534,1.8725,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20370101,2037,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2207,0.5409,1.9005,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20380101,2038,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2281,0.5285,1.9276,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20390101,2039,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2355,0.5168,1.9542,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20400101,2040,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2040,,1.2435,0.5061,1.9808,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20410101,2041,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2518,0.4963,2.0074,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20420101,2042,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2604,0.487,2.0337,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20430101,2043,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.269,0.4783,2.0598,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20440101,2044,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.278,0.4702,2.0857,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20450101,2045,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2871,0.4627,2.1115,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20460101,2046,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.2965,0.4558,2.1372,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20470101,2047,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.3061,0.4493,2.1628,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20480101,2048,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.3158,0.4433,2.1882,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20490101,2049,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,1.3257,0.4378,2.2136,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20500101,2050,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2050,,1.3357,0.4327,2.2388,degC (ref 1951-1980),False,53
+Global Temperature Anomaly,250,20260101,2026,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.203,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20270101,2027,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2152,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20280101,2028,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2274,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20290101,2029,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2395,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20300101,2030,Holt Exponential Smoothing,MODERATE,Scenario Projection,2030,,1.2515,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20310101,2031,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2634,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20320101,2032,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2752,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20330101,2033,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2869,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20340101,2034,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.2986,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20350101,2035,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3101,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20360101,2036,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3216,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20370101,2037,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3329,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20380101,2038,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3442,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20390101,2039,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3554,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20400101,2040,Holt Exponential Smoothing,MODERATE,Scenario Projection,2040,,1.3665,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20410101,2041,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3775,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20420101,2042,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3885,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20430101,2043,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.3993,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20440101,2044,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4101,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20450101,2045,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4207,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20460101,2046,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4313,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20470101,2047,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4418,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20480101,2048,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4523,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20490101,2049,Holt Exponential Smoothing,MODERATE,Scenario Projection,Scenario,,1.4626,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20500101,2050,Holt Exponential Smoothing,MODERATE,Scenario Projection,2050,,1.4729,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20260101,2026,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.203,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20270101,2027,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.209,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20280101,2028,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2149,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20290101,2029,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2207,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20300101,2030,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,2030,,1.2265,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20310101,2031,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2321,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20320101,2032,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2377,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20330101,2033,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2432,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20340101,2034,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2486,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20350101,2035,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2539,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20360101,2036,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2591,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20370101,2037,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2642,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20380101,2038,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2692,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20390101,2039,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2742,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20400101,2040,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,2040,,1.279,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20410101,2041,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2838,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20420101,2042,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2885,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20430101,2043,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2931,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20440101,2044,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.2976,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20450101,2045,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.302,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20460101,2046,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.3063,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20470101,2047,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.3106,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20480101,2048,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.3148,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20490101,2049,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,Scenario,,1.3189,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20500101,2050,Holt Exponential Smoothing,ACCELERATED,Scenario Projection,2050,,1.3229,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20260101,2026,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.203,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20270101,2027,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.2027,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20280101,2028,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.2024,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20290101,2029,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.202,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20300101,2030,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,2030,,1.2015,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20310101,2031,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.2009,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20320101,2032,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.2002,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20330101,2033,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1994,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20340101,2034,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1986,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20350101,2035,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1976,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20360101,2036,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1966,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20370101,2037,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1954,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20380101,2038,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1942,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20390101,2039,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1929,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20400101,2040,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,2040,,1.1915,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20410101,2041,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.19,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20420101,2042,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1885,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20430101,2043,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1868,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20440101,2044,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1851,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20450101,2045,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1832,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20460101,2046,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1813,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20470101,2047,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1793,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20480101,2048,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1773,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20490101,2049,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,Scenario,,1.1751,,,degC (ref 1951-1980),True,53
+Global Temperature Anomaly,250,20500101,2050,Holt Exponential Smoothing,AGGRESSIVE,Scenario Projection,2050,,1.1729,,,degC (ref 1951-1980),True,53
+Global CO2 Emissions,250,19800101,1980,Observed Actual,HISTORICAL,Historical,Historical,19228.922,,,,MtCO2,False,53
+Global CO2 Emissions,250,19810101,1981,Observed Actual,HISTORICAL,Historical,Historical,18731.205,,,,MtCO2,False,53
+Global CO2 Emissions,250,19820101,1982,Observed Actual,HISTORICAL,Historical,Historical,18582.668,,,,MtCO2,False,53
+Global CO2 Emissions,250,19830101,1983,Observed Actual,HISTORICAL,Historical,Historical,18786.508,,,,MtCO2,False,53
+Global CO2 Emissions,250,19840101,1984,Observed Actual,HISTORICAL,Historical,Historical,19358.867,,,,MtCO2,False,53
+Global CO2 Emissions,250,19850101,1985,Observed Actual,HISTORICAL,Historical,Historical,20048.312,,,,MtCO2,False,53
+Global CO2 Emissions,250,19860101,1986,Observed Actual,HISTORICAL,Historical,Historical,20346.312,,,,MtCO2,False,53
+Global CO2 Emissions,250,19870101,1987,Observed Actual,HISTORICAL,Historical,Historical,21098.291,,,,MtCO2,False,53
+Global CO2 Emissions,250,19880101,1988,Observed Actual,HISTORICAL,Historical,Historical,21927.662,,,,MtCO2,False,53
+Global CO2 Emissions,250,19890101,1989,Observed Actual,HISTORICAL,Historical,Historical,22236.113,,,,MtCO2,False,53
+Global CO2 Emissions,250,19900101,1990,Observed Actual,HISTORICAL,Historical,Historical,22779.531,,,,MtCO2,False,53
+Global CO2 Emissions,250,19910101,1991,Observed Actual,HISTORICAL,Historical,Historical,23238.238,,,,MtCO2,False,53
+Global CO2 Emissions,250,19920101,1992,Observed Actual,HISTORICAL,Historical,Historical,22546.623,,,,MtCO2,False,53
+Global CO2 Emissions,250,19930101,1993,Observed Actual,HISTORICAL,Historical,Historical,22779.688,,,,MtCO2,False,53
+Global CO2 Emissions,250,19940101,1994,Observed Actual,HISTORICAL,Historical,Historical,23013.691,,,,MtCO2,False,53
+Global CO2 Emissions,250,19950101,1995,Observed Actual,HISTORICAL,Historical,Historical,23558.908,,,,MtCO2,False,53
+Global CO2 Emissions,250,19960101,1996,Observed Actual,HISTORICAL,Historical,Historical,24273.4,,,,MtCO2,False,53
+Global CO2 Emissions,250,19970101,1997,Observed Actual,HISTORICAL,Historical,Historical,24431.873,,,,MtCO2,False,53
+Global CO2 Emissions,250,19980101,1998,Observed Actual,HISTORICAL,Historical,Historical,24344.885,,,,MtCO2,False,53
+Global CO2 Emissions,250,19990101,1999,Observed Actual,HISTORICAL,Historical,Historical,24852.393,,,,MtCO2,False,53
+Global CO2 Emissions,250,20000101,2000,Observed Actual,HISTORICAL,Historical,Historical,25507.824,,,,MtCO2,False,53
+Global CO2 Emissions,250,20010101,2001,Observed Actual,HISTORICAL,Historical,Historical,25681.363,,,,MtCO2,False,53
+Global CO2 Emissions,250,20020101,2002,Observed Actual,HISTORICAL,Historical,Historical,26252.637,,,,MtCO2,False,53
+Global CO2 Emissions,250,20030101,2003,Observed Actual,HISTORICAL,Historical,Historical,27640.973,,,,MtCO2,False,53
+Global CO2 Emissions,250,20040101,2004,Observed Actual,HISTORICAL,Historical,Historical,28609.527,,,,MtCO2,False,53
+Global CO2 Emissions,250,20050101,2005,Observed Actual,HISTORICAL,Historical,Historical,29632.664,,,,MtCO2,False,53
+Global CO2 Emissions,250,20060101,2006,Observed Actual,HISTORICAL,Historical,Historical,30574.145,,,,MtCO2,False,53
+Global CO2 Emissions,250,20070101,2007,Observed Actual,HISTORICAL,Historical,Historical,31517.08,,,,MtCO2,False,53
+Global CO2 Emissions,250,20080101,2008,Observed Actual,HISTORICAL,Historical,Historical,32048.35,,,,MtCO2,False,53
+Global CO2 Emissions,250,20090101,2009,Observed Actual,HISTORICAL,Historical,Historical,31507.738,,,,MtCO2,False,53
+Global CO2 Emissions,250,20100101,2010,Observed Actual,HISTORICAL,Historical,Historical,33323.945,,,,MtCO2,False,53
+Global CO2 Emissions,250,20110101,2011,Observed Actual,HISTORICAL,Historical,Historical,34511.473,,,,MtCO2,False,53
+Global CO2 Emissions,250,20120101,2012,Observed Actual,HISTORICAL,Historical,Historical,34924.852,,,,MtCO2,False,53
+Global CO2 Emissions,250,20130101,2013,Observed Actual,HISTORICAL,Historical,Historical,35265.227,,,,MtCO2,False,53
+Global CO2 Emissions,250,20140101,2014,Observed Actual,HISTORICAL,Historical,Historical,35522.059,,,,MtCO2,False,53
+Global CO2 Emissions,250,20150101,2015,Observed Actual,HISTORICAL,Historical,Historical,35485.73,,,,MtCO2,False,53
+Global CO2 Emissions,250,20160101,2016,Observed Actual,HISTORICAL,Historical,Historical,35487.797,,,,MtCO2,False,53
+Global CO2 Emissions,250,20170101,2017,Observed Actual,HISTORICAL,Historical,Historical,36074.031,,,,MtCO2,False,53
+Global CO2 Emissions,250,20180101,2018,Observed Actual,HISTORICAL,Historical,Historical,36863.242,,,,MtCO2,False,53
+Global CO2 Emissions,250,20190101,2019,Observed Actual,HISTORICAL,Historical,Historical,37060.625,,,,MtCO2,False,53
+Global CO2 Emissions,250,20200101,2020,Observed Actual,HISTORICAL,Historical,Historical,35095.285,,,,MtCO2,False,53
+Global CO2 Emissions,250,20210101,2021,Observed Actual,HISTORICAL,Historical,Historical,36889.07,,,,MtCO2,False,53
+Global CO2 Emissions,250,20220101,2022,Observed Actual,HISTORICAL,Historical,Historical,37471.129,,,,MtCO2,False,53
+Global CO2 Emissions,250,20230101,2023,Observed Actual,HISTORICAL,Historical,Historical,38138.914,,,,MtCO2,False,53
+Global CO2 Emissions,250,20240101,2024,Observed Actual,HISTORICAL,Historical,Historical,38647.414,,,,MtCO2,False,53
+Global CO2 Emissions,250,20250101,2025,Observed Actual,HISTORICAL,Historical,Historical,38995.105,,,,MtCO2,False,53
+Global CO2 Emissions,250,20160101,2016,Linear Trend (Baseline),VALIDATION,Validation,Test Split,35487.797,34466.191,,,MtCO2,True,53
+Global CO2 Emissions,250,20170101,2017,Linear Trend (Baseline),VALIDATION,Validation,Test Split,36074.031,34911.6914,,,MtCO2,True,53
+Global CO2 Emissions,250,20180101,2018,Linear Trend (Baseline),VALIDATION,Validation,Test Split,36863.242,35357.1918,,,MtCO2,True,53
+Global CO2 Emissions,250,20190101,2019,Linear Trend (Baseline),VALIDATION,Validation,Test Split,37060.625,35802.6922,,,MtCO2,True,53
+Global CO2 Emissions,250,20200101,2020,Linear Trend (Baseline),VALIDATION,Validation,Test Split,35095.285,36248.1926,,,MtCO2,True,53
+Global CO2 Emissions,250,20210101,2021,Linear Trend (Baseline),VALIDATION,Validation,Test Split,36889.07,36693.693,,,MtCO2,True,53
+Global CO2 Emissions,250,20220101,2022,Linear Trend (Baseline),VALIDATION,Validation,Test Split,37471.129,37139.1934,,,MtCO2,True,53
+Global CO2 Emissions,250,20230101,2023,Linear Trend (Baseline),VALIDATION,Validation,Test Split,38138.914,37584.6938,,,MtCO2,True,53
+Global CO2 Emissions,250,20240101,2024,Linear Trend (Baseline),VALIDATION,Validation,Test Split,38647.414,38030.1942,,,MtCO2,True,53
+Global CO2 Emissions,250,20250101,2025,Linear Trend (Baseline),VALIDATION,Validation,Test Split,38995.105,38475.6946,,,MtCO2,True,53
+Global CO2 Emissions,250,20160101,2016,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,35487.797,35976.928,,,MtCO2,False,53
+Global CO2 Emissions,250,20170101,2017,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,36074.031,36465.67,,,MtCO2,False,53
+Global CO2 Emissions,250,20180101,2018,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,36863.242,36951.9683,,,MtCO2,False,53
+Global CO2 Emissions,250,20190101,2019,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,37060.625,37435.8351,,,MtCO2,False,53
+Global CO2 Emissions,250,20200101,2020,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,35095.285,37917.2826,,,MtCO2,False,53
+Global CO2 Emissions,250,20210101,2021,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,36889.07,38396.3228,,,MtCO2,False,53
+Global CO2 Emissions,250,20220101,2022,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,37471.129,38872.9678,,,MtCO2,False,53
+Global CO2 Emissions,250,20230101,2023,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,38138.914,39347.2297,,,MtCO2,False,53
+Global CO2 Emissions,250,20240101,2024,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,38647.414,39819.1201,,,MtCO2,False,53
+Global CO2 Emissions,250,20250101,2025,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,38995.105,40288.6512,,,MtCO2,False,53
+Global CO2 Emissions,250,20160101,2016,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,35487.797,35937.2815,,,MtCO2,False,53
+Global CO2 Emissions,250,20170101,2017,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,36074.031,36388.8303,,,MtCO2,False,53
+Global CO2 Emissions,250,20180101,2018,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,36863.242,36840.3765,,,MtCO2,False,53
+Global CO2 Emissions,250,20190101,2019,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,37060.625,37291.92,,,MtCO2,False,53
+Global CO2 Emissions,250,20200101,2020,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,35095.285,37743.4608,,,MtCO2,False,53
+Global CO2 Emissions,250,20210101,2021,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,36889.07,38194.999,,,MtCO2,False,53
+Global CO2 Emissions,250,20220101,2022,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,37471.129,38646.5345,,,MtCO2,False,53
+Global CO2 Emissions,250,20230101,2023,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,38138.914,39098.0673,,,MtCO2,False,53
+Global CO2 Emissions,250,20240101,2024,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,38647.414,39549.5974,,,MtCO2,False,53
+Global CO2 Emissions,250,20250101,2025,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,38995.105,40001.1249,,,MtCO2,False,53
+Global CO2 Emissions,250,20160101,2016,XGBoost (Lagged),VALIDATION,Validation,Test Split,35487.797,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20170101,2017,XGBoost (Lagged),VALIDATION,Validation,Test Split,36074.031,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20180101,2018,XGBoost (Lagged),VALIDATION,Validation,Test Split,36863.242,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20190101,2019,XGBoost (Lagged),VALIDATION,Validation,Test Split,37060.625,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20200101,2020,XGBoost (Lagged),VALIDATION,Validation,Test Split,35095.285,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20210101,2021,XGBoost (Lagged),VALIDATION,Validation,Test Split,36889.07,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20220101,2022,XGBoost (Lagged),VALIDATION,Validation,Test Split,37471.129,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20230101,2023,XGBoost (Lagged),VALIDATION,Validation,Test Split,38138.914,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20240101,2024,XGBoost (Lagged),VALIDATION,Validation,Test Split,38647.414,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20250101,2025,XGBoost (Lagged),VALIDATION,Validation,Test Split,38995.105,35400.293,,,MtCO2,False,53
+Global CO2 Emissions,250,20260101,2026,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,39201.5504,37725.3305,40677.7704,MtCO2,True,53
+Global CO2 Emissions,250,20270101,2027,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,39652.2777,38098.9864,41205.569,MtCO2,True,53
+Global CO2 Emissions,250,20280101,2028,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,40103.005,38476.2898,41729.7202,MtCO2,True,53
+Global CO2 Emissions,250,20290101,2029,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,40553.7323,38856.7671,42250.6974,MtCO2,True,53
+Global CO2 Emissions,250,20300101,2030,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2030,,41004.4595,39240.0392,42768.8799,MtCO2,True,53
+Global CO2 Emissions,250,20310101,2031,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,41455.1868,39625.7969,43284.5768,MtCO2,True,53
+Global CO2 Emissions,250,20320101,2032,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,41905.9141,40013.7841,43798.0441,MtCO2,True,53
+Global CO2 Emissions,250,20330101,2033,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,42356.6414,40403.7859,44309.4968,MtCO2,True,53
+Global CO2 Emissions,250,20340101,2034,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,42807.3686,40795.6199,44819.1174,MtCO2,True,53
+Global CO2 Emissions,250,20350101,2035,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,43258.0959,41189.1297,45327.0622,MtCO2,True,53
+Global CO2 Emissions,250,20360101,2036,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,43708.8232,41584.1797,45833.4666,MtCO2,True,53
+Global CO2 Emissions,250,20370101,2037,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,44159.5505,41980.6521,46338.4489,MtCO2,True,53
+Global CO2 Emissions,250,20380101,2038,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,44610.2778,42378.4429,46842.1126,MtCO2,True,53
+Global CO2 Emissions,250,20390101,2039,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,45061.005,42777.4606,47344.5494,MtCO2,True,53
+Global CO2 Emissions,250,20400101,2040,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2040,,45511.7323,43177.6236,47845.841,MtCO2,True,53
+Global CO2 Emissions,250,20410101,2041,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,45962.4596,43578.8589,48346.0602,MtCO2,True,53
+Global CO2 Emissions,250,20420101,2042,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,46413.1869,43981.1012,48845.2725,MtCO2,True,53
+Global CO2 Emissions,250,20430101,2043,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,46863.9141,44384.2914,49343.5369,MtCO2,True,53
+Global CO2 Emissions,250,20440101,2044,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,47314.6414,44788.3759,49840.9069,MtCO2,True,53
+Global CO2 Emissions,250,20450101,2045,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,47765.3687,45193.3061,50337.4312,MtCO2,True,53
+Global CO2 Emissions,250,20460101,2046,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,48216.096,45599.0377,50833.1543,MtCO2,True,53
+Global CO2 Emissions,250,20470101,2047,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,48666.8232,46005.5298,51328.1166,MtCO2,True,53
+Global CO2 Emissions,250,20480101,2048,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,49117.5505,46412.7453,51822.3557,MtCO2,True,53
+Global CO2 Emissions,250,20490101,2049,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,49568.2778,46820.6498,52315.9058,MtCO2,True,53
+Global CO2 Emissions,250,20500101,2050,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2050,,50019.0051,47229.2115,52808.7986,MtCO2,True,53
+Global CO2 Emissions,250,20260101,2026,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,39348.9885,37742.5057,40955.4713,MtCO2,False,53
+Global CO2 Emissions,250,20270101,2027,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,39701.1025,37976.4384,41425.7667,MtCO2,False,53
+Global CO2 Emissions,250,20280101,2028,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,40051.456,38216.2052,41886.7069,MtCO2,False,53
+Global CO2 Emissions,250,20290101,2029,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,40400.0578,38460.5152,42339.6003,MtCO2,False,53
+Global CO2 Emissions,250,20300101,2030,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2030,,40746.9165,38708.411,42785.4219,MtCO2,False,53
+Global CO2 Emissions,250,20310101,2031,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,41092.0409,38959.1593,43224.9225,MtCO2,False,53
+Global CO2 Emissions,250,20320101,2032,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,41435.4397,39212.1846,43658.6948,MtCO2,False,53
+Global CO2 Emissions,250,20330101,2033,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,41777.1215,39467.0257,44087.2173,MtCO2,False,53
+Global CO2 Emissions,250,20340101,2034,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,42117.0949,39723.3067,44510.8831,MtCO2,False,53
+Global CO2 Emissions,250,20350101,2035,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,42455.3684,39980.7167,44930.0202,MtCO2,False,53
+Global CO2 Emissions,250,20360101,2036,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,42791.9506,40238.9953,45344.9059,MtCO2,False,53
+Global CO2 Emissions,250,20370101,2037,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,43126.8498,40497.9223,45755.7774,MtCO2,False,53
+Global CO2 Emissions,250,20380101,2038,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,43460.0746,40757.3094,46162.8397,MtCO2,False,53
+Global CO2 Emissions,250,20390101,2039,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,43791.6332,41016.9947,46566.2717,MtCO2,False,53
+Global CO2 Emissions,250,20400101,2040,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2040,,44121.5341,41276.8375,46966.2306,MtCO2,False,53
+Global CO2 Emissions,250,20410101,2041,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,44449.7854,41536.7153,47362.8555,MtCO2,False,53
+Global CO2 Emissions,250,20420101,2042,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,44776.3955,41796.5201,47756.2708,MtCO2,False,53
+Global CO2 Emissions,250,20430101,2043,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,45101.3725,42056.1572,48146.5878,MtCO2,False,53
+Global CO2 Emissions,250,20440101,2044,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,45424.7246,42315.5421,48533.9071,MtCO2,False,53
+Global CO2 Emissions,250,20450101,2045,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,45746.46,42574.6001,48918.3199,MtCO2,False,53
+Global CO2 Emissions,250,20460101,2046,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,46066.5867,42833.2642,49299.9092,MtCO2,False,53
+Global CO2 Emissions,250,20470101,2047,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,46385.1128,43091.4744,49678.7512,MtCO2,False,53
+Global CO2 Emissions,250,20480101,2048,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,46702.0462,43349.1768,50054.9156,MtCO2,False,53
+Global CO2 Emissions,250,20490101,2049,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,47017.395,43606.3229,50428.4671,MtCO2,False,53
+Global CO2 Emissions,250,20500101,2050,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2050,,47331.167,43862.8689,50799.4652,MtCO2,False,53
+Global CO2 Emissions,250,20260101,2026,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,39431.5606,38408.8085,40454.3127,MtCO2,False,53
+Global CO2 Emissions,250,20270101,2027,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,39868.0075,38412.3562,41323.6588,MtCO2,False,53
+Global CO2 Emissions,250,20280101,2028,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,40304.4455,38510.3666,42098.5244,MtCO2,False,53
+Global CO2 Emissions,250,20290101,2029,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,40740.8749,38656.3031,42825.4467,MtCO2,False,53
+Global CO2 Emissions,250,20300101,2030,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2030,,41177.2955,38832.2784,43522.3125,MtCO2,False,53
+Global CO2 Emissions,250,20310101,2031,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,41613.7073,39029.1884,44198.2261,MtCO2,False,53
+Global CO2 Emissions,250,20320101,2032,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,42050.1104,39241.6659,44858.5548,MtCO2,False,53
+Global CO2 Emissions,250,20330101,2033,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,42486.5047,39466.2405,45506.7688,MtCO2,False,53
+Global CO2 Emissions,250,20340101,2034,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,42922.8902,39700.5206,46145.2599,MtCO2,False,53
+Global CO2 Emissions,250,20350101,2035,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,43359.267,39942.7785,46775.7556,MtCO2,False,53
+Global CO2 Emissions,250,20360101,2036,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,43795.6351,40191.7202,47399.55,MtCO2,False,53
+Global CO2 Emissions,250,20370101,2037,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,44231.9944,40446.3485,48017.6402,MtCO2,False,53
+Global CO2 Emissions,250,20380101,2038,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,44668.3449,40705.8771,48630.8128,MtCO2,False,53
+Global CO2 Emissions,250,20390101,2039,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,45104.6867,40969.6732,49239.7002,MtCO2,False,53
+Global CO2 Emissions,250,20400101,2040,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2040,,45541.0197,41237.2199,49844.8195,MtCO2,False,53
+Global CO2 Emissions,250,20410101,2041,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,45977.344,41508.0888,50446.5992,MtCO2,False,53
+Global CO2 Emissions,250,20420101,2042,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,46413.6595,41781.9204,51045.3986,MtCO2,False,53
+Global CO2 Emissions,250,20430101,2043,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,46849.9663,42058.41,51641.5225,MtCO2,False,53
+Global CO2 Emissions,250,20440101,2044,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,47286.2643,42337.2971,52235.2315,MtCO2,False,53
+Global CO2 Emissions,250,20450101,2045,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,47722.5536,42618.3568,52826.7503,MtCO2,False,53
+Global CO2 Emissions,250,20460101,2046,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,48158.8341,42901.3937,53416.2745,MtCO2,False,53
+Global CO2 Emissions,250,20470101,2047,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,48595.1058,43186.2369,54003.9748,MtCO2,False,53
+Global CO2 Emissions,250,20480101,2048,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,49031.3688,43472.736,54590.0016,MtCO2,False,53
+Global CO2 Emissions,250,20490101,2049,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,49467.6231,43760.7581,55174.488,MtCO2,False,53
+Global CO2 Emissions,250,20500101,2050,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2050,,49903.8686,44050.1848,55757.5523,MtCO2,False,53
+Global CO2 Emissions,250,20260101,2026,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,35977.6243,41231.2586,MtCO2,False,53
+Global CO2 Emissions,250,20270101,2027,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,35767.1546,41441.7282,MtCO2,False,53
+Global CO2 Emissions,250,20280101,2028,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,35571.2542,41637.6286,MtCO2,False,53
+Global CO2 Emissions,250,20290101,2029,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,35387.2606,41821.6222,MtCO2,False,53
+Global CO2 Emissions,250,20300101,2030,XGBoost (Lagged),BASELINE,Forecast (Illustrative),2030,,38604.4414,35213.235,41995.6478,MtCO2,False,53
+Global CO2 Emissions,250,20310101,2031,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,35047.7142,42161.1686,MtCO2,False,53
+Global CO2 Emissions,250,20320101,2032,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34889.561,42319.3219,MtCO2,False,53
+Global CO2 Emissions,250,20330101,2033,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34737.8712,42471.0116,MtCO2,False,53
+Global CO2 Emissions,250,20340101,2034,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34591.9119,42616.9709,MtCO2,False,53
+Global CO2 Emissions,250,20350101,2035,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34451.0788,42757.804,MtCO2,False,53
+Global CO2 Emissions,250,20360101,2036,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34314.867,42894.0159,MtCO2,False,53
+Global CO2 Emissions,250,20370101,2037,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34182.8493,43026.0335,MtCO2,False,53
+Global CO2 Emissions,250,20380101,2038,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,34054.6606,43154.2222,MtCO2,False,53
+Global CO2 Emissions,250,20390101,2039,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33929.986,43278.8968,MtCO2,False,53
+Global CO2 Emissions,250,20400101,2040,XGBoost (Lagged),BASELINE,Forecast (Illustrative),2040,,38604.4414,33808.5514,43400.3314,MtCO2,False,53
+Global CO2 Emissions,250,20410101,2041,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33690.1165,43518.7663,MtCO2,False,53
+Global CO2 Emissions,250,20420101,2042,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33574.4695,43634.4133,MtCO2,False,53
+Global CO2 Emissions,250,20430101,2043,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33461.4223,43747.4605,MtCO2,False,53
+Global CO2 Emissions,250,20440101,2044,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33350.8071,43858.0757,MtCO2,False,53
+Global CO2 Emissions,250,20450101,2045,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33242.4733,43966.4095,MtCO2,False,53
+Global CO2 Emissions,250,20460101,2046,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33136.2854,44072.5974,MtCO2,False,53
+Global CO2 Emissions,250,20470101,2047,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,33032.1207,44176.7621,MtCO2,False,53
+Global CO2 Emissions,250,20480101,2048,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,32929.8678,44279.015,MtCO2,False,53
+Global CO2 Emissions,250,20490101,2049,XGBoost (Lagged),BASELINE,Forecast (Illustrative),Projection,,38604.4414,32829.4251,44379.4578,MtCO2,False,53
+Global CO2 Emissions,250,20500101,2050,XGBoost (Lagged),BASELINE,Forecast (Illustrative),2050,,38604.4414,32730.6997,44478.1831,MtCO2,False,53
+Global CO2 Emissions,250,20260101,2026,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,39201.5504,,,MtCO2,True,53
+Global CO2 Emissions,250,20270101,2027,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,39404.451,,,MtCO2,True,53
+Global CO2 Emissions,250,20280101,2028,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,39601.7174,,,MtCO2,True,53
+Global CO2 Emissions,250,20290101,2029,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,39793.3498,,,MtCO2,True,53
+Global CO2 Emissions,250,20300101,2030,Linear Trend (Baseline),MODERATE,Scenario Projection,2030,,39979.3481,,,MtCO2,True,53
+Global CO2 Emissions,250,20310101,2031,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40159.7122,,,MtCO2,True,53
+Global CO2 Emissions,250,20320101,2032,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40334.4423,,,MtCO2,True,53
+Global CO2 Emissions,250,20330101,2033,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40503.5383,,,MtCO2,True,53
+Global CO2 Emissions,250,20340101,2034,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40667.0002,,,MtCO2,True,53
+Global CO2 Emissions,250,20350101,2035,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40824.828,,,MtCO2,True,53
+Global CO2 Emissions,250,20360101,2036,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,40977.0217,,,MtCO2,True,53
+Global CO2 Emissions,250,20370101,2037,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41123.5814,,,MtCO2,True,53
+Global CO2 Emissions,250,20380101,2038,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41264.5069,,,MtCO2,True,53
+Global CO2 Emissions,250,20390101,2039,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41399.7984,,,MtCO2,True,53
+Global CO2 Emissions,250,20400101,2040,Linear Trend (Baseline),MODERATE,Scenario Projection,2040,,41529.4557,,,MtCO2,True,53
+Global CO2 Emissions,250,20410101,2041,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41653.479,,,MtCO2,True,53
+Global CO2 Emissions,250,20420101,2042,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41771.8682,,,MtCO2,True,53
+Global CO2 Emissions,250,20430101,2043,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41884.6233,,,MtCO2,True,53
+Global CO2 Emissions,250,20440101,2044,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,41991.7442,,,MtCO2,True,53
+Global CO2 Emissions,250,20450101,2045,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,42093.2312,,,MtCO2,True,53
+Global CO2 Emissions,250,20460101,2046,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,42189.084,,,MtCO2,True,53
+Global CO2 Emissions,250,20470101,2047,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,42279.3027,,,MtCO2,True,53
+Global CO2 Emissions,250,20480101,2048,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,42363.8873,,,MtCO2,True,53
+Global CO2 Emissions,250,20490101,2049,Linear Trend (Baseline),MODERATE,Scenario Projection,Scenario,,42442.8379,,,MtCO2,True,53
+Global CO2 Emissions,250,20500101,2050,Linear Trend (Baseline),MODERATE,Scenario Projection,2050,,42516.1543,,,MtCO2,True,53
+Global CO2 Emissions,250,20260101,2026,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,39201.5504,,,MtCO2,True,53
+Global CO2 Emissions,250,20270101,2027,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,39074.0153,,,MtCO2,True,53
+Global CO2 Emissions,250,20280101,2028,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,38933.334,,,MtCO2,True,53
+Global CO2 Emissions,250,20290101,2029,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,38779.5065,,,MtCO2,True,53
+Global CO2 Emissions,250,20300101,2030,Linear Trend (Baseline),ACCELERATED,Scenario Projection,2030,,38612.5327,,,MtCO2,True,53
+Global CO2 Emissions,250,20310101,2031,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,38432.4128,,,MtCO2,True,53
+Global CO2 Emissions,250,20320101,2032,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,38239.1466,,,MtCO2,True,53
+Global CO2 Emissions,250,20330101,2033,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,38032.7342,,,MtCO2,True,53
+Global CO2 Emissions,250,20340101,2034,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,37813.1756,,,MtCO2,True,53
+Global CO2 Emissions,250,20350101,2035,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,37580.4708,,,MtCO2,True,53
+Global CO2 Emissions,250,20360101,2036,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,37334.6198,,,MtCO2,True,53
+Global CO2 Emissions,250,20370101,2037,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,37075.6226,,,MtCO2,True,53
+Global CO2 Emissions,250,20380101,2038,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,36803.4791,,,MtCO2,True,53
+Global CO2 Emissions,250,20390101,2039,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,36518.1895,,,MtCO2,True,53
+Global CO2 Emissions,250,20400101,2040,Linear Trend (Baseline),ACCELERATED,Scenario Projection,2040,,36219.7536,,,MtCO2,True,53
+Global CO2 Emissions,250,20410101,2041,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,35908.1715,,,MtCO2,True,53
+Global CO2 Emissions,250,20420101,2042,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,35583.4433,,,MtCO2,True,53
+Global CO2 Emissions,250,20430101,2043,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,35245.5688,,,MtCO2,True,53
+Global CO2 Emissions,250,20440101,2044,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,34894.548,,,MtCO2,True,53
+Global CO2 Emissions,250,20450101,2045,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,34530.3811,,,MtCO2,True,53
+Global CO2 Emissions,250,20460101,2046,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,34153.068,,,MtCO2,True,53
+Global CO2 Emissions,250,20470101,2047,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,33762.6086,,,MtCO2,True,53
+Global CO2 Emissions,250,20480101,2048,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,33359.0031,,,MtCO2,True,53
+Global CO2 Emissions,250,20490101,2049,Linear Trend (Baseline),ACCELERATED,Scenario Projection,Scenario,,32942.2513,,,MtCO2,True,53
+Global CO2 Emissions,250,20500101,2050,Linear Trend (Baseline),ACCELERATED,Scenario Projection,2050,,32512.3533,,,MtCO2,True,53
+Global CO2 Emissions,250,20260101,2026,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,39201.5504,,,MtCO2,True,53
+Global CO2 Emissions,250,20270101,2027,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,38743.5797,,,MtCO2,True,53
+Global CO2 Emissions,250,20280101,2028,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,38264.9506,,,MtCO2,True,53
+Global CO2 Emissions,250,20290101,2029,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,37765.6632,,,MtCO2,True,53
+Global CO2 Emissions,250,20300101,2030,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,2030,,37245.7174,,,MtCO2,True,53
+Global CO2 Emissions,250,20310101,2031,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,36705.1133,,,MtCO2,True,53
+Global CO2 Emissions,250,20320101,2032,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,36143.8509,,,MtCO2,True,53
+Global CO2 Emissions,250,20330101,2033,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,35561.9302,,,MtCO2,True,53
+Global CO2 Emissions,250,20340101,2034,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,34959.3511,,,MtCO2,True,53
+Global CO2 Emissions,250,20350101,2035,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,34336.1136,,,MtCO2,True,53
+Global CO2 Emissions,250,20360101,2036,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,33692.2179,,,MtCO2,True,53
+Global CO2 Emissions,250,20370101,2037,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,33027.6638,,,MtCO2,True,53
+Global CO2 Emissions,250,20380101,2038,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,32342.4514,,,MtCO2,True,53
+Global CO2 Emissions,250,20390101,2039,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,31636.5806,,,MtCO2,True,53
+Global CO2 Emissions,250,20400101,2040,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,2040,,30910.0515,,,MtCO2,True,53
+Global CO2 Emissions,250,20410101,2041,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,30162.8641,,,MtCO2,True,53
+Global CO2 Emissions,250,20420101,2042,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,29395.0183,,,MtCO2,True,53
+Global CO2 Emissions,250,20430101,2043,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,28606.5142,,,MtCO2,True,53
+Global CO2 Emissions,250,20440101,2044,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,27797.3518,,,MtCO2,True,53
+Global CO2 Emissions,250,20450101,2045,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,26967.5311,,,MtCO2,True,53
+Global CO2 Emissions,250,20460101,2046,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,26117.052,,,MtCO2,True,53
+Global CO2 Emissions,250,20470101,2047,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,25245.9146,,,MtCO2,True,53
+Global CO2 Emissions,250,20480101,2048,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,24354.1188,,,MtCO2,True,53
+Global CO2 Emissions,250,20490101,2049,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,Scenario,,23441.6647,,,MtCO2,True,53
+Global CO2 Emissions,250,20500101,2050,Linear Trend (Baseline),AGGRESSIVE,Scenario Projection,2050,,22508.5523,,,MtCO2,True,53
+Renewable Electricity Share,250,19900101,1990,Observed Actual,HISTORICAL,Historical,Historical,19.06,,,,% of electricity,False,53
+Renewable Electricity Share,250,19910101,1991,Observed Actual,HISTORICAL,Historical,Historical,19.107,,,,% of electricity,False,53
+Renewable Electricity Share,250,19920101,1992,Observed Actual,HISTORICAL,Historical,Historical,19.006,,,,% of electricity,False,53
+Renewable Electricity Share,250,19930101,1993,Observed Actual,HISTORICAL,Historical,Historical,19.707,,,,% of electricity,False,53
+Renewable Electricity Share,250,19940101,1994,Observed Actual,HISTORICAL,Historical,Historical,19.378,,,,% of electricity,False,53
+Renewable Electricity Share,250,19950101,1995,Observed Actual,HISTORICAL,Historical,Historical,19.72,,,,% of electricity,False,53
+Renewable Electricity Share,250,19960101,1996,Observed Actual,HISTORICAL,Historical,Historical,19.406,,,,% of electricity,False,53
+Renewable Electricity Share,250,19970101,1997,Observed Actual,HISTORICAL,Historical,Historical,19.362,,,,% of electricity,False,53
+Renewable Electricity Share,250,19980101,1998,Observed Actual,HISTORICAL,Historical,Historical,19.061,,,,% of electricity,False,53
+Renewable Electricity Share,250,19990101,1999,Observed Actual,HISTORICAL,Historical,Historical,18.754,,,,% of electricity,False,53
+Renewable Electricity Share,250,20000101,2000,Observed Actual,HISTORICAL,Historical,Historical,18.716,,,,% of electricity,False,53
+Renewable Electricity Share,250,20010101,2001,Observed Actual,HISTORICAL,Historical,Historical,18.044,,,,% of electricity,False,53
+Renewable Electricity Share,250,20020101,2002,Observed Actual,HISTORICAL,Historical,Historical,17.908,,,,% of electricity,False,53
+Renewable Electricity Share,250,20030101,2003,Observed Actual,HISTORICAL,Historical,Historical,17.442,,,,% of electricity,False,53
+Renewable Electricity Share,250,20040101,2004,Observed Actual,HISTORICAL,Historical,Historical,17.982,,,,% of electricity,False,53
+Renewable Electricity Share,250,20050101,2005,Observed Actual,HISTORICAL,Historical,Historical,18.096,,,,% of electricity,False,53
+Renewable Electricity Share,250,20060101,2006,Observed Actual,HISTORICAL,Historical,Historical,18.228,,,,% of electricity,False,53
+Renewable Electricity Share,250,20070101,2007,Observed Actual,HISTORICAL,Historical,Historical,17.974,,,,% of electricity,False,53
+Renewable Electricity Share,250,20080101,2008,Observed Actual,HISTORICAL,Historical,Historical,18.908,,,,% of electricity,False,53
+Renewable Electricity Share,250,20090101,2009,Observed Actual,HISTORICAL,Historical,Historical,19.467,,,,% of electricity,False,53
+Renewable Electricity Share,250,20100101,2010,Observed Actual,HISTORICAL,Historical,Historical,19.721,,,,% of electricity,False,53
+Renewable Electricity Share,250,20110101,2011,Observed Actual,HISTORICAL,Historical,Historical,20.016,,,,% of electricity,False,53
+Renewable Electricity Share,250,20120101,2012,Observed Actual,HISTORICAL,Historical,Historical,20.977,,,,% of electricity,False,53
+Renewable Electricity Share,250,20130101,2013,Observed Actual,HISTORICAL,Historical,Historical,21.712,,,,% of electricity,False,53
+Renewable Electricity Share,250,20140101,2014,Observed Actual,HISTORICAL,Historical,Historical,22.263,,,,% of electricity,False,53
+Renewable Electricity Share,250,20150101,2015,Observed Actual,HISTORICAL,Historical,Historical,22.967,,,,% of electricity,False,53
+Renewable Electricity Share,250,20160101,2016,Observed Actual,HISTORICAL,Historical,Historical,23.732,,,,% of electricity,False,53
+Renewable Electricity Share,250,20170101,2017,Observed Actual,HISTORICAL,Historical,Historical,24.466,,,,% of electricity,False,53
+Renewable Electricity Share,250,20180101,2018,Observed Actual,HISTORICAL,Historical,Historical,25.089,,,,% of electricity,False,53
+Renewable Electricity Share,250,20190101,2019,Observed Actual,HISTORICAL,Historical,Historical,26.071,,,,% of electricity,False,53
+Renewable Electricity Share,250,20200101,2020,Observed Actual,HISTORICAL,Historical,Historical,27.987,,,,% of electricity,False,53
+Renewable Electricity Share,250,20210101,2021,Observed Actual,HISTORICAL,Historical,Historical,28.102,,,,% of electricity,False,53
+Renewable Electricity Share,250,20220101,2022,Observed Actual,HISTORICAL,Historical,Historical,29.47,,,,% of electricity,False,53
+Renewable Electricity Share,250,20230101,2023,Observed Actual,HISTORICAL,Historical,Historical,30.323,,,,% of electricity,False,53
+Renewable Electricity Share,250,20240101,2024,Observed Actual,HISTORICAL,Historical,Historical,31.935,,,,% of electricity,False,53
+Renewable Electricity Share,250,20250101,2025,Observed Actual,HISTORICAL,Historical,Historical,33.76,,,,% of electricity,False,53
+Renewable Electricity Share,250,20200101,2020,Linear Trend (Baseline),VALIDATION,Validation,Test Split,27.987,22.9045,,,% of electricity,False,53
+Renewable Electricity Share,250,20210101,2021,Linear Trend (Baseline),VALIDATION,Validation,Test Split,28.102,23.0868,,,% of electricity,False,53
+Renewable Electricity Share,250,20220101,2022,Linear Trend (Baseline),VALIDATION,Validation,Test Split,29.47,23.2692,,,% of electricity,False,53
+Renewable Electricity Share,250,20230101,2023,Linear Trend (Baseline),VALIDATION,Validation,Test Split,30.323,23.4516,,,% of electricity,False,53
+Renewable Electricity Share,250,20240101,2024,Linear Trend (Baseline),VALIDATION,Validation,Test Split,31.935,23.6339,,,% of electricity,False,53
+Renewable Electricity Share,250,20250101,2025,Linear Trend (Baseline),VALIDATION,Validation,Test Split,33.76,23.8163,,,% of electricity,False,53
+Renewable Electricity Share,250,20200101,2020,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,27.987,26.7613,,,% of electricity,False,53
+Renewable Electricity Share,250,20210101,2021,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,28.102,27.5446,,,% of electricity,False,53
+Renewable Electricity Share,250,20220101,2022,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,29.47,28.324,,,% of electricity,False,53
+Renewable Electricity Share,250,20230101,2023,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,30.323,29.0995,,,% of electricity,False,53
+Renewable Electricity Share,250,20240101,2024,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,31.935,29.8712,,,% of electricity,False,53
+Renewable Electricity Share,250,20250101,2025,Holt Exponential Smoothing,VALIDATION,Validation,Test Split,33.76,30.6389,,,% of electricity,False,53
+Renewable Electricity Share,250,20200101,2020,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,27.987,26.7647,,,% of electricity,False,53
+Renewable Electricity Share,250,20210101,2021,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,28.102,27.4306,,,% of electricity,False,53
+Renewable Electricity Share,250,20220101,2022,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,29.47,28.0696,,,% of electricity,False,53
+Renewable Electricity Share,250,20230101,2023,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,30.323,28.683,,,% of electricity,False,53
+Renewable Electricity Share,250,20240101,2024,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,31.935,29.2716,,,% of electricity,False,53
+Renewable Electricity Share,250,20250101,2025,"ARIMA(1,1,1)",VALIDATION,Validation,Test Split,33.76,29.8366,,,% of electricity,False,53
+Renewable Electricity Share,250,20200101,2020,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,27.987,26.8024,,,% of electricity,True,53
+Renewable Electricity Share,250,20210101,2021,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,28.102,27.6087,,,% of electricity,True,53
+Renewable Electricity Share,250,20220101,2022,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,29.47,28.3881,,,% of electricity,True,53
+Renewable Electricity Share,250,20230101,2023,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,30.323,29.2657,,,% of electricity,True,53
+Renewable Electricity Share,250,20240101,2024,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,31.935,30.0415,,,% of electricity,True,53
+Renewable Electricity Share,250,20250101,2025,Ridge Regression (Lagged),VALIDATION,Validation,Test Split,33.76,30.8744,,,% of electricity,True,53
+Renewable Electricity Share,250,20260101,2026,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,28.1902,24.5407,31.8396,% of electricity,False,53
+Renewable Electricity Share,250,20270101,2027,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,28.5369,24.6969,32.3769,% of electricity,False,53
+Renewable Electricity Share,250,20280101,2028,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,28.8836,24.8621,32.9052,% of electricity,False,53
+Renewable Electricity Share,250,20290101,2029,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,29.2304,25.0352,33.4256,% of electricity,False,53
+Renewable Electricity Share,250,20300101,2030,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2030,,29.5771,25.2152,33.9391,% of electricity,False,53
+Renewable Electricity Share,250,20310101,2031,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,29.9239,25.4013,34.4464,% of electricity,False,53
+Renewable Electricity Share,250,20320101,2032,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,30.2706,25.5929,34.9483,% of electricity,False,53
+Renewable Electricity Share,250,20330101,2033,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,30.6173,25.7895,35.4451,% of electricity,False,53
+Renewable Electricity Share,250,20340101,2034,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,30.9641,25.9907,35.9375,% of electricity,False,53
+Renewable Electricity Share,250,20350101,2035,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,31.3108,26.196,36.4257,% of electricity,False,53
+Renewable Electricity Share,250,20360101,2036,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,31.6576,26.4051,36.91,% of electricity,False,53
+Renewable Electricity Share,250,20370101,2037,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,32.0043,26.6177,37.3909,% of electricity,False,53
+Renewable Electricity Share,250,20380101,2038,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,32.351,26.8336,37.8685,% of electricity,False,53
+Renewable Electricity Share,250,20390101,2039,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,32.6978,27.0525,38.3431,% of electricity,False,53
+Renewable Electricity Share,250,20400101,2040,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2040,,33.0445,27.2742,38.8148,% of electricity,False,53
+Renewable Electricity Share,250,20410101,2041,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,33.3913,27.4986,39.2839,% of electricity,False,53
+Renewable Electricity Share,250,20420101,2042,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,33.738,27.7255,39.7505,% of electricity,False,53
+Renewable Electricity Share,250,20430101,2043,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,34.0847,27.9547,40.2148,% of electricity,False,53
+Renewable Electricity Share,250,20440101,2044,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,34.4315,28.1861,40.6768,% of electricity,False,53
+Renewable Electricity Share,250,20450101,2045,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,34.7782,28.4196,41.1368,% of electricity,False,53
+Renewable Electricity Share,250,20460101,2046,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,35.125,28.6551,41.5948,% of electricity,False,53
+Renewable Electricity Share,250,20470101,2047,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,35.4717,28.8925,42.0509,% of electricity,False,53
+Renewable Electricity Share,250,20480101,2048,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,35.8184,29.1317,42.5052,% of electricity,False,53
+Renewable Electricity Share,250,20490101,2049,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),Projection,,36.1652,29.3726,42.9578,% of electricity,False,53
+Renewable Electricity Share,250,20500101,2050,Linear Trend (Baseline),BASELINE,Forecast (Illustrative),2050,,36.5119,29.6151,43.4088,% of electricity,False,53
+Renewable Electricity Share,250,20260101,2026,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,34.8984,33.1401,36.6568,% of electricity,False,53
+Renewable Electricity Share,250,20270101,2027,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,36.3796,34.4919,38.2673,% of electricity,False,53
+Renewable Electricity Share,250,20280101,2028,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,37.8534,35.8447,39.8622,% of electricity,False,53
+Renewable Electricity Share,250,20290101,2029,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,39.3198,37.197,41.4427,% of electricity,False,53
+Renewable Electricity Share,250,20300101,2030,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2030,,40.7789,38.5477,43.0101,% of electricity,False,53
+Renewable Electricity Share,250,20310101,2031,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,42.2307,39.8962,44.5652,% of electricity,False,53
+Renewable Electricity Share,250,20320101,2032,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,43.6753,41.2419,46.1087,% of electricity,False,53
+Renewable Electricity Share,250,20330101,2033,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,45.1126,42.5841,47.641,% of electricity,False,53
+Renewable Electricity Share,250,20340101,2034,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,46.5427,43.9227,49.1628,% of electricity,False,53
+Renewable Electricity Share,250,20350101,2035,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,47.9657,45.2571,50.6743,% of electricity,False,53
+Renewable Electricity Share,250,20360101,2036,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,49.3816,46.5873,52.1758,% of electricity,False,53
+Renewable Electricity Share,250,20370101,2037,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,50.7903,47.9129,53.6678,% of electricity,False,53
+Renewable Electricity Share,250,20380101,2038,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,52.1921,49.2338,55.1503,% of electricity,False,53
+Renewable Electricity Share,250,20390101,2039,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,53.5868,50.5499,56.6237,% of electricity,False,53
+Renewable Electricity Share,250,20400101,2040,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2040,,54.9746,51.861,58.0882,% of electricity,False,53
+Renewable Electricity Share,250,20410101,2041,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,56.3554,53.167,59.5438,% of electricity,False,53
+Renewable Electricity Share,250,20420101,2042,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,57.7293,54.4677,60.9908,% of electricity,False,53
+Renewable Electricity Share,250,20430101,2043,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,59.0963,55.7633,62.4294,% of electricity,False,53
+Renewable Electricity Share,250,20440101,2044,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,60.4566,57.0535,63.8596,% of electricity,False,53
+Renewable Electricity Share,250,20450101,2045,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,61.81,58.3383,65.2816,% of electricity,False,53
+Renewable Electricity Share,250,20460101,2046,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,63.1566,59.6176,66.6956,% of electricity,False,53
+Renewable Electricity Share,250,20470101,2047,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,64.4965,60.8915,68.1015,% of electricity,False,53
+Renewable Electricity Share,250,20480101,2048,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,65.8297,62.1599,69.4995,% of electricity,False,53
+Renewable Electricity Share,250,20490101,2049,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),Projection,,67.1563,63.4228,70.8898,% of electricity,False,53
+Renewable Electricity Share,250,20500101,2050,Holt Exponential Smoothing,BASELINE,Forecast (Illustrative),2050,,68.4762,64.68,72.2723,% of electricity,False,53
+Renewable Electricity Share,250,20260101,2026,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,35.0652,34.132,35.9985,% of electricity,False,53
+Renewable Electricity Share,250,20270101,2027,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,36.35,34.8157,37.8843,% of electricity,False,53
+Renewable Electricity Share,250,20280101,2028,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,37.6146,35.4702,39.759,% of electricity,False,53
+Renewable Electricity Share,250,20290101,2029,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,38.8594,36.0765,41.6423,% of electricity,False,53
+Renewable Electricity Share,250,20300101,2030,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2030,,40.0847,36.631,43.5383,% of electricity,False,53
+Renewable Electricity Share,250,20310101,2031,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,41.2907,37.1344,45.447,% of electricity,False,53
+Renewable Electricity Share,250,20320101,2032,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,42.4778,37.5883,47.3674,% of electricity,False,53
+Renewable Electricity Share,250,20330101,2033,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,43.6464,37.9947,49.298,% of electricity,False,53
+Renewable Electricity Share,250,20340101,2034,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,44.7966,38.3558,51.2374,% of electricity,False,53
+Renewable Electricity Share,250,20350101,2035,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,45.9287,38.6735,53.184,% of electricity,False,53
+Renewable Electricity Share,250,20360101,2036,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,47.0431,38.9497,55.1366,% of electricity,False,53
+Renewable Electricity Share,250,20370101,2037,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,48.1401,39.1862,57.0939,% of electricity,False,53
+Renewable Electricity Share,250,20380101,2038,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,49.2198,39.3847,59.0549,% of electricity,False,53
+Renewable Electricity Share,250,20390101,2039,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,50.2826,39.5468,61.0184,% of electricity,False,53
+Renewable Electricity Share,250,20400101,2040,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2040,,51.3287,39.6739,62.9835,% of electricity,False,53
+Renewable Electricity Share,250,20410101,2041,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,52.3585,39.7675,64.9495,% of electricity,False,53
+Renewable Electricity Share,250,20420101,2042,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,53.3721,39.8287,66.9154,% of electricity,False,53
+Renewable Electricity Share,250,20430101,2043,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,54.3697,39.8589,68.8806,% of electricity,False,53
+Renewable Electricity Share,250,20440101,2044,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,55.3518,39.8591,70.8445,% of electricity,False,53
+Renewable Electricity Share,250,20450101,2045,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,56.3184,39.8305,72.8064,% of electricity,False,53
+Renewable Electricity Share,250,20460101,2046,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,57.2699,39.7741,74.7657,% of electricity,False,53
+Renewable Electricity Share,250,20470101,2047,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,58.2065,39.691,76.722,% of electricity,False,53
+Renewable Electricity Share,250,20480101,2048,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,59.1284,39.5819,78.6748,% of electricity,False,53
+Renewable Electricity Share,250,20490101,2049,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),Projection,,60.0358,39.4479,80.6237,% of electricity,False,53
+Renewable Electricity Share,250,20500101,2050,"ARIMA(1,1,1)",BASELINE,Forecast (Illustrative),2050,,60.929,39.2897,82.5683,% of electricity,False,53
+Renewable Electricity Share,250,20260101,2026,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,35.1468,33.4996,36.794,% of electricity,True,53
+Renewable Electricity Share,250,20270101,2027,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,36.7239,34.9447,38.5031,% of electricity,True,53
+Renewable Electricity Share,250,20280101,2028,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,38.46,36.558,40.362,% of electricity,True,53
+Renewable Electricity Share,250,20290101,2029,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,40.2681,38.2507,42.2855,% of electricity,True,53
+Renewable Electricity Share,250,20300101,2030,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2030,,42.0923,39.9658,44.2188,% of electricity,True,53
+Renewable Electricity Share,250,20310101,2031,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,44.051,41.8207,46.2813,% of electricity,True,53
+Renewable Electricity Share,250,20320101,2032,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,46.0985,43.769,48.4279,% of electricity,True,53
+Renewable Electricity Share,250,20330101,2033,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,48.2382,45.8136,50.6628,% of electricity,True,53
+Renewable Electricity Share,250,20340101,2034,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,50.4652,47.9491,52.9813,% of electricity,True,53
+Renewable Electricity Share,250,20350101,2035,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,52.8011,50.1967,55.4055,% of electricity,True,53
+Renewable Electricity Share,250,20360101,2036,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,55.2339,52.5441,57.9237,% of electricity,True,53
+Renewable Electricity Share,250,20370101,2037,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,57.7707,54.9981,60.5433,% of electricity,True,53
+Renewable Electricity Share,250,20380101,2038,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,60.4115,57.5585,63.2645,% of electricity,True,53
+Renewable Electricity Share,250,20390101,2039,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,63.162,60.2308,66.0932,% of electricity,True,53
+Renewable Electricity Share,250,20400101,2040,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2040,,66.0213,63.014,69.0286,% of electricity,True,53
+Renewable Electricity Share,250,20410101,2041,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,68.9937,65.9121,72.0753,% of electricity,True,53
+Renewable Electricity Share,250,20420101,2042,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,72.0808,68.9266,75.2349,% of electricity,True,53
+Renewable Electricity Share,250,20430101,2043,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,75.2857,72.0607,78.5107,% of electricity,True,53
+Renewable Electricity Share,250,20440101,2044,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,78.6104,75.316,81.9047,% of electricity,True,53
+Renewable Electricity Share,250,20450101,2045,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,82.058,78.6957,85.4202,% of electricity,True,53
+Renewable Electricity Share,250,20460101,2046,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,85.6308,82.2019,89.0597,% of electricity,True,53
+Renewable Electricity Share,250,20470101,2047,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,89.3319,85.8377,92.8261,% of electricity,True,53
+Renewable Electricity Share,250,20480101,2048,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,93.1638,89.6055,96.7221,% of electricity,True,53
+Renewable Electricity Share,250,20490101,2049,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),Projection,,97.1295,93.5082,100.0,% of electricity,True,53
+Renewable Electricity Share,250,20500101,2050,Ridge Regression (Lagged),BASELINE,Forecast (Illustrative),2050,,100.0,96.3168,100.0,% of electricity,True,53
+Renewable Electricity Share,250,20260101,2026,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,35.1468,,,% of electricity,True,53
+Renewable Electricity Share,250,20270101,2027,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,37.1406,,,% of electricity,True,53
+Renewable Electricity Share,250,20280101,2028,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,39.2933,,,% of electricity,True,53
+Renewable Electricity Share,250,20290101,2029,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,41.5181,,,% of electricity,True,53
+Renewable Electricity Share,250,20300101,2030,Ridge Regression (Lagged),MODERATE,Scenario Projection,2030,,43.759,,,% of electricity,True,53
+Renewable Electricity Share,250,20310101,2031,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,46.1343,,,% of electricity,True,53
+Renewable Electricity Share,250,20320101,2032,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,48.5985,,,% of electricity,True,53
+Renewable Electricity Share,250,20330101,2033,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,51.1549,,,% of electricity,True,53
+Renewable Electricity Share,250,20340101,2034,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,53.7986,,,% of electricity,True,53
+Renewable Electricity Share,250,20350101,2035,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,56.5511,,,% of electricity,True,53
+Renewable Electricity Share,250,20360101,2036,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,59.4006,,,% of electricity,True,53
+Renewable Electricity Share,250,20370101,2037,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,62.354,,,% of electricity,True,53
+Renewable Electricity Share,250,20380101,2038,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,65.4115,,,% of electricity,True,53
+Renewable Electricity Share,250,20390101,2039,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,68.5787,,,% of electricity,True,53
+Renewable Electricity Share,250,20400101,2040,Ridge Regression (Lagged),MODERATE,Scenario Projection,2040,,71.8547,,,% of electricity,True,53
+Renewable Electricity Share,250,20410101,2041,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,75.2437,,,% of electricity,True,53
+Renewable Electricity Share,250,20420101,2042,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,78.7474,,,% of electricity,True,53
+Renewable Electricity Share,250,20430101,2043,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,82.369,,,% of electricity,True,53
+Renewable Electricity Share,250,20440101,2044,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,86.1104,,,% of electricity,True,53
+Renewable Electricity Share,250,20450101,2045,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,89.9746,,,% of electricity,True,53
+Renewable Electricity Share,250,20460101,2046,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,93.9641,,,% of electricity,True,53
+Renewable Electricity Share,250,20470101,2047,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,98.0819,,,% of electricity,True,53
+Renewable Electricity Share,250,20480101,2048,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20490101,2049,Ridge Regression (Lagged),MODERATE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20500101,2050,Ridge Regression (Lagged),MODERATE,Scenario Projection,2050,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20260101,2026,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,35.1468,,,% of electricity,True,53
+Renewable Electricity Share,250,20270101,2027,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,37.6406,,,% of electricity,True,53
+Renewable Electricity Share,250,20280101,2028,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,40.2933,,,% of electricity,True,53
+Renewable Electricity Share,250,20290101,2029,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,43.0181,,,% of electricity,True,53
+Renewable Electricity Share,250,20300101,2030,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,2030,,45.759,,,% of electricity,True,53
+Renewable Electricity Share,250,20310101,2031,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,48.6343,,,% of electricity,True,53
+Renewable Electricity Share,250,20320101,2032,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,51.5985,,,% of electricity,True,53
+Renewable Electricity Share,250,20330101,2033,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,54.6549,,,% of electricity,True,53
+Renewable Electricity Share,250,20340101,2034,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,57.7986,,,% of electricity,True,53
+Renewable Electricity Share,250,20350101,2035,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,61.0511,,,% of electricity,True,53
+Renewable Electricity Share,250,20360101,2036,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,64.4006,,,% of electricity,True,53
+Renewable Electricity Share,250,20370101,2037,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,67.854,,,% of electricity,True,53
+Renewable Electricity Share,250,20380101,2038,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,71.4115,,,% of electricity,True,53
+Renewable Electricity Share,250,20390101,2039,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,75.0787,,,% of electricity,True,53
+Renewable Electricity Share,250,20400101,2040,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,2040,,78.8547,,,% of electricity,True,53
+Renewable Electricity Share,250,20410101,2041,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,82.7437,,,% of electricity,True,53
+Renewable Electricity Share,250,20420101,2042,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,86.7474,,,% of electricity,True,53
+Renewable Electricity Share,250,20430101,2043,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,90.869,,,% of electricity,True,53
+Renewable Electricity Share,250,20440101,2044,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,95.1104,,,% of electricity,True,53
+Renewable Electricity Share,250,20450101,2045,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,99.4746,,,% of electricity,True,53
+Renewable Electricity Share,250,20460101,2046,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20470101,2047,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20480101,2048,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20490101,2049,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20500101,2050,Ridge Regression (Lagged),ACCELERATED,Scenario Projection,2050,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20260101,2026,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,35.1468,,,% of electricity,True,53
+Renewable Electricity Share,250,20270101,2027,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,38.1822,,,% of electricity,True,53
+Renewable Electricity Share,250,20280101,2028,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,41.3766,,,% of electricity,True,53
+Renewable Electricity Share,250,20290101,2029,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,44.6431,,,% of electricity,True,53
+Renewable Electricity Share,250,20300101,2030,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,2030,,47.9256,,,% of electricity,True,53
+Renewable Electricity Share,250,20310101,2031,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,51.3426,,,% of electricity,True,53
+Renewable Electricity Share,250,20320101,2032,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,54.8485,,,% of electricity,True,53
+Renewable Electricity Share,250,20330101,2033,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,58.4465,,,% of electricity,True,53
+Renewable Electricity Share,250,20340101,2034,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,62.1319,,,% of electricity,True,53
+Renewable Electricity Share,250,20350101,2035,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,65.9261,,,% of electricity,True,53
+Renewable Electricity Share,250,20360101,2036,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,69.8172,,,% of electricity,True,53
+Renewable Electricity Share,250,20370101,2037,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,73.8124,,,% of electricity,True,53
+Renewable Electricity Share,250,20380101,2038,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,77.9115,,,% of electricity,True,53
+Renewable Electricity Share,250,20390101,2039,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,82.1203,,,% of electricity,True,53
+Renewable Electricity Share,250,20400101,2040,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,2040,,86.438,,,% of electricity,True,53
+Renewable Electricity Share,250,20410101,2041,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,90.8687,,,% of electricity,True,53
+Renewable Electricity Share,250,20420101,2042,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,95.4141,,,% of electricity,True,53
+Renewable Electricity Share,250,20430101,2043,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20440101,2044,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20450101,2045,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20460101,2046,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20470101,2047,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20480101,2048,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20490101,2049,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,Scenario,,100.0,,,% of electricity,True,53
+Renewable Electricity Share,250,20500101,2050,Ridge Regression (Lagged),AGGRESSIVE,Scenario Projection,2050,,100.0,,,% of electricity,True,53

@@ -1,0 +1,113 @@
+table FactForestCoverage
+	lineageTag: f906e7ce-f49d-5c2b-9f7f-fcc46d3d0e1a
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 706422b8-d483-5bb2-8a19-e88295610f62
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d62a9eef-5ab5-5c62-aea0-57e4bc09bf27
+		summarizeBy: none
+		sourceColumn: Year
+
+	column ForestShareLandPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 2e482d54-d5f6-5fb1-bdab-c4c8b9b23fb8
+		summarizeBy: none
+		sourceColumn: ForestShareLandPct
+
+	column ForestAreaKm2
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c1ba281c-dba9-553e-9c6c-6dbf157d323e
+		summarizeBy: none
+		sourceColumn: ForestAreaKm2
+
+	column AgriShareLandPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 11c8f1f7-7165-55f5-ba1e-8ad1133cb232
+		summarizeBy: none
+		sourceColumn: AgriShareLandPct
+
+	column AnnualDeforestationHa
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 797aa269-9d3e-5d6f-8ca6-6bacc8a9e02b
+		summarizeBy: none
+		sourceColumn: AnnualDeforestationHa
+
+	column AnnualNetForestChangeHa
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f857517a-3a87-52fa-ac88-1c2d5e1c63a1
+		summarizeBy: none
+		sourceColumn: AnnualNetForestChangeHa
+
+	column ThreatenedMammals
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1aec90cd-8f11-5de5-a220-f75932658811
+		summarizeBy: none
+		sourceColumn: ThreatenedMammals
+
+	column ThreatenedBirds
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 37f323de-ac45-547e-802a-40c989fb0f5c
+		summarizeBy: none
+		sourceColumn: ThreatenedBirds
+
+	column ThreatenedFish
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7760d8f0-c884-56b0-959c-bb0962538bd6
+		summarizeBy: none
+		sourceColumn: ThreatenedFish
+
+	column ThreatenedPlants
+		dataType: double
+		formatString: #,0.00
+		lineageTag: beaa864d-7448-575c-b023-ba8314a5c185
+		summarizeBy: none
+		sourceColumn: ThreatenedPlants
+
+	column ThreatenedTotal
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cc8c17f8-67f5-5101-9869-1a9108022e12
+		summarizeBy: none
+		sourceColumn: ThreatenedTotal
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 16b1f1ef-3504-5686-a948-515989aa7c52
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fd0ee004-9df2-5497-b7f6-a14839a0d29e
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactForestCoverage = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactForestCoverage.csv"), [Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"Year", Int64.Type}, {"ForestShareLandPct", type number}, {"ForestAreaKm2", type number}, {"AgriShareLandPct", type number}, {"AnnualDeforestationHa", type number}, {"AnnualNetForestChangeHa", type number}, {"ThreatenedMammals", type number}, {"ThreatenedBirds", type number}, {"ThreatenedFish", type number}, {"ThreatenedPlants", type number}, {"ThreatenedTotal", type number}, {"DateKey", Int64.Type}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

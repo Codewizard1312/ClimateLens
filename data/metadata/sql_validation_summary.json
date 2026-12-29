@@ -1,0 +1,214 @@
+{
+  "tables": {
+    "DimClimateIndicator": 11,
+    "DimContinent": 6,
+    "DimCountry": 253,
+    "DimDataSource": 45,
+    "DimDate": 62457,
+    "DimDisasterType": 11,
+    "DimEmissionSector": 11,
+    "DimEnergySource": 9,
+    "DimPollutant": 7,
+    "DimRegion": 19,
+    "DimScenario": 4,
+    "FactAirQuality": 52122,
+    "FactAtmosphericCO2": 825,
+    "FactClimateForecast": 777,
+    "FactDisasters": 15857,
+    "FactEmissions": 14930,
+    "FactEmissionsSector": 123436,
+    "FactEnergy": 54428,
+    "FactEnergySummary": 7723,
+    "FactEnvironmentalRisk": 6050,
+    "FactForestCoverage": 8586,
+    "FactPrecipitation": 10448,
+    "FactSustainability": 6000,
+    "FactTemperature": 85044,
+    "FactWaterResources": 11915
+  },
+  "total_rows": 460974,
+  "checks": [
+    {
+      "check_name": "Orphan CountryKey in FactTemperature",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan CountryKey in FactEmissions",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan CountryKey in FactEnergy",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan EnergySourceKey in FactEnergy",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan SectorKey in FactEmissionsSector",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan PollutantKey in FactAirQuality",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan DisasterTypeKey in FactDisasters",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Orphan DateKey in FactEmissions",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Duplicate (CountryKey,Year) in FactEmissions",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Duplicate (CountryKey,Year) in FactEnvironmentalRisk",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Risk score out of [0,100]",
+      "issue_count": 0
+    }
+  ],
+  "all_passed": true,
+  "snapshot": [
+    {
+      "Year": 1960,
+      "GlobalTempAnomalyC": -0.024999999999999998,
+      "CO2_ppm": 316.90833333333336,
+      "GlobalCO2_Mt": 9384.926,
+      "GlobalGHG_MtCO2e": 22832.379,
+      "GlobalRenewableElecPct": NaN,
+      "GlobalDisasterEvents": 40.0
+    },
+    {
+      "Year": 1980,
+      "GlobalTempAnomalyC": 0.2558333333333333,
+      "CO2_ppm": 338.7625,
+      "GlobalCO2_Mt": 19228.922,
+      "GlobalGHG_MtCO2e": 33850.023,
+      "GlobalRenewableElecPct": NaN,
+      "GlobalDisasterEvents": 122.0
+    },
+    {
+      "Year": 2000,
+      "GlobalTempAnomalyC": 0.39333333333333337,
+      "CO2_ppm": 369.7075,
+      "GlobalCO2_Mt": 25507.824,
+      "GlobalGHG_MtCO2e": 40795.379,
+      "GlobalRenewableElecPct": 18.716,
+      "GlobalDisasterEvents": 405.0
+    },
+    {
+      "Year": 2020,
+      "GlobalTempAnomalyC": 1.005,
+      "CO2_ppm": 414.2133333333333,
+      "GlobalCO2_Mt": 35095.285,
+      "GlobalGHG_MtCO2e": 50601.266,
+      "GlobalRenewableElecPct": 27.987,
+      "GlobalDisasterEvents": 414.0
+    },
+    {
+      "Year": 2023,
+      "GlobalTempAnomalyC": 1.1675,
+      "CO2_ppm": 421.0799999999999,
+      "GlobalCO2_Mt": 38138.914,
+      "GlobalGHG_MtCO2e": 54092.184,
+      "GlobalRenewableElecPct": 30.323,
+      "GlobalDisasterEvents": 451.0
+    },
+    {
+      "Year": 2024,
+      "GlobalTempAnomalyC": 1.2816666666666667,
+      "CO2_ppm": 424.6041666666667,
+      "GlobalCO2_Mt": 38647.414,
+      "GlobalGHG_MtCO2e": 54433.398,
+      "GlobalRenewableElecPct": 31.935,
+      "GlobalDisasterEvents": 447.0
+    },
+    {
+      "Year": 2025,
+      "GlobalTempAnomalyC": 1.1833333333333333,
+      "CO2_ppm": 427.34916666666663,
+      "GlobalCO2_Mt": 38995.105,
+      "GlobalGHG_MtCO2e": NaN,
+      "GlobalRenewableElecPct": 33.76,
+      "GlobalDisasterEvents": 407.0
+    }
+  ],
+  "top10_risk": [
+    {
+      "ISO3": "BHR",
+      "CountryName": "Bahrain",
+      "Year": 2024,
+      "CompositeRiskScore": 86.78,
+      "RiskCategory": "Critical"
+    },
+    {
+      "ISO3": "QAT",
+      "CountryName": "Qatar",
+      "Year": 2024,
+      "CompositeRiskScore": 85.8,
+      "RiskCategory": "Critical"
+    },
+    {
+      "ISO3": "KWT",
+      "CountryName": "Kuwait",
+      "Year": 2024,
+      "CompositeRiskScore": 85.08,
+      "RiskCategory": "Critical"
+    },
+    {
+      "ISO3": "SAU",
+      "CountryName": "Saudi Arabia",
+      "Year": 2024,
+      "CompositeRiskScore": 83.66,
+      "RiskCategory": "Critical"
+    },
+    {
+      "ISO3": "TTO",
+      "CountryName": "Trinidad and Tobago",
+      "Year": 2024,
+      "CompositeRiskScore": 82.37,
+      "RiskCategory": "Critical"
+    },
+    {
+      "ISO3": "BRN",
+      "CountryName": "Brunei",
+      "Year": 2024,
+      "CompositeRiskScore": 78.42,
+      "RiskCategory": "High"
+    },
+    {
+      "ISO3": "MNG",
+      "CountryName": "Mongolia",
+      "Year": 2024,
+      "CompositeRiskScore": 76.26,
+      "RiskCategory": "High"
+    },
+    {
+      "ISO3": "ARE",
+      "CountryName": "United Arab Emirates",
+      "Year": 2024,
+      "CompositeRiskScore": 75.18,
+      "RiskCategory": "High"
+    },
+    {
+      "ISO3": "LBY",
+      "CountryName": "Libya",
+      "Year": 2024,
+      "CompositeRiskScore": 74.25,
+      "RiskCategory": "High"
+    },
+    {
+      "ISO3": "IRN",
+      "CountryName": "Iran",
+      "Year": 2024,
+      "CompositeRiskScore": 73.65,
+      "RiskCategory": "High"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+table ParamRenewableIncrease
+	lineageTag: bc47bad9-5152-5c75-9fc4-b807e6348d45
+
+	column Renewable Increase Pts
+		dataType: double
+		formatString: +0" pp";-0" pp";0" pp"
+		lineageTag: 9c4cbe21-0040-5362-99f3-19c27192f49c
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Renewable Increase Pts Value' = SELECTEDVALUE(ParamRenewableIncrease[Renewable Increase Pts], 10)
+		formatString: +0" pp";-0" pp";0" pp"
+		lineageTag: de18cf63-4b96-515e-bf95-caeb1b33977b
+
+	partition ParamRenewableIncrease = calculated
+		mode: import
+		source = GENERATESERIES(0, 40, 5)

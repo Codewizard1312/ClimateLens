@@ -1,0 +1,10 @@
+EnergySourceKey,EnergySourceName,SourceCategory,IsRenewable,SortOrder,ColorHex
+1,Solar,Renewable,True,1,#F59E0B
+2,Wind,Renewable,True,2,#38BDF8
+3,Hydro,Renewable,True,3,#14B8A6
+4,Bioenergy,Renewable,True,4,#22C55E
+5,Other Renewables,Renewable,True,5,#10B981
+6,Nuclear,Low-Carbon Non-Renewable,False,6,#8B5CF6
+7,Gas,Fossil,False,7,#FB923C
+8,Oil,Fossil,False,8,#F97316
+9,Coal,Fossil,False,9,#EF4444

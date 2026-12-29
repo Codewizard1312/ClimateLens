@@ -1,0 +1,176 @@
+table FactEmissions
+	lineageTag: 1810494a-1ab1-55ba-b765-5e5ff4786b12
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 630f5dc8-309b-5dd3-8388-966878ead315
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dee1dee0-b678-5d0e-9fa3-3e14ef14e3c5
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 72fb1a0e-2a1b-53ef-bc55-a40f5a7dee1c
+		summarizeBy: none
+		sourceColumn: Year
+
+	column CO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b812ed24-757a-5ed9-a69b-6671da8b460c
+		summarizeBy: none
+		sourceColumn: CO2_Mt
+
+	column CO2_PerCapita_t
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8a98e7b8-60e3-5120-8c91-d233f9750318
+		summarizeBy: none
+		sourceColumn: CO2_PerCapita_t
+
+	column CO2_PerGDP_kg
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 00efd7aa-9958-5339-96cb-29d133424691
+		summarizeBy: none
+		sourceColumn: CO2_PerGDP_kg
+
+	column CO2_PerEnergy
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ed10380e-2bf3-5bc3-a036-4ac775ec059c
+		summarizeBy: none
+		sourceColumn: CO2_PerEnergy
+
+	column CumulativeCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f847c20b-aebf-56fa-a718-8b2fda41329b
+		summarizeBy: none
+		sourceColumn: CumulativeCO2_Mt
+
+	column ConsumptionCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 21c2070d-6cae-58f1-b187-45f9d121e1c5
+		summarizeBy: none
+		sourceColumn: ConsumptionCO2_Mt
+
+	column TotalGHG_MtCO2e
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 43f1f49b-6f24-5c75-b0ea-3e41cda87afd
+		summarizeBy: none
+		sourceColumn: TotalGHG_MtCO2e
+
+	column Methane_MtCO2e
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e4986c53-aed2-545d-a9c1-ad7cac4b6b07
+		summarizeBy: none
+		sourceColumn: Methane_MtCO2e
+
+	column NitrousOxide_MtCO2e
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f83fe7c9-16e2-5c26-9805-62f6b0f5de00
+		summarizeBy: none
+		sourceColumn: NitrousOxide_MtCO2e
+
+	column CoalCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c2df6d5-1ac4-5c55-8f68-15dce41923db
+		summarizeBy: none
+		sourceColumn: CoalCO2_Mt
+
+	column OilCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d91a3039-ccc8-5f1a-b892-312e19659bce
+		summarizeBy: none
+		sourceColumn: OilCO2_Mt
+
+	column GasCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 792b58d4-3ee1-5930-bede-6d7d468b379a
+		summarizeBy: none
+		sourceColumn: GasCO2_Mt
+
+	column CementCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4a9d2fa9-5cb1-54a7-93c9-00af8db15319
+		summarizeBy: none
+		sourceColumn: CementCO2_Mt
+
+	column FlaringCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c6ea4bf-ad19-5f01-aeef-8ee41b1ef346
+		summarizeBy: none
+		sourceColumn: FlaringCO2_Mt
+
+	column LandUseCO2_Mt
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 83fa8ae0-667c-5799-a0d0-37600e866e77
+		summarizeBy: none
+		sourceColumn: LandUseCO2_Mt
+
+	column ShareGlobalCO2_Pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: eeb19fc7-0f82-593c-9fb6-d462b60688d5
+		summarizeBy: none
+		sourceColumn: ShareGlobalCO2_Pct
+
+	column CO2_GrowthPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 757544c9-fa15-5f2b-b8d7-7cdbaaab7035
+		summarizeBy: none
+		sourceColumn: CO2_GrowthPct
+
+	column Population
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 00d70317-cb35-5191-b543-b5c8b6ffeefb
+		summarizeBy: none
+		sourceColumn: Population
+
+	column GDP_USD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a8b873df-ae93-5fca-ab22-8afef94a1198
+		summarizeBy: none
+		sourceColumn: GDP_USD
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 47c5a524-9431-58c5-a8c0-5ea88d3f741d
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactEmissions = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactEmissions.csv"), [Delimiter=",", Columns=23, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"CO2_Mt", type number}, {"CO2_PerCapita_t", type number}, {"CO2_PerGDP_kg", type number}, {"CO2_PerEnergy", type number}, {"CumulativeCO2_Mt", type number}, {"ConsumptionCO2_Mt", type number}, {"TotalGHG_MtCO2e", type number}, {"Methane_MtCO2e", type number}, {"NitrousOxide_MtCO2e", type number}, {"CoalCO2_Mt", type number}, {"OilCO2_Mt", type number}, {"GasCO2_Mt", type number}, {"CementCO2_Mt", type number}, {"FlaringCO2_Mt", type number}, {"LandUseCO2_Mt", type number}, {"ShareGlobalCO2_Pct", type number}, {"CO2_GrowthPct", type number}, {"Population", type number}, {"GDP_USD", type number}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

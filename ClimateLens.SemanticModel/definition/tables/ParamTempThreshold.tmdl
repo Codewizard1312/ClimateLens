@@ -1,0 +1,17 @@
+table ParamTempThreshold
+	lineageTag: 554fbee7-2da8-563b-ad9b-2e15b5f83717
+
+	column Temp Threshold C
+		dataType: double
+		formatString: 0
+		lineageTag: 91765bfa-7c02-5b02-84ad-88b82bf435f2
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Temp Threshold C Value' = SELECTEDVALUE(ParamTempThreshold[Temp Threshold C], 12)
+		formatString: 0
+		lineageTag: e9aa15f5-91ea-5264-b5ca-25179b64ea07
+
+	partition ParamTempThreshold = calculated
+		mode: import
+		source = GENERATESERIES(0, 30, 1)

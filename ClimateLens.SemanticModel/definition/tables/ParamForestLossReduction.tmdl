@@ -1,0 +1,17 @@
+table ParamForestLossReduction
+	lineageTag: 185ef45d-976a-5aec-9408-6b8d1a8bf89f
+
+	column Forest Loss Reduction Pct
+		dataType: double
+		formatString: 0"%"
+		lineageTag: 6d5780e4-18b1-5152-a330-500fcdbe27c5
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Forest Loss Reduction Pct Value' = SELECTEDVALUE(ParamForestLossReduction[Forest Loss Reduction Pct], 15)
+		formatString: 0"%"
+		lineageTag: fba19a2b-73a0-575a-8309-aef40866d203
+
+	partition ParamForestLossReduction = calculated
+		mode: import
+		source = GENERATESERIES(0, 50, 5)

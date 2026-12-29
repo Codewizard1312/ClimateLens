@@ -1,0 +1,56 @@
+table DimPollutant
+	lineageTag: f9c9c956-a47f-59af-b7aa-169b47e34a5b
+
+	column PollutantKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 984d6fe4-8341-5247-9464-3744da6a7c48
+		summarizeBy: none
+		sourceColumn: PollutantKey
+
+	column PollutantCode
+		dataType: string
+		lineageTag: 79907e15-c8fd-5ff6-9680-84e403653286
+		summarizeBy: none
+		sourceColumn: PollutantCode
+
+	column PollutantName
+		dataType: string
+		lineageTag: 301a306d-6243-5c66-a42f-4af138590fc7
+		summarizeBy: none
+		sourceColumn: PollutantName
+
+	column Category
+		dataType: string
+		lineageTag: 657aac0c-9acb-526c-af51-ed6ff1650b90
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Units
+		dataType: string
+		lineageTag: c91b8235-55bf-5059-96c7-2cdb1ce94489
+		summarizeBy: none
+		sourceColumn: Units
+
+	column WHOGuideline
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b3f80069-7d6d-5e45-9d04-7d4601dcab5c
+		summarizeBy: none
+		sourceColumn: WHOGuideline
+
+	column Description
+		dataType: string
+		lineageTag: 323df90a-7ff7-579e-81c8-0d32ccedfe82
+		summarizeBy: none
+		sourceColumn: Description
+
+	partition DimPollutant = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimPollutant.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"PollutantKey", Int64.Type}, {"PollutantCode", type text}, {"PollutantName", type text}, {"Category", type text}, {"Units", type text}, {"WHOGuideline", type number}, {"Description", type text}})
+				in
+					#"Changed Type"

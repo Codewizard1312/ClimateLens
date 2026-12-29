@@ -1,0 +1,91 @@
+table FactPrecipitation
+	lineageTag: ff0019f3-d702-5cad-ae9e-d0d0150b9182
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6533a213-229c-510c-b694-371f1ba4787f
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 08e2f0b6-f749-5a77-bce0-fc07aec27be5
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: a182bee2-cbeb-53fc-98c8-55a3c22bc3ee
+		summarizeBy: none
+		sourceColumn: Year
+
+	column PrecipitationMm
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 34427130-c613-54ba-83cd-af4ab16034e3
+		summarizeBy: none
+		sourceColumn: PrecipitationMm
+
+	column BaselineMm
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 61a044fa-dc7a-58a8-800e-314c74ab4175
+		summarizeBy: none
+		sourceColumn: BaselineMm
+
+	column AnomalyMm
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 9573d07e-fb1d-5cda-b033-f547534dffd9
+		summarizeBy: none
+		sourceColumn: AnomalyMm
+
+	column AnomalyPct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 6bc5d468-a988-5388-b7d2-bf3fa7d83e7f
+		summarizeBy: none
+		sourceColumn: AnomalyPct
+
+	column RainfallZone
+		dataType: string
+		lineageTag: 034bcfbd-d5dc-58df-9122-7be41137a918
+		summarizeBy: none
+		sourceColumn: RainfallZone
+
+	column DroughtRiskProxy
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 211ee103-6e4c-5636-a7f7-cc7e8e411d7d
+		summarizeBy: none
+		sourceColumn: DroughtRiskProxy
+
+	column IsTimeVarying
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 015fbbec-27c0-56f2-847f-69c1570b803e
+		summarizeBy: none
+		sourceColumn: IsTimeVarying
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 04c5947a-04ba-53d1-af9a-8dd0802ee281
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactPrecipitation = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactPrecipitation.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"PrecipitationMm", type number}, {"BaselineMm", type number}, {"AnomalyMm", type number}, {"AnomalyPct", type number}, {"RainfallZone", type text}, {"DroughtRiskProxy", type number}, {"IsTimeVarying", type logical}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

@@ -1,0 +1,17 @@
+table ParamCarbonReduction
+	lineageTag: af4e9cd7-a3db-5811-957f-10a664601c89
+
+	column Carbon Reduction Pct
+		dataType: double
+		formatString: 0"%"
+		lineageTag: 61e28f15-aeda-5cf1-be5b-68a5e9a7db9a
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Carbon Reduction Pct Value' = SELECTEDVALUE(ParamCarbonReduction[Carbon Reduction Pct], 15)
+		formatString: 0"%"
+		lineageTag: 56bd96ec-218a-5063-8f07-80e7773533c8
+
+	partition ParamCarbonReduction = calculated
+		mode: import
+		source = GENERATESERIES(0, 50, 5)

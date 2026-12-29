@@ -1,0 +1,116 @@
+table DimDate
+	dataCategory: Time
+	lineageTag: bd9840a8-5cf1-5c13-b56b-e1b35b3cc473
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 5801c253-340c-5a0a-adb7-36b9ce2972f5
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: ed6fc0f7-d483-527d-a1d8-c01acc58726e
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f3bac819-f71a-5848-a7dd-77a213c3f3bb
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f7d8481-6794-529c-ac03-313de075660a
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column QuarterLabel
+		dataType: string
+		lineageTag: d98618f5-5222-5b40-8523-1e780c8cecea
+		summarizeBy: none
+		sourceColumn: QuarterLabel
+
+	column Month
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c2c242b-70af-543e-8e06-e43ab18c78bb
+		summarizeBy: none
+		sourceColumn: Month
+
+	column MonthName
+		dataType: string
+		sortByColumn: Month
+		lineageTag: d89588af-96ed-5fe2-81a3-a6d00f671d05
+		summarizeBy: none
+		sourceColumn: MonthName
+
+	column MonthShort
+		dataType: string
+		sortByColumn: Month
+		lineageTag: 3599942b-afdb-5107-bdbf-c645a74f6c97
+		summarizeBy: none
+		sourceColumn: MonthShort
+
+	column YearMonth
+		dataType: string
+		lineageTag: a6f60f34-dec9-56d4-a341-868c9d63fd71
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column DayOfYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f8653cf-853e-5212-9a1f-c1f8ecffa2d8
+		summarizeBy: none
+		sourceColumn: DayOfYear
+
+	column Decade
+		dataType: int64
+		formatString: 0
+		lineageTag: 41554a4e-ab19-50e4-b9ac-109039aeab9b
+		summarizeBy: none
+		sourceColumn: Decade
+
+	column DecadeLabel
+		dataType: string
+		sortByColumn: Decade
+		lineageTag: c6a17094-d889-503c-9965-d8aeade4bff4
+		summarizeBy: none
+		sourceColumn: DecadeLabel
+
+	column SeasonNH
+		dataType: string
+		lineageTag: 368a7d24-e61e-5f9a-afc2-e5177139e4bc
+		summarizeBy: none
+		sourceColumn: SeasonNH
+
+	column IsYearStart
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bfb8b533-49d5-5aeb-937a-7ce780c98f50
+		summarizeBy: none
+		sourceColumn: IsYearStart
+
+	column IsHistorical
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1f6f4048-32e7-5dc9-afd5-562cdc5018fc
+		summarizeBy: none
+		sourceColumn: IsHistorical
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimDate.csv"), [Delimiter=",", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"DateKey", Int64.Type}, {"Date", type date}, {"Year", Int64.Type}, {"Quarter", Int64.Type}, {"QuarterLabel", type text}, {"Month", Int64.Type}, {"MonthName", type text}, {"MonthShort", type text}, {"YearMonth", type text}, {"DayOfYear", Int64.Type}, {"Decade", Int64.Type}, {"DecadeLabel", type text}, {"SeasonNH", type text}, {"IsYearStart", type logical}, {"IsHistorical", type logical}})
+				in
+					#"Changed Type"

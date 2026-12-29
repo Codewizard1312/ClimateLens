@@ -1,0 +1,17 @@
+table ParamWaterReduction
+	lineageTag: 43fb1fcd-8709-54f4-aa1d-ae823cb8e5ff
+
+	column Water Reduction Pct
+		dataType: double
+		formatString: 0"%"
+		lineageTag: bf872e3b-f326-50ba-bc12-d6afdbd28128
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	measure 'Water Reduction Pct Value' = SELECTEDVALUE(ParamWaterReduction[Water Reduction Pct], 10)
+		formatString: 0"%"
+		lineageTag: ae1b8675-9475-5744-9d71-c48e12fe9834
+
+	partition ParamWaterReduction = calculated
+		mode: import
+		source = GENERATESERIES(0, 30, 5)

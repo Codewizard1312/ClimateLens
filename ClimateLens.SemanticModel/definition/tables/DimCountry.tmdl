@@ -1,0 +1,134 @@
+table DimCountry
+	lineageTag: d7ab7df9-5e4f-5e14-af69-b6275057ad15
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		lineageTag: 623c04e2-34a3-534f-b78c-afae6b16729a
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column ISO3
+		dataType: string
+		dataCategory: Country
+		lineageTag: c35d55a9-2dad-5e2c-aea1-1cc6f3257796
+		summarizeBy: none
+		sourceColumn: ISO3
+
+	column ISO2
+		dataType: string
+		lineageTag: 9e3de783-7110-588d-9251-21dbd094afdc
+		summarizeBy: none
+		sourceColumn: ISO2
+
+	column ISONumeric
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0f4cfc19-17d9-5633-979a-cd9240c47e0a
+		summarizeBy: none
+		sourceColumn: ISONumeric
+
+	column CountryName
+		dataType: string
+		dataCategory: Country
+		lineageTag: f5d64ed4-9c6d-5380-868c-882181d03514
+		summarizeBy: none
+		sourceColumn: CountryName
+
+	column OfficialName
+		dataType: string
+		lineageTag: 26363292-acd5-5c8f-9ed8-ff3ae0ae09c4
+		summarizeBy: none
+		sourceColumn: OfficialName
+
+	column EntityType
+		dataType: string
+		lineageTag: aba0e18e-b603-56d6-a925-7f479baff000
+		summarizeBy: none
+		sourceColumn: EntityType
+
+	column RegionKey
+		dataType: int64
+		formatString: 0
+		lineageTag: e4847e38-366d-5c25-98ef-1d1046beae72
+		summarizeBy: none
+		sourceColumn: RegionKey
+
+	column RegionName
+		dataType: string
+		lineageTag: b696c7c1-4c3d-5ba3-ad5d-1abee8d23475
+		summarizeBy: none
+		sourceColumn: RegionName
+
+	column SubRegionName
+		dataType: string
+		lineageTag: eb8e37a5-f784-5fbe-82fc-8fa9dc62c1f8
+		summarizeBy: none
+		sourceColumn: SubRegionName
+
+	column ContinentKey
+		dataType: int64
+		formatString: 0
+		lineageTag: c03c7169-20e2-5727-a2fa-8958ccbf6581
+		summarizeBy: none
+		sourceColumn: ContinentKey
+
+	column ContinentName
+		dataType: string
+		dataCategory: Continent
+		lineageTag: 83ed1d8f-8648-5768-94ec-98f8a98f9cc1
+		summarizeBy: none
+		sourceColumn: ContinentName
+
+	column IncomeGroup
+		dataType: string
+		lineageTag: e6a8f2bf-928e-553e-87fb-0f42f378919b
+		summarizeBy: none
+		sourceColumn: IncomeGroup
+
+	column Latitude
+		dataType: double
+		formatString: 0.0000
+		dataCategory: Latitude
+		lineageTag: 91431ce6-fffb-51ec-80b4-2faf50f93fdc
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	column Longitude
+		dataType: double
+		formatString: 0.0000
+		dataCategory: Longitude
+		lineageTag: e9a6cca4-578b-514a-8109-55030b570419
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column IsSovereign
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 17b319e9-0886-5617-b4ae-4c51a599e270
+		summarizeBy: none
+		sourceColumn: IsSovereign
+
+	column HasTopo110m
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 651e005d-d063-547f-9f69-519f8f3d6fe0
+		summarizeBy: none
+		sourceColumn: HasTopo110m
+
+	column HasTopo50m
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: b9207479-75fa-5a63-baa9-e22c0bfe32a6
+		summarizeBy: none
+		sourceColumn: HasTopo50m
+
+	partition DimCountry = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\DimCountry.csv"), [Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"ISO3", type text}, {"ISO2", type text}, {"ISONumeric", Int64.Type}, {"CountryName", type text}, {"OfficialName", type text}, {"EntityType", type text}, {"RegionKey", Int64.Type}, {"RegionName", type text}, {"SubRegionName", type text}, {"ContinentKey", Int64.Type}, {"ContinentName", type text}, {"IncomeGroup", type text}, {"Latitude", type number}, {"Longitude", type number}, {"IsSovereign", type logical}, {"HasTopo110m", type logical}, {"HasTopo50m", type logical}})
+				in
+					#"Changed Type"

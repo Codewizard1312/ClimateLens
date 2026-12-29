@@ -1,0 +1,79 @@
+table FactDisasters
+	lineageTag: e31bf69c-42ef-598b-8966-e24f6e7db7c2
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7c38e8d5-2cc1-59f6-8396-76096173e1b4
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dfa70476-30fa-52de-bcf2-8f036cff5f24
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f3411e1a-7258-5882-b88f-95d25e423a5b
+		summarizeBy: none
+		sourceColumn: Year
+
+	column DisasterTypeKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 77d13412-241f-5492-b45e-d3f6df9a3ad1
+		summarizeBy: none
+		sourceColumn: DisasterTypeKey
+
+	column EventCount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5b7e08a7-22a5-5f0e-8a0b-b3ef13a43e0a
+		summarizeBy: none
+		sourceColumn: EventCount
+
+	column Deaths
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f2922804-9856-5810-bd8a-0fd10524c1cc
+		summarizeBy: none
+		sourceColumn: Deaths
+
+	column AffectedPeople
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9543a5a4-49e2-5d4d-87f5-2827b991dbfc
+		summarizeBy: none
+		sourceColumn: AffectedPeople
+
+	column EconomicDamageUSD
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dd181e69-c539-58a6-a82c-9697bd780242
+		summarizeBy: none
+		sourceColumn: EconomicDamageUSD
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9b0d1451-774b-5f26-81ed-0aff52bd05db
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactDisasters = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactDisasters.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"DisasterTypeKey", Int64.Type}, {"EventCount", type number}, {"Deaths", type number}, {"AffectedPeople", type number}, {"EconomicDamageUSD", type number}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

@@ -1,0 +1,114 @@
+table FactClimateForecast
+	lineageTag: c52e44bb-942c-5db3-9ebd-35ea773b90a4
+
+	column Domain
+		dataType: string
+		lineageTag: 1cd18bc6-fc63-54ee-b529-1ee50da4b0f2
+		summarizeBy: none
+		sourceColumn: Domain
+
+	column CountryKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 423f6bb5-08c9-5d2d-8282-dd8f15bc9621
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column DateKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: e75a7b5f-15f2-5529-ac3f-0ef4c334ebdd
+		summarizeBy: none
+		sourceColumn: DateKey
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: b303ed1b-9c2d-5533-bbd1-1b4a7d5427de
+		summarizeBy: none
+		sourceColumn: Year
+
+	column ModelName
+		dataType: string
+		lineageTag: 29b432ad-790a-58ea-9507-41bfe007106b
+		summarizeBy: none
+		sourceColumn: ModelName
+
+	column ScenarioCode
+		dataType: string
+		lineageTag: 530b6ab9-8d04-5f02-a8d9-cef8fcdece6a
+		summarizeBy: none
+		sourceColumn: ScenarioCode
+
+	column RecordType
+		dataType: string
+		lineageTag: 2a32e811-30cd-5362-8912-9af2da7efd3c
+		summarizeBy: none
+		sourceColumn: RecordType
+
+	column HorizonLabel
+		dataType: string
+		lineageTag: 269ddf3f-58f4-5991-b487-dcae2c9852e7
+		summarizeBy: none
+		sourceColumn: HorizonLabel
+
+	column ActualValue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1793561e-ff80-5002-a5ac-0bc7f70c513a
+		summarizeBy: none
+		sourceColumn: ActualValue
+
+	column PredictedValue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c80d86b4-0bc4-5c94-9861-e6b5a4cc6fde
+		summarizeBy: none
+		sourceColumn: PredictedValue
+
+	column Lower95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 73c7be9a-8507-5abd-84d7-3bdc1da3bffd
+		summarizeBy: none
+		sourceColumn: Lower95
+
+	column Upper95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 705d04a9-fd93-534e-906e-6846a7c70d35
+		summarizeBy: none
+		sourceColumn: Upper95
+
+	column Units
+		dataType: string
+		lineageTag: a58788f4-2212-5b5a-a5ca-c04c62bdadd9
+		summarizeBy: none
+		sourceColumn: Units
+
+	column IsBestModel
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f9cab426-4b6c-56f6-bd5e-03cc330f19aa
+		summarizeBy: none
+		sourceColumn: IsBestModel
+
+	column DataSourceKey
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: fd19d9fd-aec0-52d1-b4c2-b4190e0362f2
+		summarizeBy: none
+		sourceColumn: DataSourceKey
+
+	partition FactClimateForecast = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\FactClimateForecast.csv"), [Delimiter=",", Columns=15, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"Domain", type text}, {"CountryKey", Int64.Type}, {"DateKey", Int64.Type}, {"Year", Int64.Type}, {"ModelName", type text}, {"ScenarioCode", type text}, {"RecordType", type text}, {"HorizonLabel", type text}, {"ActualValue", type number}, {"PredictedValue", type number}, {"Lower95", type number}, {"Upper95", type number}, {"Units", type text}, {"IsBestModel", type logical}, {"DataSourceKey", Int64.Type}})
+				in
+					#"Changed Type"

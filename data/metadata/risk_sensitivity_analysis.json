@@ -1,0 +1,9 @@
+{
+  "reference_year": 2017,
+  "countries_scored": 202,
+  "correlations_vs_default": {
+    "Equal_Weights": 0.9323,
+    "Temp_Heavy_35": 0.8986,
+    "Emissions_Heavy_30": 0.916
+  }
+}

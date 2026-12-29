@@ -1,0 +1,151 @@
+{
+  "seed": 42,
+  "note": "Prophet unavailable on Python 3.14; compared Linear Trend, Holt Exponential Smoothing, ARIMA(1,1,1), Ridge, and XGBoost.",
+  "disclaimer": "Long-range statistical extrapolations are illustrative projections, NOT authoritative physical climate-model (CMIP6) predictions.",
+  "results": [
+    {
+      "Domain": "Global Temperature Anomaly",
+      "ModelName": "Linear Trend (Baseline)",
+      "Units": "degC (ref 1951-1980)",
+      "TrainPeriod": "1880-2010",
+      "TestPeriod": "2011-2025",
+      "CV_RMSE_LinearRef": 0.3838,
+      "MAE": 0.4477,
+      "RMSE": 0.4781,
+      "MAPE_pct": 47.25,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Global Temperature Anomaly",
+      "ModelName": "Holt Exponential Smoothing",
+      "Units": "degC (ref 1951-1980)",
+      "TrainPeriod": "1880-2010",
+      "TestPeriod": "2011-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 0.2238,
+      "RMSE": 0.274,
+      "MAPE_pct": 22.05,
+      "IsBestModel": true
+    },
+    {
+      "Domain": "Global Temperature Anomaly",
+      "ModelName": "ARIMA(1,1,1)",
+      "Units": "degC (ref 1951-1980)",
+      "TrainPeriod": "1880-2010",
+      "TestPeriod": "2011-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 0.2628,
+      "RMSE": 0.3173,
+      "MAPE_pct": 25.95,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Global Temperature Anomaly",
+      "ModelName": "Ridge Regression (Lagged)",
+      "Units": "degC (ref 1951-1980)",
+      "TrainPeriod": "1880-2010",
+      "TestPeriod": "2011-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 0.2849,
+      "RMSE": 0.3372,
+      "MAPE_pct": 28.31,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Global CO2 Emissions",
+      "ModelName": "Linear Trend (Baseline)",
+      "Units": "MtCO2",
+      "TrainPeriod": "1950-2015",
+      "TestPeriod": "2016-2025",
+      "CV_RMSE_LinearRef": 1627.8481,
+      "MAE": 831.8999,
+      "RMSE": 931.7055,
+      "MAPE_pct": 2.27,
+      "IsBestModel": true
+    },
+    {
+      "Domain": "Global CO2 Emissions",
+      "ModelName": "Holt Exponential Smoothing",
+      "Units": "MtCO2",
+      "TrainPeriod": "1950-2015",
+      "TestPeriod": "2016-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 1074.9364,
+      "RMSE": 1313.3203,
+      "MAPE_pct": 2.91,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Global CO2 Emissions",
+      "ModelName": "ARIMA(1,1,1)",
+      "Units": "MtCO2",
+      "TrainPeriod": "1950-2015",
+      "TestPeriod": "2016-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 901.5311,
+      "RMSE": 1148.9563,
+      "MAPE_pct": 2.45,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Global CO2 Emissions",
+      "ModelName": "XGBoost (Lagged)",
+      "Units": "MtCO2",
+      "TrainPeriod": "1950-2015",
+      "TestPeriod": "2016-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 1732.9698,
+      "RMSE": 2071.7834,
+      "MAPE_pct": 4.58,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Renewable Electricity Share",
+      "ModelName": "Linear Trend (Baseline)",
+      "Units": "% of electricity",
+      "TrainPeriod": "1990-2019",
+      "TestPeriod": "2020-2025",
+      "CV_RMSE_LinearRef": 4.2052,
+      "MAE": 6.9025,
+      "RMSE": 7.1232,
+      "MAPE_pct": 22.53,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Renewable Electricity Share",
+      "ModelName": "Holt Exponential Smoothing",
+      "Units": "% of electricity",
+      "TrainPeriod": "1990-2019",
+      "TestPeriod": "2020-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 1.5562,
+      "RMSE": 1.7618,
+      "MAPE_pct": 5.0,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Renewable Electricity Share",
+      "ModelName": "ARIMA(1,1,1)",
+      "Units": "% of electricity",
+      "TrainPeriod": "1990-2019",
+      "TestPeriod": "2020-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 1.9201,
+      "RMSE": 2.2016,
+      "MAPE_pct": 6.15,
+      "IsBestModel": false
+    },
+    {
+      "Domain": "Renewable Electricity Share",
+      "ModelName": "Ridge Regression (Lagged)",
+      "Units": "% of electricity",
+      "TrainPeriod": "1990-2019",
+      "TestPeriod": "2020-2025",
+      "CV_RMSE_LinearRef": null,
+      "MAE": 1.4327,
+      "RMSE": 1.6252,
+      "MAPE_pct": 4.6,
+      "IsBestModel": true
+    }
+  ]
+}

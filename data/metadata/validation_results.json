@@ -1,0 +1,124 @@
+{
+  "passed": 17,
+  "failed": 0,
+  "total": 17,
+  "maps": [
+    "p01_overview:filledMap",
+    "p02_temperature:filledMap",
+    "p03_emissions:filledMap",
+    "p04_air_quality:filledMap",
+    "p05_precipitation:filledMap",
+    "p06_disasters:map",
+    "p07_forests:filledMap",
+    "p08_energy:filledMap",
+    "p09_water:filledMap",
+    "p10_sustainability:filledMap",
+    "p11_geo_risk:filledMap",
+    "p11_geo_risk:map",
+    "p11_geo_risk:filledMap"
+  ],
+  "checks": [
+    {
+      "category": "Data/SQL",
+      "check": "DuckDB RI & QA Checks",
+      "status": "PASS",
+      "detail": "11 checks, 460,974 total rows"
+    },
+    {
+      "category": "Data",
+      "check": "Public Source Registry",
+      "status": "PASS",
+      "detail": "43/47 primary sources downloaded"
+    },
+    {
+      "category": "Geography",
+      "check": "TopoJSON ISO-3 Mapping (110m)",
+      "status": "PASS",
+      "detail": "174/176 ISO3 polygons, 0 unmapped"
+    },
+    {
+      "category": "TMDL",
+      "check": "Tables Generated",
+      "status": "PASS",
+      "detail": "37 tables parsed"
+    },
+    {
+      "category": "TMDL",
+      "check": "DAX Measures Count (>=100)",
+      "status": "PASS",
+      "detail": "164 measures defined"
+    },
+    {
+      "category": "TMDL",
+      "check": "Relationship Column Targets",
+      "status": "PASS",
+      "detail": "34 relationships checked, bad=[]"
+    },
+    {
+      "category": "TMDL",
+      "check": "DAX Measure Cross-References",
+      "status": "PASS",
+      "detail": "Unresolved measure refs: []"
+    },
+    {
+      "category": "PBIP",
+      "check": "Root Project Manifest",
+      "status": "PASS",
+      "detail": "ClimateLens.pbip -> ClimateLens.Report"
+    },
+    {
+      "category": "PBIR",
+      "check": "Exact 12 Main Dashboard Pages",
+      "status": "PASS",
+      "detail": "12 main + 2 hidden pages"
+    },
+    {
+      "category": "PBIR",
+      "check": "Interactive World Maps (>=8 req, >=11 tgt)",
+      "status": "PASS",
+      "detail": "13 map visuals across report"
+    },
+    {
+      "category": "PBIR",
+      "check": "Multi-Map Geo Risk Page (>=3 maps)",
+      "status": "PASS",
+      "detail": "3 maps on p11_geo_risk"
+    },
+    {
+      "category": "PBIR",
+      "check": "Zero Out-of-Canvas Visuals",
+      "status": "PASS",
+      "detail": "0 out-of-bounds | []"
+    },
+    {
+      "category": "PBIR",
+      "check": "Zero Overlapping Foreground Visuals",
+      "status": "PASS",
+      "detail": "0 overlaps | []"
+    },
+    {
+      "category": "PBIR",
+      "check": "All Field Bindings Resolve to TMDL",
+      "status": "PASS",
+      "detail": "462 visuals checked, broken=[]"
+    },
+    {
+      "category": "PBIR",
+      "check": "All Nav Buttons & Bookmarks Valid",
+      "status": "PASS",
+      "detail": "broken=[]"
+    },
+    {
+      "category": "ML",
+      "check": "Forecast Evaluation Runs",
+      "status": "PASS",
+      "detail": "12 chronological model runs saved"
+    },
+    {
+      "category": "ML",
+      "check": "2030/2040/2050 Horizons Present",
+      "status": "PASS",
+      "detail": "777 forecast rows"
+    }
+  ]
+}
